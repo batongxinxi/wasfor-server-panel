@@ -1,0 +1,172 @@
+# WasFor Server Panel
+
+**Zelf-gehost hostingpaneel voor websites, Docker en geïsoleerde Linux-containers — 124 talen, AI+ inbegrepen, gratis beginnen.**
+
+Installeer de volledige stack met één commando. Geen SaaS-control plane. Geen licenties per account. Je data blijft op je eigen server.
+
+`Free plan` · `124 languages` · `AI+ included` · `Debian 12 / Ubuntu 22.04+` · `amd64 / arm64`
+
+[العربية](README.ar.md) · [Deutsch](README.de.md) · [English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
+
+<p align="center">
+  <img src="https://www.wasfor.com/assets/img/icon-192.png" width="88" height="88" alt="WasFor Server Panel">
+</p>
+
+[Gratis starten](https://my.wasfor.com/register) · [Live demo](https://www.wasfor.com/#demo) · [Documentatie](https://www.wasfor.com/docs/) · [Prijzen](https://my.wasfor.com/plans)
+
+## Installatie met één commando
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/main/install.sh | bash
+```
+
+Wil je eerst meekijken? Download het script, controleer `SHA256SUMS` en voer het uit met `--dry-run`.
+
+Ondersteunt Debian 12 en Ubuntu 22.04+, op amd64 en arm64.
+
+## Gratis abonnement, geen creditcard
+
+Het gratis abonnement is een echt abonnement, geen proefperiode:
+
+- 1 gebruiker
+- 1 website
+- 1 database
+- 1 mailbox
+- AI+-assistent inbegrepen
+- Volledig paneel met 124 talen
+- Geen creditcard nodig
+
+Betaalde abonnementen voegen systeemcontainers, Docker-apps, back-ups, geplande taken, resellers, multi-node en white-label toe.
+
+[Gratis account aanmaken](https://my.wasfor.com/register)
+
+## 124 talen in elk abonnement
+
+Het paneel en de officiële site zijn beschikbaar in 124 talen, inclusief RTL-layouts. Gratis en betaalde abonnementen hebben dezelfde taaldekking.
+
+Deze README wordt in 20 talen bijgehouden. De volledige lijst staat op [wasfor.com](https://www.wasfor.com/).
+
+## Waarom WasFor
+
+- **Eén paneel, vier workloads** — serverbeheer, websites, Docker-apps en geïsoleerde Linux-containers.
+- **Snel door ontwerp** — p95 rond 38 ms in onze benchmarks, met OPcache, geïndexeerde queries en lui geladen vertalingen.
+- **Standaard veilig** — 2FA, RBAC, API-sleutels met beperkte reikwijdte, SSH-hardening en een volledig auditlog.
+
+## Alles in één console
+
+### Websites en domeinen
+
+Sites met één klik, met PHP 7.4–8.5, MySQL of MariaDB. vhosts en rewrite-regels worden automatisch gegenereerd.
+
+### Docker-appstore
+
+Meer dan 200 geselecteerde self-hosted apps — Nextcloud, Gitea, GitLab, n8n, WordPress, databases en observability — met gegenereerde inloggegevens, gemapte poorten en herstartbeleid.
+
+### Geïsoleerde systeemcontainers
+
+Volledige Linux-containers met eigen SSH-poort, cgroup-limieten voor CPU en geheugen, schijfquota, persistente poortmapping en reset met één klik.
+
+### AI+-assistent
+
+Gebruik je eigen sleutel voor OpenAI, Anthropic, Google, xAI, DeepSeek, Mistral, Qwen, Moonshot, Zhipu, Groq, OpenRouter of Together, of draai lokale Ollama. Beperkt tot één site, container of Docker-app legt hij fouten uit en zet hij wijzigingen klaar ter beoordeling.
+
+### SSL binnen seconden
+
+Certificaten automatisch uitgeven en verlengen met acme.sh, of je eigen certificaat uploaden.
+
+### Back-ups en self-healing
+
+Geplande back-ups met herstel in één klik, plus health checks die inconsistenties automatisch herstellen.
+
+### Mail en DNS
+
+Mailboxen, forwarders, SPF/DKIM-advies en DNS-records vanuit dezelfde console.
+
+### Bestandsbeheer
+
+Bladeren, bewerken, uploaden en uitpakken van bestanden in je eigen mappenstructuur, direct in de browser.
+
+### Alleen meldingen die ertoe doen
+
+Meldingsregels en een centraal meldingencentrum, zodat incidenten jou bereiken voordat je klanten het merken.
+
+### API en automatisering
+
+Een gedocumenteerde REST API en sleutels met beperkte reikwijdte voor provisioning, facturatie en monitoring.
+
+Abonnementen, quota en reseller-tools zijn beschikbaar in de betaalde abonnementen.
+
+## Installatie in 8–12 minuten
+
+Vereisten:
+
+- Debian 12 of Ubuntu 22.04+
+- 2 vCPU, 2 GB RAM, 20 GB vrije schijfruimte
+- Root- of sudo-toegang, schone server aanbevolen
+- Uitgaand HTTPS voor pakketten en licentiecontrole
+
+Het commando installeert OpenLiteSpeed met PHP 8.3, MariaDB, phpMyAdmin 5.2 met alle 42 taalpakketten, de mailstack, SSL-automatisering en geplande back-ups, en start daarna het paneel op een willekeurige hoge poort met een eerste-start-wizard.
+
+De installer is idempotent: voer hetzelfde commando opnieuw uit om bij te werken. Websites, databases en mail blijven behouden. Er is geen apart upgrade-commando.
+
+## Probeer beide consoles vóór de installatie
+
+Twee read-only demo's draaien op echte data — geen registratie, geen e-mail, geen wachttijd.
+
+- **Gebruikersconsole** — sites, databases, mail, SSL, bestanden, cron en back-ups
+- **Beheerconsole** — nodes, gebruikers, pakketten, firewall, meldingen en auditlog
+- **Echte UI met 124 talen** — wissel van taal in de demo
+
+[Gebruikersdemo openen](https://www.wasfor.com/user-demo/) · [Beheerdemo openen](https://www.wasfor.com/admin-demo/)
+
+## Eenvoudige abonnementen
+
+| Abonnement | Vanaf | Hoogtepunten |
+|---|---|---|
+| Free | $0 | 1 gebruiker, 1 site, 1 database, 1 mailbox, AI+, 124 talen |
+| Standard | $9.95/mo | Onbeperkt sites, databases en mailboxen, 1 Docker-app, 1 systeemcontainer, back-ups, cron |
+| Premium | $19.95/mo | Onbeperkt gebruikers, sites, databases, mailboxen, Docker-apps en systeemcontainers |
+
+Jaarlijkse en 3-jarige facturatie bespaart tot 50%. Prijzen zijn USD-lijstprijzen; zie de site voor actuele prijzen.
+
+[Abonnementen vergelijken](https://my.wasfor.com/plans)
+
+## Beveiliging en vertrouwen
+
+- 2FA, RBAC, API-sleutels met beperkte reikwijdte en een volledig auditlog
+- SSH-hardening en replay-bestendige sessies
+- De broncode van de installer is openbaar en controleerbaar
+- `--dry-run` en `--uninstall` worden ondersteund
+- Geen control plane van een leverancier nodig
+
+## FAQ
+
+**Is het gratis abonnement echt gratis?**
+
+Ja. Eén gebruiker, één website, één database, één mailbox, AI+ en alle 124 talen, zonder creditcard.
+
+**Zitten Docker en systeemcontainers in het gratis abonnement?**
+
+Nee. Die zijn beschikbaar in de betaalde abonnementen.
+
+**Kan ik bijwerken zonder data te verliezen?**
+
+Ja. Voer hetzelfde installatiecommando opnieuw uit; sites, databases en mail blijven behouden.
+
+**Is WasFor open source?**
+
+Nee. WasFor is propriëtaire software. Het installatiescript is openbaar zodat je het vooraf kunt controleren.
+
+**Welke besturingssystemen worden ondersteund?**
+
+Debian 12 en Ubuntu 22.04+, op amd64 en arm64.
+
+## Meer talen
+
+Het paneel ondersteunt 124 talen. Deze README wordt in 20 talen bijgehouden; de volledige lijst staat op [wasfor.com](https://www.wasfor.com/).
+
+## Licentie
+
+Proprietary. All rights reserved.
+
+Propriëtaire software, alle rechten voorbehouden.

@@ -1,0 +1,172 @@
+# WasFor Server Panel
+
+**自托管的服务器面板，统一管理网站、Docker 与隔离 Linux 容器 —— 124 种语言，内置 AI+，免费起步。**
+
+一条命令即可部署完整环境。没有 SaaS 控制平面，不按账户收取许可费。数据始终留在你自己的服务器上。
+
+`Free plan` · `124 languages` · `AI+ included` · `Debian 12 / Ubuntu 22.04+` · `amd64 / arm64`
+
+[العربية](README.ar.md) · [Deutsch](README.de.md) · [English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
+
+<p align="center">
+  <img src="https://www.wasfor.com/assets/img/icon-192.png" width="88" height="88" alt="WasFor Server Panel">
+</p>
+
+[免费开始](https://my.wasfor.com/register) · [在线演示](https://www.wasfor.com/#demo) · [文档](https://www.wasfor.com/docs/) · [价格](https://my.wasfor.com/plans)
+
+## 一条命令完成安装
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/main/install.sh | bash
+```
+
+想先审查脚本？下载脚本、校验 `SHA256SUMS`，再用 `--dry-run` 试运行。
+
+支持 Debian 12 与 Ubuntu 22.04+，涵盖 amd64 与 arm64。
+
+## 免费套餐，无需信用卡
+
+免费套餐是正式套餐，不是试用：
+
+- 1 个用户
+- 1 个网站
+- 1 个数据库
+- 1 个邮箱
+- 内置 AI+ 助手
+- 完整的 124 语言面板
+- 无需信用卡
+
+付费套餐提供系统容器、Docker 应用、备份、计划任务、代理商、多节点和白标。
+
+[创建免费账户](https://my.wasfor.com/register)
+
+## 每个套餐都提供 124 种语言
+
+面板与官网均支持 124 种语言，包含 RTL 布局。免费套餐与付费套餐的语言覆盖完全一致。
+
+本 README 以 20 种语言维护，完整列表见 [wasfor.com](https://www.wasfor.com/)。
+
+## 为什么选择 WasFor
+
+- **一个面板，四类负载** —— 主机运维、网站、Docker 应用和隔离 Linux 容器。
+- **生来就快** —— 在我们的基准测试中 p95 约 38 ms，配合 OPcache、索引查询与按需加载的翻译。
+- **默认安全** —— 2FA、RBAC、限定范围的 API 密钥、SSH 加固和完整审计日志。
+
+## 一个控制台搞定全部
+
+### 网站与域名
+
+一键建站，支持 PHP 7.4–8.5、MySQL 或 MariaDB。vhost 与重写规则自动生成。
+
+### Docker 应用商店
+
+200 多款精选自托管应用 —— Nextcloud、Gitea、GitLab、n8n、WordPress、数据库和可观测性工具 —— 自动生成凭据、映射端口并设置重启策略。
+
+### 隔离系统容器
+
+完整的 Linux 容器，独立 SSH 端口、cgroup CPU 与内存限制、磁盘配额、持久端口映射和一键重置。
+
+### AI+ 助手
+
+可自带 OpenAI、Anthropic、Google、xAI、DeepSeek、Mistral、Qwen、Moonshot、Zhipu、Groq、OpenRouter 或 Together 的密钥，也可运行本地 Ollama。作用范围限定在某个站点、容器或 Docker 应用，它会解释报错并把改动整理成待审方案。
+
+### 秒级签发 SSL
+
+通过 acme.sh 自动签发与续期证书，也可以上传自有证书。
+
+### 备份与自愈
+
+计划备份支持一键还原，健康检查会自动修复不一致状态。
+
+### 邮件与 DNS
+
+邮箱、转发、SPF/DKIM 配置指引与 DNS 记录，都在同一个控制台里。
+
+### 文件管理器
+
+在浏览器中浏览、编辑、上传并解压你自己目录树中的文件。
+
+### 只推送真正重要的告警
+
+告警规则与集中告警中心，让故障在你的客户察觉之前先通知到你。
+
+### API 与自动化
+
+提供完整文档的 REST API 与限定范围的密钥，覆盖开通、计费与监控。
+
+套餐、配额与代理商工具在付费套餐中提供。
+
+## 8–12 分钟完成安装
+
+环境要求：
+
+- Debian 12 或 Ubuntu 22.04+
+- 2 vCPU、2 GB 内存、20 GB 可用磁盘
+- Root 或 sudo 权限，建议使用干净的服务器
+- 可出站访问 HTTPS，用于下载软件包与校验许可
+
+该命令会安装 OpenLiteSpeed 与 PHP 8.3、MariaDB、含全部 42 个语言包的 phpMyAdmin 5.2、邮件服务栈、SSL 自动化和计划备份，随后在随机高位端口启动面板，并进入首次运行向导。
+
+安装程序是幂等的：再次执行同一条命令即可升级。网站、数据库与邮件都会保留，不需要单独的升级命令。
+
+## 安装前先试用两个控制台
+
+两个只读演示运行在真实数据上 —— 无需注册、无需邮箱、无需等待。
+
+- **用户控制台** —— 网站、数据库、邮件、SSL、文件、计划任务和备份
+- **管理控制台** —— 节点、用户、套餐、防火墙、告警和审计日志
+- **真实的 124 语言界面** —— 可在演示中切换语言
+
+[打开用户演示](https://www.wasfor.com/user-demo/) · [打开管理演示](https://www.wasfor.com/admin-demo/)
+
+## 简单透明的套餐
+
+| 套餐 | 起价 | 亮点 |
+|---|---|---|
+| Free | $0 | 1 个用户、1 个站点、1 个数据库、1 个邮箱、AI+、124 种语言 |
+| Standard | $9.95/mo | 站点、数据库与邮箱不限，1 个 Docker 应用、1 个系统容器、备份、计划任务 |
+| Premium | $19.95/mo | 用户、站点、数据库、邮箱、Docker 应用与系统容器均不限 |
+
+按年或三年付费最高可省 50%。价格均为美元标价，最新价格请查看官网。
+
+[比较套餐](https://my.wasfor.com/plans)
+
+## 安全与信任
+
+- 2FA、RBAC、限定范围的 API 密钥与完整审计日志
+- SSH 加固与防重放会话
+- 安装脚本源码公开，可自行审计
+- 支持 `--dry-run` 与 `--uninstall`
+- 无需厂商控制平面
+
+## 常见问题
+
+**免费套餐真的免费吗？**
+
+是的。一个用户、一个网站、一个数据库、一个邮箱、AI+ 以及全部 124 种语言，且无需信用卡。
+
+**免费套餐包含 Docker 和系统容器吗？**
+
+不包含。这些功能在付费套餐中提供。
+
+**升级会不会丢数据？**
+
+不会。重新执行同一条安装命令即可，站点、数据库与邮件都会保留。
+
+**WasFor 是开源软件吗？**
+
+不是。WasFor 是专有软件。安装脚本公开，方便你在执行前自行审查。
+
+**支持哪些操作系统？**
+
+Debian 12 与 Ubuntu 22.04+，涵盖 amd64 与 arm64。
+
+## 更多语言
+
+面板支持 124 种语言。本 README 以 20 种语言维护，完整列表见 [wasfor.com](https://www.wasfor.com/)。
+
+## 许可证
+
+Proprietary. All rights reserved.
+
+专有软件，保留所有权利。

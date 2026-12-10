@@ -1,0 +1,172 @@
+# WasFor Server Panel
+
+**Pannello di hosting self-hosted per siti web, Docker e container Linux isolati — 124 lingue, AI+ incluso, gratis per iniziare.**
+
+Installa l'intero stack con un solo comando. Nessun control plane SaaS. Nessuna licenza per account. I tuoi dati restano sul tuo server.
+
+`Free plan` · `124 languages` · `AI+ included` · `Debian 12 / Ubuntu 22.04+` · `amd64 / arm64`
+
+[العربية](README.ar.md) · [Deutsch](README.de.md) · [English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
+
+<p align="center">
+  <img src="https://www.wasfor.com/assets/img/icon-192.png" width="88" height="88" alt="WasFor Server Panel">
+</p>
+
+[Inizia gratis](https://my.wasfor.com/register) · [Demo dal vivo](https://www.wasfor.com/#demo) · [Documentazione](https://www.wasfor.com/docs/) · [Prezzi](https://my.wasfor.com/plans)
+
+## Installazione con un solo comando
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/main/install.sh | bash
+```
+
+Preferisci controllare prima? Scarica lo script, verifica `SHA256SUMS` ed eseguilo con `--dry-run`.
+
+Supporta Debian 12 e Ubuntu 22.04+, su amd64 e arm64.
+
+## Piano gratuito, senza carta di credito
+
+Il piano gratuito è un piano vero, non una prova:
+
+- 1 utente
+- 1 sito web
+- 1 database
+- 1 casella di posta
+- Assistente AI+ incluso
+- Pannello completo in 124 lingue
+- Nessuna carta di credito richiesta
+
+I piani a pagamento aggiungono container di sistema, app Docker, backup, attività pianificate, rivenditori, multi-nodo e white-label.
+
+[Crea un account gratuito](https://my.wasfor.com/register)
+
+## 124 lingue in ogni piano
+
+Il pannello e il sito ufficiale sono disponibili in 124 lingue, inclusi i layout RTL. I piani gratuiti e a pagamento hanno la stessa copertura linguistica.
+
+Questo README è mantenuto in 20 lingue. L'elenco completo è su [wasfor.com](https://www.wasfor.com/).
+
+## Perché scegliere WasFor
+
+- **Un pannello, quattro carichi di lavoro** — gestione del server, siti web, app Docker e container Linux isolati.
+- **Veloce per progettazione** — p95 intorno ai 38 ms nei nostri benchmark, con OPcache, query indicizzate e traduzioni caricate su richiesta.
+- **Sicuro per impostazione predefinita** — 2FA, RBAC, API key con ambito limitato, hardening SSH e audit log completo.
+
+## Tutto in un'unica console
+
+### Siti web e domini
+
+Siti in un clic con PHP 7.4–8.5, MySQL o MariaDB. I vhost e le regole di rewrite vengono generati automaticamente.
+
+### App store Docker
+
+Più di 200 app self-hosted selezionate — Nextcloud, Gitea, GitLab, n8n, WordPress, database e osservabilità — con credenziali generate, porte mappate e policy di riavvio.
+
+### Container di sistema isolati
+
+Container Linux completi con porta SSH dedicata, limiti di CPU e memoria via cgroup, quote disco, mappature di porte persistenti e reset con un clic.
+
+### Assistente AI+
+
+Usa la tua chiave per OpenAI, Anthropic, Google, xAI, DeepSeek, Mistral, Qwen, Moonshot, Zhipu, Groq, OpenRouter o Together, oppure esegui Ollama in locale. Limitato a un sito, container o app Docker, spiega gli errori e prepara le modifiche da revisionare.
+
+### SSL in pochi secondi
+
+Emetti e rinnova i certificati automaticamente con acme.sh, oppure carica i tuoi.
+
+### Backup e self-healing
+
+Backup pianificati con ripristino in un clic, più controlli di salute che riparano automaticamente le incongruenze.
+
+### Posta e DNS
+
+Caselle, inoltri, indicazioni SPF/DKIM e record DNS dalla stessa console.
+
+### File manager
+
+Sfoglia, modifica, carica ed estrai file nel tuo albero di directory, direttamente dal browser.
+
+### Solo gli avvisi che contano
+
+Regole di avviso e un centro avvisi centralizzato, così gli incidenti ti raggiungono prima che i clienti se ne accorgano.
+
+### API e automazione
+
+Una REST API documentata e chiavi con ambito limitato per provisioning, fatturazione e monitoraggio.
+
+Piani, quote e strumenti per rivenditori sono disponibili nei piani a pagamento.
+
+## Installazione in 8–12 minuti
+
+Requisiti:
+
+- Debian 12 o Ubuntu 22.04+
+- 2 vCPU, 2 GB di RAM, 20 GB di disco libero
+- Accesso root o sudo, server pulito consigliato
+- HTTPS in uscita per i pacchetti e la verifica della licenza
+
+Il comando installa OpenLiteSpeed con PHP 8.3, MariaDB, phpMyAdmin 5.2 con tutti i 42 pacchetti lingua, lo stack di posta, l'automazione SSL e i backup pianificati, poi avvia il pannello su una porta alta casuale con una procedura guidata al primo avvio.
+
+L'installer è idempotente: esegui di nuovo lo stesso comando per aggiornare. Siti, database e posta vengono preservati. Non esiste un comando di aggiornamento separato.
+
+## Prova entrambe le console prima di installare
+
+Due demo in sola lettura funzionano su dati reali: nessuna registrazione, nessuna email, nessuna attesa.
+
+- **Console utente** — siti, database, posta, SSL, file, cron e backup
+- **Console admin** — nodi, utenti, piani, firewall, avvisi e audit log
+- **UI reale in 124 lingue** — cambia lingua dentro la demo
+
+[Apri la demo utente](https://www.wasfor.com/user-demo/) · [Apri la demo admin](https://www.wasfor.com/admin-demo/)
+
+## Piani semplici
+
+| Piano | Da | In evidenza |
+|---|---|---|
+| Free | $0 | 1 utente, 1 sito, 1 database, 1 casella, AI+, 124 lingue |
+| Standard | $9.95/mo | Siti, database e caselle illimitati, 1 app Docker, 1 container di sistema, backup, cron |
+| Premium | $19.95/mo | Utenti, siti, database, caselle, app Docker e container di sistema illimitati |
+
+La fatturazione annuale e a 3 anni fa risparmiare fino al 50%. I prezzi sono di listino in USD; consulta il sito per i prezzi attuali.
+
+[Confronta i piani](https://my.wasfor.com/plans)
+
+## Sicurezza e affidabilità
+
+- 2FA, RBAC, API key con ambito limitato e audit log completo
+- Hardening SSH e sessioni a prova di replay
+- Il codice dell'installer è pubblico e verificabile
+- Supporto a `--dry-run` e `--uninstall`
+- Nessun control plane del fornitore richiesto
+
+## FAQ
+
+**Il piano gratuito è davvero gratuito?**
+
+Sì. Un utente, un sito, un database, una casella di posta, AI+ e tutte le 124 lingue, senza carta di credito.
+
+**Il piano gratuito include Docker e i container di sistema?**
+
+No. Sono disponibili nei piani a pagamento.
+
+**Posso aggiornare senza perdere dati?**
+
+Sì. Riesegui lo stesso comando di installazione; siti, database e posta vengono preservati.
+
+**WasFor è open source?**
+
+No. WasFor è software proprietario. Lo script di installazione è pubblico così puoi esaminarlo prima di eseguirlo.
+
+**Quali sistemi operativi sono supportati?**
+
+Debian 12 e Ubuntu 22.04+, su amd64 e arm64.
+
+## Altre lingue
+
+Il pannello supporta 124 lingue. Questo README è mantenuto in 20 lingue; l'elenco completo è su [wasfor.com](https://www.wasfor.com/).
+
+## Licenza
+
+Proprietary. All rights reserved.
+
+Software proprietario, tutti i diritti riservati.
