@@ -1,18 +1,16 @@
-# WasFor Server Panel
+<h1 align="center">WasFor Server Panel</h1>
 
-**Zelf-gehost hostingpaneel voor websites, Docker en geïsoleerde Linux-containers — 124 talen, AI+ inbegrepen, gratis beginnen.**
+<p align="center"><strong>Zelf-gehost hostingpaneel voor websites, Docker en geïsoleerde Linux-containers — 124 talen, AI+ inbegrepen, gratis beginnen.</strong></p>
 
 Installeer de volledige stack met één commando. Geen SaaS-control plane. Geen licenties per account. Je data blijft op je eigen server.
 
-`Free plan` · `124 languages` · `AI+ included` · `Debian 12 / Ubuntu 22.04+` · `amd64 / arm64`
+<p align="center"><code>Free plan</code> · <code>124 languages</code> · <code>AI+ included</code> · <code>Debian 12 / Ubuntu 22.04+</code> · <code>amd64 / arm64</code></p>
 
-[العربية](README.ar.md) · [Deutsch](README.de.md) · [English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
+<p align="center"><a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a> · <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 
-<p align="center">
-  <img src="https://www.wasfor.com/assets/img/icon-192.png" width="88" height="88" alt="WasFor Server Panel">
-</p>
+<p align="center"><a href="https://my.wasfor.com/register">Gratis starten</a> · <a href="https://www.wasfor.com/#demo">Live demo</a> · <a href="https://www.wasfor.com/docs/">Documentatie</a> · <a href="https://my.wasfor.com/plans">Prijzen</a></p>
 
-[Gratis starten](https://my.wasfor.com/register) · [Live demo](https://www.wasfor.com/#demo) · [Documentatie](https://www.wasfor.com/docs/) · [Prijzen](https://my.wasfor.com/plans)
+---
 
 ## Installatie met één commando
 
@@ -45,6 +43,8 @@ Betaalde abonnementen voegen systeemcontainers, Docker-apps, back-ups, geplande 
 Het paneel en de officiële site zijn beschikbaar in 124 talen, inclusief RTL-layouts. Gratis en betaalde abonnementen hebben dezelfde taaldekking.
 
 Deze README wordt in 20 talen bijgehouden. De volledige lijst staat op [wasfor.com](https://www.wasfor.com/).
+
+---
 
 ## Waarom WasFor
 
@@ -96,6 +96,8 @@ Een gedocumenteerde REST API en sleutels met beperkte reikwijdte voor provisioni
 
 Abonnementen, quota en reseller-tools zijn beschikbaar in de betaalde abonnementen.
 
+---
+
 ## Installatie in 8–12 minuten
 
 Vereisten:
@@ -119,6 +121,8 @@ Twee read-only demo's draaien op echte data — geen registratie, geen e-mail, g
 
 [Gebruikersdemo openen](https://www.wasfor.com/user-demo/) · [Beheerdemo openen](https://www.wasfor.com/admin-demo/)
 
+---
+
 ## Eenvoudige abonnementen
 
 | Abonnement | Vanaf | Hoogtepunten |
@@ -138,6 +142,8 @@ Jaarlijkse en 3-jarige facturatie bespaart tot 50%. Prijzen zijn USD-lijstprijze
 - De broncode van de installer is openbaar en controleerbaar
 - `--dry-run` en `--uninstall` worden ondersteund
 - Geen control plane van een leverancier nodig
+
+---
 
 ## FAQ
 
@@ -164,6 +170,8 @@ Debian 12 en Ubuntu 22.04+, op amd64 en arm64.
 ## Meer talen
 
 Het paneel ondersteunt 124 talen. Deze README wordt in 20 talen bijgehouden; de volledige lijst staat op [wasfor.com](https://www.wasfor.com/).
+
+---
 
 ## Licentie
 

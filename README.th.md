@@ -1,18 +1,16 @@
-# WasFor Server Panel
+<h1 align="center">WasFor Server Panel</h1>
 
-**แผงควบคุมโฮสติ้งแบบ self-hosted สำหรับเว็บไซต์ Docker และคอนเทนเนอร์ Linux ที่แยกการทำงาน — 124 ภาษา มี AI+ ในตัว เริ่มใช้ได้ฟรี**
+<p align="center"><strong>แผงควบคุมโฮสติ้งแบบ self-hosted สำหรับเว็บไซต์ Docker และคอนเทนเนอร์ Linux ที่แยกการทำงาน — 124 ภาษา มี AI+ ในตัว เริ่มใช้ได้ฟรี</strong></p>
 
 ติดตั้งทั้งสแตกด้วยคำสั่งเดียว ไม่ต้องมี control plane แบบ SaaS ไม่มีค่าลิขสิทธิ์รายบัญชี ข้อมูลทั้งหมดอยู่บนเซิร์ฟเวอร์ของคุณเอง
 
-`Free plan` · `124 languages` · `AI+ included` · `Debian 12 / Ubuntu 22.04+` · `amd64 / arm64`
+<p align="center"><code>Free plan</code> · <code>124 languages</code> · <code>AI+ included</code> · <code>Debian 12 / Ubuntu 22.04+</code> · <code>amd64 / arm64</code></p>
 
-[العربية](README.ar.md) · [Deutsch](README.de.md) · [English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
+<p align="center"><a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a> · <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 
-<p align="center">
-  <img src="https://www.wasfor.com/assets/img/icon-192.png" width="88" height="88" alt="WasFor Server Panel">
-</p>
+<p align="center"><a href="https://my.wasfor.com/register">เริ่มใช้ฟรี</a> · <a href="https://www.wasfor.com/#demo">เดโมสด</a> · <a href="https://www.wasfor.com/docs/">เอกสาร</a> · <a href="https://my.wasfor.com/plans">ราคา</a></p>
 
-[เริ่มใช้ฟรี](https://my.wasfor.com/register) · [เดโมสด](https://www.wasfor.com/#demo) · [เอกสาร](https://www.wasfor.com/docs/) · [ราคา](https://my.wasfor.com/plans)
+---
 
 ## ติดตั้งด้วยคำสั่งเดียว
 
@@ -45,6 +43,8 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 แผงควบคุมและเว็บไซต์ทางการรองรับ 124 ภาษา รวมถึงเลย์เอาต์ RTL แพ็กเกจฟรีและแบบชำระเงินได้ความครอบคลุมภาษาเท่ากัน
 
 README นี้ดูแลใน 20 ภาษา ดูรายการทั้งหมดได้ที่ [wasfor.com](https://www.wasfor.com/)
+
+---
 
 ## ทำไมต้อง WasFor
 
@@ -96,6 +96,8 @@ REST API ที่มีเอกสารครบและคีย์แบ�
 
 แพ็กเกจ โควตา และเครื่องมือสำหรับตัวแทนจำหน่ายมีในแพ็กเกจแบบชำระเงิน
 
+---
+
 ## ติดตั้งใน 8–12 นาที
 
 ความต้องการของระบบ:
@@ -119,6 +121,8 @@ REST API ที่มีเอกสารครบและคีย์แบ�
 
 [เปิดเดโมผู้ใช้](https://www.wasfor.com/user-demo/) · [เปิดเดโมผู้ดูแลระบบ](https://www.wasfor.com/admin-demo/)
 
+---
+
 ## แพ็กเกจที่เข้าใจง่าย
 
 | แพ็กเกจ | เริ่มต้นที่ | จุดเด่น |
@@ -138,6 +142,8 @@ REST API ที่มีเอกสารครบและคีย์แบ�
 - ซอร์สโค้ดตัวติดตั้งเปิดเผยและตรวจสอบได้
 - รองรับ `--dry-run` และ `--uninstall`
 - ไม่ต้องใช้ control plane ของผู้จำหน่าย
+
+---
 
 ## คำถามที่พบบ่อย
 
@@ -164,6 +170,8 @@ Debian 12 และ Ubuntu 22.04+ ทั้ง amd64 และ arm64
 ## ภาษาอื่น ๆ
 
 แผงควบคุมรองรับ 124 ภาษา README นี้ดูแลใน 20 ภาษา ดูรายการทั้งหมดได้ที่ [wasfor.com](https://www.wasfor.com/)
+
+---
 
 ## สัญญาอนุญาต
 

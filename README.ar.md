@@ -1,18 +1,16 @@
-# WasFor Server Panel
+<h1 align="center">WasFor Server Panel</h1>
 
-**لوحة استضافة ذاتية التشغيل للمواقع وDocker وحاويات Linux المعزولة — 124 لغة، وAI+ مضمّن، وبداية مجانية.**
+<p align="center"><strong>لوحة استضافة ذاتية التشغيل للمواقع وDocker وحاويات Linux المعزولة — 124 لغة، وAI+ مضمّن، وبداية مجانية.</strong></p>
 
 ثبّت الحزمة الكاملة بأمر واحد. لا control plane بنموذج SaaS، ولا رسوم ترخيص لكل حساب. بياناتك تبقى على خادمك.
 
-`Free plan` · `124 languages` · `AI+ included` · `Debian 12 / Ubuntu 22.04+` · `amd64 / arm64`
+<p align="center"><code>Free plan</code> · <code>124 languages</code> · <code>AI+ included</code> · <code>Debian 12 / Ubuntu 22.04+</code> · <code>amd64 / arm64</code></p>
 
-[العربية](README.ar.md) · [Deutsch](README.de.md) · [English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
+<p align="center"><a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a> · <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 
-<p align="center">
-  <img src="https://www.wasfor.com/assets/img/icon-192.png" width="88" height="88" alt="WasFor Server Panel">
-</p>
+<p align="center"><a href="https://my.wasfor.com/register">ابدأ مجاناً</a> · <a href="https://www.wasfor.com/#demo">عرض مباشر</a> · <a href="https://www.wasfor.com/docs/">التوثيق</a> · <a href="https://my.wasfor.com/plans">الأسعار</a></p>
 
-[ابدأ مجاناً](https://my.wasfor.com/register) · [عرض مباشر](https://www.wasfor.com/#demo) · [التوثيق](https://www.wasfor.com/docs/) · [الأسعار](https://my.wasfor.com/plans)
+---
 
 ## التثبيت بأمر واحد
 
@@ -45,6 +43,8 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 تتوفر اللوحة والموقع الرسمي بـ124 لغة، بما في ذلك تخطيطات RTL. وتحصل الخطط المجانية والمدفوعة على التغطية اللغوية نفسها.
 
 يُصان هذا الملف بـ20 لغة. والقائمة الكاملة متاحة على [wasfor.com](https://www.wasfor.com/).
+
+---
 
 ## لماذا WasFor
 
@@ -96,6 +96,8 @@ REST API موثّق ومفاتيح محدودة النطاق للتجهيز وا
 
 الخطط والحصص وأدوات الموزّعين متاحة في الخطط المدفوعة.
 
+---
+
 ## التثبيت في 8–12 دقيقة
 
 المتطلبات:
@@ -119,6 +121,8 @@ REST API موثّق ومفاتيح محدودة النطاق للتجهيز وا
 
 [افتح عرض المستخدم](https://www.wasfor.com/user-demo/) · [افتح عرض المسؤول](https://www.wasfor.com/admin-demo/)
 
+---
+
 ## خطط بسيطة
 
 | الخطة | من | أبرز الميزات |
@@ -138,6 +142,8 @@ REST API موثّق ومفاتيح محدودة النطاق للتجهيز وا
 - شيفرة المثبّت متاحة للفحص والتدقيق
 - دعم `--dry-run` و`--uninstall`
 - لا حاجة إلى control plane من المورّد
+
+---
 
 ## الأسئلة الشائعة
 
@@ -164,6 +170,8 @@ Debian 12 وUbuntu 22.04+، على amd64 وarm64.
 ## مزيد من اللغات
 
 تدعم اللوحة 124 لغة. ويُصان هذا الملف بـ20 لغة؛ والقائمة الكاملة متاحة على [wasfor.com](https://www.wasfor.com/).
+
+---
 
 ## الترخيص
 

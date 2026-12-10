@@ -1,18 +1,16 @@
-# WasFor Server Panel
+<h1 align="center">WasFor Server Panel</h1>
 
-**웹사이트, Docker, 격리된 Linux 컨테이너를 위한 셀프 호스팅 패널 — 124개 언어, AI+ 기본 포함, 무료로 시작.**
+<p align="center"><strong>웹사이트, Docker, 격리된 Linux 컨테이너를 위한 셀프 호스팅 패널 — 124개 언어, AI+ 기본 포함, 무료로 시작.</strong></p>
 
 명령 하나로 전체 스택을 설치합니다. SaaS 컨트롤 플레인도, 계정별 라이선스 비용도 없습니다. 데이터는 항상 여러분의 서버에 남습니다.
 
-`Free plan` · `124 languages` · `AI+ included` · `Debian 12 / Ubuntu 22.04+` · `amd64 / arm64`
+<p align="center"><code>Free plan</code> · <code>124 languages</code> · <code>AI+ included</code> · <code>Debian 12 / Ubuntu 22.04+</code> · <code>amd64 / arm64</code></p>
 
-[العربية](README.ar.md) · [Deutsch](README.de.md) · [English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
+<p align="center"><a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a> · <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 
-<p align="center">
-  <img src="https://www.wasfor.com/assets/img/icon-192.png" width="88" height="88" alt="WasFor Server Panel">
-</p>
+<p align="center"><a href="https://my.wasfor.com/register">무료로 시작하기</a> · <a href="https://www.wasfor.com/#demo">라이브 데모</a> · <a href="https://www.wasfor.com/docs/">문서</a> · <a href="https://my.wasfor.com/plans">요금</a></p>
 
-[무료로 시작하기](https://my.wasfor.com/register) · [라이브 데모](https://www.wasfor.com/#demo) · [문서](https://www.wasfor.com/docs/) · [요금](https://my.wasfor.com/plans)
+---
 
 ## 명령 하나로 설치
 
@@ -45,6 +43,8 @@ Debian 12와 Ubuntu 22.04+, amd64와 arm64를 지원합니다.
 패널과 공식 사이트는 RTL 레이아웃을 포함해 124개 언어를 지원합니다. 무료와 유료 요금제의 언어 지원 범위는 동일합니다.
 
 이 README는 20개 언어로 유지됩니다. 전체 목록은 [wasfor.com](https://www.wasfor.com/)에서 확인하세요.
+
+---
 
 ## WasFor를 선택하는 이유
 
@@ -96,6 +96,8 @@ acme.sh로 인증서를 자동 발급·갱신하거나 직접 업로드할 수 �
 
 요금제, 할당량, 리셀러 도구는 유료 요금제에서 제공됩니다.
 
+---
+
 ## 8–12분 만에 설치
 
 요구 사항:
@@ -119,6 +121,8 @@ acme.sh로 인증서를 자동 발급·갱신하거나 직접 업로드할 수 �
 
 [사용자 데모 열기](https://www.wasfor.com/user-demo/) · [관리자 데모 열기](https://www.wasfor.com/admin-demo/)
 
+---
+
 ## 단순한 요금제
 
 | 요금제 | 시작가 | 주요 내용 |
@@ -138,6 +142,8 @@ acme.sh로 인증서를 자동 발급·갱신하거나 직접 업로드할 수 �
 - 설치 스크립트 소스 공개 및 감사 가능
 - `--dry-run`과 `--uninstall` 지원
 - 벤더 컨트롤 플레인 불필요
+
+---
 
 ## 자주 묻는 질문
 
@@ -164,6 +170,8 @@ Debian 12와 Ubuntu 22.04+, amd64와 arm64입니다.
 ## 더 많은 언어
 
 패널은 124개 언어를 지원합니다. 이 README는 20개 언어로 유지되며, 전체 목록은 [wasfor.com](https://www.wasfor.com/)에서 확인할 수 있습니다.
+
+---
 
 ## 라이선스
 

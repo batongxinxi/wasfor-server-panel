@@ -1,18 +1,16 @@
-# WasFor Server Panel
+<h1 align="center">WasFor Server Panel</h1>
 
-**वेबसाइट, Docker और अलग-थलग Linux कंटेनर के लिए self-hosted होस्टिंग पैनल — 124 भाषाएँ, AI+ शामिल, शुरुआत मुफ़्त।**
+<p align="center"><strong>वेबसाइट, Docker और अलग-थलग Linux कंटेनर के लिए self-hosted होस्टिंग पैनल — 124 भाषाएँ, AI+ शामिल, शुरुआत मुफ़्त।</strong></p>
 
 एक ही कमांड से पूरा स्टैक इंस्टॉल करें। न कोई SaaS control plane, न प्रति-अकाउंट लाइसेंस शुल्क। आपका डेटा आपके ही सर्वर पर रहता है।
 
-`Free plan` · `124 languages` · `AI+ included` · `Debian 12 / Ubuntu 22.04+` · `amd64 / arm64`
+<p align="center"><code>Free plan</code> · <code>124 languages</code> · <code>AI+ included</code> · <code>Debian 12 / Ubuntu 22.04+</code> · <code>amd64 / arm64</code></p>
 
-[العربية](README.ar.md) · [Deutsch](README.de.md) · [English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
+<p align="center"><a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a> · <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 
-<p align="center">
-  <img src="https://www.wasfor.com/assets/img/icon-192.png" width="88" height="88" alt="WasFor Server Panel">
-</p>
+<p align="center"><a href="https://my.wasfor.com/register">मुफ़्त शुरू करें</a> · <a href="https://www.wasfor.com/#demo">लाइव डेमो</a> · <a href="https://www.wasfor.com/docs/">दस्तावेज़</a> · <a href="https://my.wasfor.com/plans">मूल्य</a></p>
 
-[मुफ़्त शुरू करें](https://my.wasfor.com/register) · [लाइव डेमो](https://www.wasfor.com/#demo) · [दस्तावेज़](https://www.wasfor.com/docs/) · [मूल्य](https://my.wasfor.com/plans)
+---
 
 ## एक कमांड में इंस्टॉल
 
@@ -45,6 +43,8 @@ Debian 12 और Ubuntu 22.04+ पर, amd64 और arm64 दोनों पर
 पैनल और आधिकारिक साइट 124 भाषाओं में उपलब्ध हैं, RTL लेआउट सहित। मुफ़्त और पेड प्लान को समान भाषा कवरेज मिलता है।
 
 यह README 20 भाषाओं में बनाए रखा जाता है। पूरी सूची [wasfor.com](https://www.wasfor.com/) पर उपलब्ध है।
+
+---
 
 ## WasFor क्यों चुनें
 
@@ -96,6 +96,8 @@ acme.sh से सर्टिफ़िकेट अपने आप जार�
 
 प्लान, कोटा और रीसेलर टूलिंग पेड प्लान में उपलब्ध हैं।
 
+---
+
 ## 8–12 मिनट में इंस्टॉल
 
 ज़रूरतें:
@@ -119,6 +121,8 @@ acme.sh से सर्टिफ़िकेट अपने आप जार�
 
 [यूज़र डेमो खोलें](https://www.wasfor.com/user-demo/) · [एडमिन डेमो खोलें](https://www.wasfor.com/admin-demo/)
 
+---
+
 ## सीधे-सादे प्लान
 
 | प्लान | शुरुआत | मुख्य बातें |
@@ -138,6 +142,8 @@ acme.sh से सर्टिफ़िकेट अपने आप जार�
 - इंस्टॉलर का सोर्स सार्वजनिक और ऑडिट-योग्य
 - `--dry-run` और `--uninstall` समर्थित
 - किसी वेंडर control plane की ज़रूरत नहीं
+
+---
 
 ## अक्सर पूछे जाने वाले सवाल
 
@@ -164,6 +170,8 @@ Debian 12 और Ubuntu 22.04+, amd64 और arm64 पर।
 ## और भाषाएँ
 
 पैनल 124 भाषाओं का समर्थन करता है। यह README 20 भाषाओं में बनाए रखा जाता है; पूरी सूची [wasfor.com](https://www.wasfor.com/) पर है।
+
+---
 
 ## लाइसेंस
 

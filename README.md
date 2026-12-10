@@ -1,18 +1,16 @@
-# WasFor Server Panel
+<h1 align="center">WasFor Server Panel</h1>
 
-**Self-hosted hosting panel for websites, Docker and isolated Linux containers — 124 languages, AI+ included, free to start.**
+<p align="center"><strong>Self-hosted hosting panel for websites, Docker and isolated Linux containers — 124 languages, AI+ included, free to start.</strong></p>
 
 Install the full stack with one command. No SaaS control plane. No per-account licensing. Your data stays on your server.
 
-`Free plan` · `124 languages` · `AI+ included` · `Debian 12 / Ubuntu 22.04+` · `amd64 / arm64`
+<p align="center"><code>Free plan</code> · <code>124 languages</code> · <code>AI+ included</code> · <code>Debian 12 / Ubuntu 22.04+</code> · <code>amd64 / arm64</code></p>
 
-[العربية](README.ar.md) · [Deutsch](README.de.md) · [English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
+<p align="center"><a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a> · <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 
-<p align="center">
-  <img src="https://www.wasfor.com/assets/img/icon-192.png" width="88" height="88" alt="WasFor Server Panel">
-</p>
+<p align="center"><a href="https://my.wasfor.com/register">Start free</a> · <a href="https://www.wasfor.com/#demo">Live demo</a> · <a href="https://www.wasfor.com/docs/">Documentation</a> · <a href="https://my.wasfor.com/plans">Pricing</a></p>
 
-[Start free](https://my.wasfor.com/register) · [Live demo](https://www.wasfor.com/#demo) · [Documentation](https://www.wasfor.com/docs/) · [Pricing](https://my.wasfor.com/plans)
+---
 
 ## Install in one command
 
@@ -45,6 +43,8 @@ Paid plans add system containers, Docker apps, backups, scheduled tasks, reselle
 The panel and the official site are available in 124 languages, including RTL layouts. Free and paid plans get the same language coverage.
 
 This README is maintained in 20 languages. The full list is available at [wasfor.com](https://www.wasfor.com/).
+
+---
 
 ## Why WasFor
 
@@ -96,6 +96,8 @@ A documented REST API and scoped keys for provisioning, billing and monitoring.
 
 Plans, quotas and reseller tooling are available on paid plans.
 
+---
+
 ## Install in 8–12 minutes
 
 Requirements:
@@ -119,6 +121,8 @@ Two read-only demos run on real data — no sign-up, no email, no waiting.
 
 [Open user demo](https://www.wasfor.com/user-demo/) · [Open admin demo](https://www.wasfor.com/admin-demo/)
 
+---
+
 ## Simple plans
 
 | Plan | From | Highlights |
@@ -138,6 +142,8 @@ Yearly and 3-year billing save up to 50%. Prices are USD list prices; see the si
 - Installer source is public and auditable
 - `--dry-run` and `--uninstall` supported
 - No vendor control plane required
+
+---
 
 ## FAQ
 
@@ -164,6 +170,8 @@ Debian 12 and Ubuntu 22.04+, on amd64 and arm64.
 ## More languages
 
 The panel supports 124 languages. This README is maintained in 20 languages; the complete list is available at [wasfor.com](https://www.wasfor.com/).
+
+---
 
 ## License
 

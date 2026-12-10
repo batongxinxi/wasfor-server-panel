@@ -1,18 +1,16 @@
-# WasFor Server Panel
+<h1 align="center">WasFor Server Panel</h1>
 
-**Panneau d'hébergement auto-hébergé pour sites web, Docker et conteneurs Linux isolés — 124 langues, AI+ inclus, gratuit pour commencer.**
+<p align="center"><strong>Panneau d'hébergement auto-hébergé pour sites web, Docker et conteneurs Linux isolés — 124 langues, AI+ inclus, gratuit pour commencer.</strong></p>
 
 Installez toute la stack en une seule commande. Pas de control plane SaaS. Pas de licence par compte. Vos données restent sur votre serveur.
 
-`Free plan` · `124 languages` · `AI+ included` · `Debian 12 / Ubuntu 22.04+` · `amd64 / arm64`
+<p align="center"><code>Free plan</code> · <code>124 languages</code> · <code>AI+ included</code> · <code>Debian 12 / Ubuntu 22.04+</code> · <code>amd64 / arm64</code></p>
 
-[العربية](README.ar.md) · [Deutsch](README.de.md) · [English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
+<p align="center"><a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a> · <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 
-<p align="center">
-  <img src="https://www.wasfor.com/assets/img/icon-192.png" width="88" height="88" alt="WasFor Server Panel">
-</p>
+<p align="center"><a href="https://my.wasfor.com/register">Commencer gratuitement</a> · <a href="https://www.wasfor.com/#demo">Démo en ligne</a> · <a href="https://www.wasfor.com/docs/">Documentation</a> · <a href="https://my.wasfor.com/plans">Tarifs</a></p>
 
-[Commencer gratuitement](https://my.wasfor.com/register) · [Démo en ligne](https://www.wasfor.com/#demo) · [Documentation](https://www.wasfor.com/docs/) · [Tarifs](https://my.wasfor.com/plans)
+---
 
 ## Installation en une commande
 
@@ -45,6 +43,8 @@ Les offres payantes ajoutent les conteneurs système, les applications Docker, l
 Le panneau et le site officiel sont disponibles en 124 langues, y compris les mises en page RTL. Les offres gratuite et payantes bénéficient de la même couverture linguistique.
 
 Ce README est maintenu en 20 langues. La liste complète est disponible sur [wasfor.com](https://www.wasfor.com/).
+
+---
 
 ## Pourquoi WasFor
 
@@ -96,6 +96,8 @@ Une API REST documentée et des clés à portée limitée pour le provisionnemen
 
 Offres, quotas et outils revendeur sont disponibles dans les offres payantes.
 
+---
+
 ## Installation en 8 à 12 minutes
 
 Prérequis :
@@ -119,6 +121,8 @@ Deux démos en lecture seule tournent sur de vraies données — sans inscriptio
 
 [Ouvrir la démo utilisateur](https://www.wasfor.com/user-demo/) · [Ouvrir la démo admin](https://www.wasfor.com/admin-demo/)
 
+---
+
 ## Des offres simples
 
 | Offre | À partir de | Points clés |
@@ -138,6 +142,8 @@ La facturation annuelle et sur 3 ans permet d'économiser jusqu'à 50%. Les prix
 - Le code de l'installeur est public et auditable
 - `--dry-run` et `--uninstall` pris en charge
 - Aucun control plane éditeur nécessaire
+
+---
 
 ## FAQ
 
@@ -164,6 +170,8 @@ Debian 12 et Ubuntu 22.04+, sur amd64 et arm64.
 ## Autres langues
 
 Le panneau prend en charge 124 langues. Ce README est maintenu en 20 langues ; la liste complète est disponible sur [wasfor.com](https://www.wasfor.com/).
+
+---
 
 ## Licence
 

@@ -1,18 +1,16 @@
-# WasFor Server Panel
+<h1 align="center">WasFor Server Panel</h1>
 
-**Pannello di hosting self-hosted per siti web, Docker e container Linux isolati — 124 lingue, AI+ incluso, gratis per iniziare.**
+<p align="center"><strong>Pannello di hosting self-hosted per siti web, Docker e container Linux isolati — 124 lingue, AI+ incluso, gratis per iniziare.</strong></p>
 
 Installa l'intero stack con un solo comando. Nessun control plane SaaS. Nessuna licenza per account. I tuoi dati restano sul tuo server.
 
-`Free plan` · `124 languages` · `AI+ included` · `Debian 12 / Ubuntu 22.04+` · `amd64 / arm64`
+<p align="center"><code>Free plan</code> · <code>124 languages</code> · <code>AI+ included</code> · <code>Debian 12 / Ubuntu 22.04+</code> · <code>amd64 / arm64</code></p>
 
-[العربية](README.ar.md) · [Deutsch](README.de.md) · [English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
+<p align="center"><a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a> · <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 
-<p align="center">
-  <img src="https://www.wasfor.com/assets/img/icon-192.png" width="88" height="88" alt="WasFor Server Panel">
-</p>
+<p align="center"><a href="https://my.wasfor.com/register">Inizia gratis</a> · <a href="https://www.wasfor.com/#demo">Demo dal vivo</a> · <a href="https://www.wasfor.com/docs/">Documentazione</a> · <a href="https://my.wasfor.com/plans">Prezzi</a></p>
 
-[Inizia gratis](https://my.wasfor.com/register) · [Demo dal vivo](https://www.wasfor.com/#demo) · [Documentazione](https://www.wasfor.com/docs/) · [Prezzi](https://my.wasfor.com/plans)
+---
 
 ## Installazione con un solo comando
 
@@ -45,6 +43,8 @@ I piani a pagamento aggiungono container di sistema, app Docker, backup, attivit
 Il pannello e il sito ufficiale sono disponibili in 124 lingue, inclusi i layout RTL. I piani gratuiti e a pagamento hanno la stessa copertura linguistica.
 
 Questo README è mantenuto in 20 lingue. L'elenco completo è su [wasfor.com](https://www.wasfor.com/).
+
+---
 
 ## Perché scegliere WasFor
 
@@ -96,6 +96,8 @@ Una REST API documentata e chiavi con ambito limitato per provisioning, fatturaz
 
 Piani, quote e strumenti per rivenditori sono disponibili nei piani a pagamento.
 
+---
+
 ## Installazione in 8–12 minuti
 
 Requisiti:
@@ -119,6 +121,8 @@ Due demo in sola lettura funzionano su dati reali: nessuna registrazione, nessun
 
 [Apri la demo utente](https://www.wasfor.com/user-demo/) · [Apri la demo admin](https://www.wasfor.com/admin-demo/)
 
+---
+
 ## Piani semplici
 
 | Piano | Da | In evidenza |
@@ -138,6 +142,8 @@ La fatturazione annuale e a 3 anni fa risparmiare fino al 50%. I prezzi sono di 
 - Il codice dell'installer è pubblico e verificabile
 - Supporto a `--dry-run` e `--uninstall`
 - Nessun control plane del fornitore richiesto
+
+---
 
 ## FAQ
 
@@ -164,6 +170,8 @@ Debian 12 e Ubuntu 22.04+, su amd64 e arm64.
 ## Altre lingue
 
 Il pannello supporta 124 lingue. Questo README è mantenuto in 20 lingue; l'elenco completo è su [wasfor.com](https://www.wasfor.com/).
+
+---
 
 ## Licenza
 

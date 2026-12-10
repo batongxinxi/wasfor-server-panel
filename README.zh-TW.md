@@ -1,18 +1,16 @@
-# WasFor Server Panel
+<h1 align="center">WasFor Server Panel</h1>
 
-**自架式主機面板，統一管理網站、Docker 與隔離 Linux 容器 —— 124 種語言，內建 AI+，免費起步。**
+<p align="center"><strong>自架式主機面板，統一管理網站、Docker 與隔離 Linux 容器 —— 124 種語言，內建 AI+，免費起步。</strong></p>
 
 用一行指令就能部署完整環境。沒有 SaaS 控制平面，不按帳號收取授權費。資料始終留在你自己的伺服器上。
 
-`Free plan` · `124 languages` · `AI+ included` · `Debian 12 / Ubuntu 22.04+` · `amd64 / arm64`
+<p align="center"><code>Free plan</code> · <code>124 languages</code> · <code>AI+ included</code> · <code>Debian 12 / Ubuntu 22.04+</code> · <code>amd64 / arm64</code></p>
 
-[العربية](README.ar.md) · [Deutsch](README.de.md) · [English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
+<p align="center"><a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a> · <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 
-<p align="center">
-  <img src="https://www.wasfor.com/assets/img/icon-192.png" width="88" height="88" alt="WasFor Server Panel">
-</p>
+<p align="center"><a href="https://my.wasfor.com/register">免費開始</a> · <a href="https://www.wasfor.com/#demo">線上示範</a> · <a href="https://www.wasfor.com/docs/">文件</a> · <a href="https://my.wasfor.com/plans">價格</a></p>
 
-[免費開始](https://my.wasfor.com/register) · [線上示範](https://www.wasfor.com/#demo) · [文件](https://www.wasfor.com/docs/) · [價格](https://my.wasfor.com/plans)
+---
 
 ## 一行指令完成安裝
 
@@ -45,6 +43,8 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 面板與官方網站皆支援 124 種語言，包含 RTL 版面。免費與付費方案的語言涵蓋範圍完全相同。
 
 本 README 以 20 種語言維護，完整清單請見 [wasfor.com](https://www.wasfor.com/)。
+
+---
 
 ## 為什麼選擇 WasFor
 
@@ -96,6 +96,8 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 
 方案、配額與經銷商工具在付費方案中提供。
 
+---
+
 ## 8–12 分鐘完成安裝
 
 環境需求：
@@ -119,6 +121,8 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 
 [開啟使用者示範](https://www.wasfor.com/user-demo/) · [開啟管理示範](https://www.wasfor.com/admin-demo/)
 
+---
+
 ## 簡單透明的方案
 
 | 方案 | 起價 | 重點 |
@@ -138,6 +142,8 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 - 安裝腳本原始碼公開，可自行稽核
 - 支援 `--dry-run` 與 `--uninstall`
 - 不需廠商控制平面
+
+---
 
 ## 常見問題
 
@@ -164,6 +170,8 @@ Debian 12 與 Ubuntu 22.04+，涵蓋 amd64 與 arm64。
 ## 更多語言
 
 面板支援 124 種語言。本 README 以 20 種語言維護，完整清單請見 [wasfor.com](https://www.wasfor.com/)。
+
+---
 
 ## 授權
 

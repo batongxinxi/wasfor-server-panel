@@ -1,18 +1,16 @@
-# WasFor Server Panel
+<h1 align="center">WasFor Server Panel</h1>
 
-**Web siteleri, Docker ve izole Linux konteynerleri için kendi sunucunuzda çalışan hosting paneli — 124 dil, AI+ dahil, ücretsiz başlayın.**
+<p align="center"><strong>Web siteleri, Docker ve izole Linux konteynerleri için kendi sunucunuzda çalışan hosting paneli — 124 dil, AI+ dahil, ücretsiz başlayın.</strong></p>
 
 Tüm yığını tek komutla kurun. SaaS control plane yok. Hesap başına lisans yok. Verileriniz kendi sunucunuzda kalır.
 
-`Free plan` · `124 languages` · `AI+ included` · `Debian 12 / Ubuntu 22.04+` · `amd64 / arm64`
+<p align="center"><code>Free plan</code> · <code>124 languages</code> · <code>AI+ included</code> · <code>Debian 12 / Ubuntu 22.04+</code> · <code>amd64 / arm64</code></p>
 
-[العربية](README.ar.md) · [Deutsch](README.de.md) · [English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
+<p align="center"><a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a> · <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 
-<p align="center">
-  <img src="https://www.wasfor.com/assets/img/icon-192.png" width="88" height="88" alt="WasFor Server Panel">
-</p>
+<p align="center"><a href="https://my.wasfor.com/register">Ücretsiz başlayın</a> · <a href="https://www.wasfor.com/#demo">Canlı demo</a> · <a href="https://www.wasfor.com/docs/">Dokümantasyon</a> · <a href="https://my.wasfor.com/plans">Fiyatlandırma</a></p>
 
-[Ücretsiz başlayın](https://my.wasfor.com/register) · [Canlı demo](https://www.wasfor.com/#demo) · [Dokümantasyon](https://www.wasfor.com/docs/) · [Fiyatlandırma](https://my.wasfor.com/plans)
+---
 
 ## Tek komutla kurulum
 
@@ -45,6 +43,8 @@ Debian 12 ve Ubuntu 22.04+ üzerinde, amd64 ve arm64 mimarilerinde desteklenir.
 Panel ve resmi site, RTL düzenleri dahil olmak üzere 124 dilde kullanılabilir. Ücretsiz ve ücretli planlar aynı dil kapsamına sahiptir.
 
 Bu README 20 dilde sürdürülüyor. Tam liste [wasfor.com](https://www.wasfor.com/) adresinde.
+
+---
 
 ## Neden WasFor
 
@@ -96,6 +96,8 @@ Provisioning, faturalama ve izleme için belgelenmiş bir REST API ve kapsamı s
 
 Planlar, kotalar ve bayi araçları ücretli planlarda sunulur.
 
+---
+
 ## 8–12 dakikada kurulum
 
 Gereksinimler:
@@ -119,6 +121,8 @@ Kurulum programı idempotenttir: güncellemek için aynı komutu yeniden çalı�
 
 [Kullanıcı demosunu açın](https://www.wasfor.com/user-demo/) · [Yönetici demosunu açın](https://www.wasfor.com/admin-demo/)
 
+---
+
 ## Sade planlar
 
 | Plan | Başlangıç | Öne çıkanlar |
@@ -138,6 +142,8 @@ Yıllık ve 3 yıllık faturalamada %50'ye varan tasarruf. Fiyatlar USD liste fi
 - Kurulum betiğinin kaynak kodu açık ve denetlenebilir
 - `--dry-run` ve `--uninstall` desteklenir
 - Satıcı control plane gerekmez
+
+---
 
 ## Sıkça sorulan sorular
 
@@ -164,6 +170,8 @@ Debian 12 ve Ubuntu 22.04+, amd64 ve arm64 üzerinde.
 ## Daha fazla dil
 
 Panel 124 dili destekler. Bu README 20 dilde sürdürülüyor; tam liste [wasfor.com](https://www.wasfor.com/) adresinde.
+
+---
 
 ## Lisans
 

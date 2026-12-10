@@ -1,18 +1,16 @@
-# WasFor Server Panel
+<h1 align="center">WasFor Server Panel</h1>
 
-**Bảng điều khiển hosting tự vận hành (self-hosted) cho website, Docker và các container Linux biệt lập — 124 ngôn ngữ, tích hợp sẵn AI+, dùng miễn phí để bắt đầu.**
+<p align="center"><strong>Bảng điều khiển hosting tự vận hành (self-hosted) cho website, Docker và các container Linux biệt lập — 124 ngôn ngữ, tích hợp sẵn AI+, dùng miễn phí để bắt đầu.</strong></p>
 
 Cài đặt toàn bộ hệ thống chỉ với một lệnh. Không cần control plane SaaS, không thu phí bản quyền theo tài khoản. Dữ liệu luôn nằm trên máy chủ của bạn.
 
-`Free plan` · `124 languages` · `AI+ included` · `Debian 12 / Ubuntu 22.04+` · `amd64 / arm64`
+<p align="center"><code>Free plan</code> · <code>124 languages</code> · <code>AI+ included</code> · <code>Debian 12 / Ubuntu 22.04+</code> · <code>amd64 / arm64</code></p>
 
-[العربية](README.ar.md) · [Deutsch](README.de.md) · [English](README.md) · [Español](README.es.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
+<p align="center"><a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a> · <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 
-<p align="center">
-  <img src="https://www.wasfor.com/assets/img/icon-192.png" width="88" height="88" alt="WasFor Server Panel">
-</p>
+<p align="center"><a href="https://my.wasfor.com/register">Bắt đầu miễn phí</a> · <a href="https://www.wasfor.com/#demo">Bản demo trực tiếp</a> · <a href="https://www.wasfor.com/docs/">Tài liệu</a> · <a href="https://my.wasfor.com/plans">Bảng giá</a></p>
 
-[Bắt đầu miễn phí](https://my.wasfor.com/register) · [Bản demo trực tiếp](https://www.wasfor.com/#demo) · [Tài liệu](https://www.wasfor.com/docs/) · [Bảng giá](https://my.wasfor.com/plans)
+---
 
 ## Cài đặt bằng một lệnh
 
@@ -45,6 +43,8 @@ Gói trả phí bổ sung container hệ thống, ứng dụng Docker, sao lưu,
 Bảng điều khiển và trang chủ chính thức hỗ trợ 124 ngôn ngữ, bao gồm bố cục RTL. Gói miễn phí và gói trả phí có cùng phạm vi ngôn ngữ.
 
 README này được duy trì bằng 20 ngôn ngữ. Danh sách đầy đủ có tại [wasfor.com](https://www.wasfor.com/).
+
+---
 
 ## Vì sao chọn WasFor
 
@@ -96,6 +96,8 @@ REST API có tài liệu đầy đủ và key giới hạn phạm vi cho provisi
 
 Gói, hạn mức và công cụ cho đại lý có trong các gói trả phí.
 
+---
+
 ## Cài đặt trong 8–12 phút
 
 Yêu cầu:
@@ -119,6 +121,8 @@ Hai bản demo chỉ đọc chạy trên dữ liệu thật — không đăng k�
 
 [Mở demo người dùng](https://www.wasfor.com/user-demo/) · [Mở demo quản trị](https://www.wasfor.com/admin-demo/)
 
+---
+
 ## Gói dịch vụ đơn giản
 
 | Gói | Từ | Điểm chính |
@@ -138,6 +142,8 @@ Thanh toán theo năm và 3 năm tiết kiệm tới 50%. Giá là giá niêm y�
 - Mã nguồn trình cài đặt công khai, có thể kiểm toán
 - Hỗ trợ `--dry-run` và `--uninstall`
 - Không cần control plane của nhà cung cấp
+
+---
 
 ## Câu hỏi thường gặp
 
@@ -164,6 +170,8 @@ Debian 12 và Ubuntu 22.04+, trên amd64 và arm64.
 ## Thêm ngôn ngữ
 
 Bảng điều khiển hỗ trợ 124 ngôn ngữ. README này được duy trì bằng 20 ngôn ngữ; danh sách đầy đủ có tại [wasfor.com](https://www.wasfor.com/).
+
+---
 
 ## Giấy phép
 
