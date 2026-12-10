@@ -4,15 +4,20 @@
 
 Installeer de volledige stack met één commando. Geen SaaS-control plane. Geen licenties per account. Je data blijft op je eigen server.
 
-<p align="center"><code>Free plan</code> · <code>124 languages</code> · <code>AI+ included</code> · <code>Debian 12 / Ubuntu 22.04+</code> · <code>amd64 / arm64</code></p>
+<p align="center"><code>🆓 Voor altijd gratis</code> · <code>124 languages</code> · <code>AI+ included</code> · <code>Debian 12 / Ubuntu 22.04+</code> · <code>amd64 / arm64</code></p>
 
-<p align="center"><a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a> · <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
+<p align="center">
+<a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a><br>
+<a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a><br>
+<a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a><br>
+<a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
+</p>
 
 <p align="center"><a href="https://my.wasfor.com/register">Gratis starten</a> · <a href="https://www.wasfor.com/#demo">Live demo</a> · <a href="https://www.wasfor.com/docs/">Documentatie</a> · <a href="https://my.wasfor.com/plans">Prijzen</a></p>
 
 ---
 
-## Installatie met één commando
+## 🚀 Installatie met één commando
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/main/install.sh | bash
@@ -22,23 +27,23 @@ Wil je eerst meekijken? Download het script, controleer `SHA256SUMS` en voer het
 
 Ondersteunt Debian 12 en Ubuntu 22.04+, op amd64 en arm64.
 
-## Gratis abonnement, geen creditcard
+## 🆓 Voor altijd gratis, geen creditcard
 
-Het gratis abonnement is een echt abonnement, geen proefperiode:
+Het gratis plan is voor altijd gratis — geen proefperiode.
 
-- 1 gebruiker
-- 1 website
-- 1 database
-- 1 mailbox
-- AI+-assistent inbegrepen
-- Volledig paneel met 124 talen
-- Geen creditcard nodig
+- 👤 1 gebruiker
+- 🌐 1 website
+- 🗄️ 1 database
+- ✉️ 1 mailbox
+- 🤖 AI+-assistent inbegrepen
+- 🌍 Volledig paneel met 124 talen
+- 💳 Geen creditcard nodig
 
 Betaalde abonnementen voegen systeemcontainers, Docker-apps, back-ups, geplande taken, resellers, multi-node en white-label toe.
 
 [Gratis account aanmaken](https://my.wasfor.com/register)
 
-## 124 talen in elk abonnement
+## 🌍 124 talen in elk abonnement
 
 Het paneel en de officiële site zijn beschikbaar in 124 talen, inclusief RTL-layouts. Gratis en betaalde abonnementen hebben dezelfde taaldekking.
 
@@ -46,51 +51,51 @@ Deze README wordt in 20 talen bijgehouden. De volledige lijst staat op [wasfor.c
 
 ---
 
-## Waarom WasFor
+## ⚡ Waarom WasFor
 
-- **Eén paneel, vier workloads** — serverbeheer, websites, Docker-apps en geïsoleerde Linux-containers.
-- **Snel door ontwerp** — p95 rond 38 ms in onze benchmarks, met OPcache, geïndexeerde queries en lui geladen vertalingen.
-- **Standaard veilig** — 2FA, RBAC, API-sleutels met beperkte reikwijdte, SSH-hardening en een volledig auditlog.
+- 🧩 **Eén paneel, vier workloads** — serverbeheer, websites, Docker-apps en geïsoleerde Linux-containers.
+- ⚡ **Snel door ontwerp** — p95 rond 38 ms in onze benchmarks, met OPcache, geïndexeerde queries en lui geladen vertalingen.
+- 🛡️ **Standaard veilig** — 2FA, RBAC, API-sleutels met beperkte reikwijdte, SSH-hardening en een volledig auditlog.
 
-## Alles in één console
+## 🧰 Alles in één console
 
-### Websites en domeinen
+### 🌐 Websites en domeinen
 
 Sites met één klik, met PHP 7.4–8.5, MySQL of MariaDB. vhosts en rewrite-regels worden automatisch gegenereerd.
 
-### Docker-appstore
+### 🐳 Docker-appstore
 
 Meer dan 200 geselecteerde self-hosted apps — Nextcloud, Gitea, GitLab, n8n, WordPress, databases en observability — met gegenereerde inloggegevens, gemapte poorten en herstartbeleid.
 
-### Geïsoleerde systeemcontainers
+### 📦 Geïsoleerde systeemcontainers
 
 Volledige Linux-containers met eigen SSH-poort, cgroup-limieten voor CPU en geheugen, schijfquota, persistente poortmapping en reset met één klik.
 
-### AI+-assistent
+### 🤖 AI+-assistent
 
 Gebruik je eigen sleutel voor OpenAI, Anthropic, Google, xAI, DeepSeek, Mistral, Qwen, Moonshot, Zhipu, Groq, OpenRouter of Together, of draai lokale Ollama. Beperkt tot één site, container of Docker-app legt hij fouten uit en zet hij wijzigingen klaar ter beoordeling.
 
-### SSL binnen seconden
+### 🔐 SSL binnen seconden
 
 Certificaten automatisch uitgeven en verlengen met acme.sh, of je eigen certificaat uploaden.
 
-### Back-ups en self-healing
+### 💾 Back-ups en self-healing
 
 Geplande back-ups met herstel in één klik, plus health checks die inconsistenties automatisch herstellen.
 
-### Mail en DNS
+### ✉️ Mail en DNS
 
 Mailboxen, forwarders, SPF/DKIM-advies en DNS-records vanuit dezelfde console.
 
-### Bestandsbeheer
+### 📁 Bestandsbeheer
 
 Bladeren, bewerken, uploaden en uitpakken van bestanden in je eigen mappenstructuur, direct in de browser.
 
-### Alleen meldingen die ertoe doen
+### 🚨 Alleen meldingen die ertoe doen
 
 Meldingsregels en een centraal meldingencentrum, zodat incidenten jou bereiken voordat je klanten het merken.
 
-### API en automatisering
+### 🔌 API en automatisering
 
 Een gedocumenteerde REST API en sleutels met beperkte reikwijdte voor provisioning, facturatie en monitoring.
 
@@ -98,54 +103,60 @@ Abonnementen, quota en reseller-tools zijn beschikbaar in de betaalde abonnement
 
 ---
 
-## Installatie in 8–12 minuten
+## 🖥️ Installatie in 8–12 minuten
 
 Vereisten:
 
-- Debian 12 of Ubuntu 22.04+
-- 2 vCPU, 2 GB RAM, 20 GB vrije schijfruimte
-- Root- of sudo-toegang, schone server aanbevolen
-- Uitgaand HTTPS voor pakketten en licentiecontrole
+- 🐧 Debian 12 of Ubuntu 22.04+
+- 🖥️ 2 vCPU, 2 GB RAM, 20 GB vrije schijfruimte
+- 🔑 Root- of sudo-toegang, schone server aanbevolen
+- 🌐 Uitgaand HTTPS voor pakketten en licentiecontrole
 
 Het commando installeert OpenLiteSpeed met PHP 8.3, MariaDB, phpMyAdmin 5.2 met alle 42 taalpakketten, de mailstack, SSL-automatisering en geplande back-ups, en start daarna het paneel op een willekeurige hoge poort met een eerste-start-wizard.
 
 De installer is idempotent: voer hetzelfde commando opnieuw uit om bij te werken. Websites, databases en mail blijven behouden. Er is geen apart upgrade-commando.
 
-## Probeer beide consoles vóór de installatie
+## 👀 Probeer beide consoles vóór de installatie
 
 Twee read-only demo's draaien op echte data — geen registratie, geen e-mail, geen wachttijd.
 
-- **Gebruikersconsole** — sites, databases, mail, SSL, bestanden, cron en back-ups
-- **Beheerconsole** — nodes, gebruikers, pakketten, firewall, meldingen en auditlog
-- **Echte UI met 124 talen** — wissel van taal in de demo
+- 🖥️ **Gebruikersconsole** — sites, databases, mail, SSL, bestanden, cron en back-ups
+- 🛠️ **Beheerconsole** — nodes, gebruikers, pakketten, firewall, meldingen en auditlog
+- 🌍 **Echte UI met 124 talen** — wissel van taal in de demo
 
 [Gebruikersdemo openen](https://www.wasfor.com/user-demo/) · [Beheerdemo openen](https://www.wasfor.com/admin-demo/)
 
 ---
 
-## Eenvoudige abonnementen
+## 💎 Eenvoudige abonnementen
 
-| Abonnement | Vanaf | Hoogtepunten |
-|---|---|---|
-| Free | $0 | 1 gebruiker, 1 site, 1 database, 1 mailbox, AI+, 124 talen |
-| Standard | $9.95/mo | Onbeperkt sites, databases en mailboxen, 1 Docker-app, 1 systeemcontainer, back-ups, cron |
-| Premium | $19.95/mo | Onbeperkt gebruikers, sites, databases, mailboxen, Docker-apps en systeemcontainers |
+### 💎 Free — $0
+
+- 1 gebruiker, 1 site, 1 database, 1 mailbox, AI+, 124 talen
+
+### 💎 Standard — $9.95/mo
+
+- Onbeperkt sites, databases en mailboxen, 1 Docker-app, 1 systeemcontainer, back-ups, cron
+
+### 💎 Premium — $19.95/mo
+
+- Onbeperkt gebruikers, sites, databases, mailboxen, Docker-apps en systeemcontainers
 
 Jaarlijkse en 3-jarige facturatie bespaart tot 50%. Prijzen zijn USD-lijstprijzen; zie de site voor actuele prijzen.
 
 [Abonnementen vergelijken](https://my.wasfor.com/plans)
 
-## Beveiliging en vertrouwen
+## 🔒 Beveiliging en vertrouwen
 
-- 2FA, RBAC, API-sleutels met beperkte reikwijdte en een volledig auditlog
-- SSH-hardening en replay-bestendige sessies
-- De broncode van de installer is openbaar en controleerbaar
-- `--dry-run` en `--uninstall` worden ondersteund
-- Geen control plane van een leverancier nodig
+- 🔐 2FA, RBAC, API-sleutels met beperkte reikwijdte en een volledig auditlog
+- 🛡️ SSH-hardening en replay-bestendige sessies
+- 📜 De broncode van de installer is openbaar en controleerbaar
+- ✅ `--dry-run` en `--uninstall` worden ondersteund
+- ☁️ Geen control plane van een leverancier nodig
 
 ---
 
-## FAQ
+## ❓ FAQ
 
 **Is het gratis abonnement echt gratis?**
 
@@ -167,13 +178,15 @@ Nee. WasFor is propriëtaire software. Het installatiescript is openbaar zodat j
 
 Debian 12 en Ubuntu 22.04+, op amd64 en arm64.
 
-## Meer talen
+## 🌐 Meer talen
 
 Het paneel ondersteunt 124 talen. Deze README wordt in 20 talen bijgehouden; de volledige lijst staat op [wasfor.com](https://www.wasfor.com/).
 
+<p align="center"><a href="https://my.wasfor.com/register">Gratis starten</a> · <a href="https://www.wasfor.com/#demo">Live demo</a> · <a href="https://www.wasfor.com/docs/">Documentatie</a> · <a href="https://my.wasfor.com/plans">Prijzen</a></p>
+
 ---
 
-## Licentie
+## 📄 Licentie
 
 Proprietary. All rights reserved.
 
