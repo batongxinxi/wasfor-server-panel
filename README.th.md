@@ -13,7 +13,9 @@
 <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
-<p align="center"><a href="https://my.wasfor.com/register">เริ่มใช้ฟรี</a> · <a href="https://www.wasfor.com/#demo">เดโมสด</a> · <a href="https://www.wasfor.com/docs/">เอกสาร</a> · <a href="https://my.wasfor.com/plans">ราคา</a></p>
+<p align="center"><a href="https://www.wasfor.com/languages/">🌐 ภาษาเพิ่มเติม</a></p>
+
+<p align="center"><a href="https://www.wasfor.com/th/#install">เริ่มใช้ฟรี</a> · <a href="https://www.wasfor.com/#demo">เดโมสด</a> · <a href="https://www.wasfor.com/docs/">เอกสาร</a> · <a href="https://www.wasfor.com/th/#pricing">ราคา</a></p>
 
 ---
 
@@ -41,13 +43,13 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 
 แพ็กเกจแบบชำระเงินเพิ่มคอนเทนเนอร์ระบบ แอป Docker การสำรองข้อมูล งานตามกำหนดการ ตัวแทนจำหน่าย หลายโหนด และ white-label
 
-[สร้างบัญชีฟรี](https://my.wasfor.com/register)
+[สร้างบัญชีฟรี](https://www.wasfor.com/th/#install)
 
 ## 🌍 124 ภาษาในทุกแพ็กเกจ
 
 แผงควบคุมและเว็บไซต์ทางการรองรับ 124 ภาษา รวมถึงเลย์เอาต์ RTL แพ็กเกจฟรีและแบบชำระเงินได้ความครอบคลุมภาษาเท่ากัน
 
-README นี้ดูแลใน 20 ภาษา ดูรายการทั้งหมดได้ที่ [wasfor.com](https://www.wasfor.com/)
+README นี้ดูแลใน 20 ภาษา ดูรายการทั้งหมดได้ที่ [wasfor.com](https://www.wasfor.com/languages/)
 
 ---
 
@@ -144,7 +146,7 @@ REST API ที่มีเอกสารครบและคีย์แบ�
 
 ชำระรายปีและ 3 ปีประหยัดได้ถึง 50% ราคาเป็นราคาป้ายตามรายการ USD ดูราคาปัจจุบันได้ที่เว็บไซต์
 
-[เปรียบเทียบแพ็กเกจ](https://my.wasfor.com/plans)
+[เปรียบเทียบแพ็กเกจ](https://www.wasfor.com/th/#pricing)
 
 ## 🔒 ความปลอดภัยและความน่าเชื่อถือ
 
@@ -180,9 +182,9 @@ Debian 12 และ Ubuntu 22.04+ ทั้ง amd64 และ arm64
 
 ## 🌐 ภาษาอื่น ๆ
 
-แผงควบคุมรองรับ 124 ภาษา README นี้ดูแลใน 20 ภาษา ดูรายการทั้งหมดได้ที่ [wasfor.com](https://www.wasfor.com/)
+แผงควบคุมรองรับ 124 ภาษา README นี้ดูแลใน 20 ภาษา ดูรายการทั้งหมดได้ที่ [wasfor.com](https://www.wasfor.com/languages/)
 
-<p align="center"><a href="https://my.wasfor.com/register">เริ่มใช้ฟรี</a> · <a href="https://www.wasfor.com/#demo">เดโมสด</a> · <a href="https://www.wasfor.com/docs/">เอกสาร</a> · <a href="https://my.wasfor.com/plans">ราคา</a></p>
+<p align="center"><a href="https://www.wasfor.com/th/#install">เริ่มใช้ฟรี</a> · <a href="https://www.wasfor.com/#demo">เดโมสด</a> · <a href="https://www.wasfor.com/docs/">เอกสาร</a> · <a href="https://www.wasfor.com/th/#pricing">ราคา</a></p>
 
 ---
 

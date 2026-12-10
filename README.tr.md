@@ -13,7 +13,9 @@ Tüm yığını tek komutla kurun. SaaS control plane yok. Hesap başına lisans
 <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
-<p align="center"><a href="https://my.wasfor.com/register">Ücretsiz başlayın</a> · <a href="https://www.wasfor.com/#demo">Canlı demo</a> · <a href="https://www.wasfor.com/docs/">Dokümantasyon</a> · <a href="https://my.wasfor.com/plans">Fiyatlandırma</a></p>
+<p align="center"><a href="https://www.wasfor.com/languages/">🌐 Daha fazla dil</a></p>
+
+<p align="center"><a href="https://www.wasfor.com/tr/#install">Ücretsiz başlayın</a> · <a href="https://www.wasfor.com/#demo">Canlı demo</a> · <a href="https://www.wasfor.com/docs/">Dokümantasyon</a> · <a href="https://www.wasfor.com/tr/#pricing">Fiyatlandırma</a></p>
 
 ---
 
@@ -41,13 +43,13 @@ Debian 12 ve Ubuntu 22.04+ üzerinde, amd64 ve arm64 mimarilerinde desteklenir.
 
 Ücretli planlar sistem konteynerleri, Docker uygulamaları, yedeklemeler, zamanlanmış görevler, bayiler, çok düğüm ve white-label özelliklerini ekler.
 
-[Ücretsiz hesap oluşturun](https://my.wasfor.com/register)
+[Ücretsiz hesap oluşturun](https://www.wasfor.com/tr/#install)
 
 ## 🌍 Her planda 124 dil
 
 Panel ve resmi site, RTL düzenleri dahil olmak üzere 124 dilde kullanılabilir. Ücretsiz ve ücretli planlar aynı dil kapsamına sahiptir.
 
-Bu README 20 dilde sürdürülüyor. Tam liste [wasfor.com](https://www.wasfor.com/) adresinde.
+Bu README 20 dilde sürdürülüyor. Tam liste [wasfor.com](https://www.wasfor.com/languages/) adresinde.
 
 ---
 
@@ -144,7 +146,7 @@ Kurulum programı idempotenttir: güncellemek için aynı komutu yeniden çalı�
 
 Yıllık ve 3 yıllık faturalamada %50'ye varan tasarruf. Fiyatlar USD liste fiyatlarıdır; güncel fiyatlar için siteye bakın.
 
-[Planları karşılaştırın](https://my.wasfor.com/plans)
+[Planları karşılaştırın](https://www.wasfor.com/tr/#pricing)
 
 ## 🔒 Güvenlik ve güven
 
@@ -180,9 +182,9 @@ Debian 12 ve Ubuntu 22.04+, amd64 ve arm64 üzerinde.
 
 ## 🌐 Daha fazla dil
 
-Panel 124 dili destekler. Bu README 20 dilde sürdürülüyor; tam liste [wasfor.com](https://www.wasfor.com/) adresinde.
+Panel 124 dili destekler. Bu README 20 dilde sürdürülüyor; tam liste [wasfor.com](https://www.wasfor.com/languages/) adresinde.
 
-<p align="center"><a href="https://my.wasfor.com/register">Ücretsiz başlayın</a> · <a href="https://www.wasfor.com/#demo">Canlı demo</a> · <a href="https://www.wasfor.com/docs/">Dokümantasyon</a> · <a href="https://my.wasfor.com/plans">Fiyatlandırma</a></p>
+<p align="center"><a href="https://www.wasfor.com/tr/#install">Ücretsiz başlayın</a> · <a href="https://www.wasfor.com/#demo">Canlı demo</a> · <a href="https://www.wasfor.com/docs/">Dokümantasyon</a> · <a href="https://www.wasfor.com/tr/#pricing">Fiyatlandırma</a></p>
 
 ---
 

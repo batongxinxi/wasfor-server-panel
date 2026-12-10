@@ -13,7 +13,9 @@ Installeer de volledige stack met één commando. Geen SaaS-control plane. Geen 
 <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
-<p align="center"><a href="https://my.wasfor.com/register">Gratis starten</a> · <a href="https://www.wasfor.com/#demo">Live demo</a> · <a href="https://www.wasfor.com/docs/">Documentatie</a> · <a href="https://my.wasfor.com/plans">Prijzen</a></p>
+<p align="center"><a href="https://www.wasfor.com/languages/">🌐 Meer talen</a></p>
+
+<p align="center"><a href="https://www.wasfor.com/nl/#install">Gratis starten</a> · <a href="https://www.wasfor.com/#demo">Live demo</a> · <a href="https://www.wasfor.com/docs/">Documentatie</a> · <a href="https://www.wasfor.com/nl/#pricing">Prijzen</a></p>
 
 ---
 
@@ -41,13 +43,13 @@ Het gratis plan is voor altijd gratis — geen proefperiode.
 
 Betaalde abonnementen voegen systeemcontainers, Docker-apps, back-ups, geplande taken, resellers, multi-node en white-label toe.
 
-[Gratis account aanmaken](https://my.wasfor.com/register)
+[Gratis account aanmaken](https://www.wasfor.com/nl/#install)
 
 ## 🌍 124 talen in elk abonnement
 
 Het paneel en de officiële site zijn beschikbaar in 124 talen, inclusief RTL-layouts. Gratis en betaalde abonnementen hebben dezelfde taaldekking.
 
-Deze README wordt in 20 talen bijgehouden. De volledige lijst staat op [wasfor.com](https://www.wasfor.com/).
+Deze README wordt in 20 talen bijgehouden. De volledige lijst staat op [wasfor.com](https://www.wasfor.com/languages/).
 
 ---
 
@@ -144,7 +146,7 @@ Twee read-only demo's draaien op echte data — geen registratie, geen e-mail, g
 
 Jaarlijkse en 3-jarige facturatie bespaart tot 50%. Prijzen zijn USD-lijstprijzen; zie de site voor actuele prijzen.
 
-[Abonnementen vergelijken](https://my.wasfor.com/plans)
+[Abonnementen vergelijken](https://www.wasfor.com/nl/#pricing)
 
 ## 🔒 Beveiliging en vertrouwen
 
@@ -180,9 +182,9 @@ Debian 12 en Ubuntu 22.04+, op amd64 en arm64.
 
 ## 🌐 Meer talen
 
-Het paneel ondersteunt 124 talen. Deze README wordt in 20 talen bijgehouden; de volledige lijst staat op [wasfor.com](https://www.wasfor.com/).
+Het paneel ondersteunt 124 talen. Deze README wordt in 20 talen bijgehouden; de volledige lijst staat op [wasfor.com](https://www.wasfor.com/languages/).
 
-<p align="center"><a href="https://my.wasfor.com/register">Gratis starten</a> · <a href="https://www.wasfor.com/#demo">Live demo</a> · <a href="https://www.wasfor.com/docs/">Documentatie</a> · <a href="https://my.wasfor.com/plans">Prijzen</a></p>
+<p align="center"><a href="https://www.wasfor.com/nl/#install">Gratis starten</a> · <a href="https://www.wasfor.com/#demo">Live demo</a> · <a href="https://www.wasfor.com/docs/">Documentatie</a> · <a href="https://www.wasfor.com/nl/#pricing">Prijzen</a></p>
 
 ---
 

@@ -13,7 +13,9 @@ Cài đặt toàn bộ hệ thống chỉ với một lệnh. Không cần contr
 <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
-<p align="center"><a href="https://my.wasfor.com/register">Bắt đầu miễn phí</a> · <a href="https://www.wasfor.com/#demo">Bản demo trực tiếp</a> · <a href="https://www.wasfor.com/docs/">Tài liệu</a> · <a href="https://my.wasfor.com/plans">Bảng giá</a></p>
+<p align="center"><a href="https://www.wasfor.com/languages/">🌐 Thêm ngôn ngữ</a></p>
+
+<p align="center"><a href="https://www.wasfor.com/vi/#install">Bắt đầu miễn phí</a> · <a href="https://www.wasfor.com/#demo">Bản demo trực tiếp</a> · <a href="https://www.wasfor.com/docs/">Tài liệu</a> · <a href="https://www.wasfor.com/vi/#pricing">Bảng giá</a></p>
 
 ---
 
@@ -41,13 +43,13 @@ Gói miễn phí là miễn phí mãi mãi — không phải bản dùng thử.
 
 Gói trả phí bổ sung container hệ thống, ứng dụng Docker, sao lưu, tác vụ theo lịch, đại lý, đa node và white-label.
 
-[Tạo tài khoản miễn phí](https://my.wasfor.com/register)
+[Tạo tài khoản miễn phí](https://www.wasfor.com/vi/#install)
 
 ## 🌍 124 ngôn ngữ trong mọi gói
 
 Bảng điều khiển và trang chủ chính thức hỗ trợ 124 ngôn ngữ, bao gồm bố cục RTL. Gói miễn phí và gói trả phí có cùng phạm vi ngôn ngữ.
 
-README này được duy trì bằng 20 ngôn ngữ. Danh sách đầy đủ có tại [wasfor.com](https://www.wasfor.com/).
+README này được duy trì bằng 20 ngôn ngữ. Danh sách đầy đủ có tại [wasfor.com](https://www.wasfor.com/languages/).
 
 ---
 
@@ -144,7 +146,7 @@ Hai bản demo chỉ đọc chạy trên dữ liệu thật — không đăng k�
 
 Thanh toán theo năm và 3 năm tiết kiệm tới 50%. Giá là giá niêm yết USD; xem giá hiện hành trên trang web.
 
-[So sánh các gói](https://my.wasfor.com/plans)
+[So sánh các gói](https://www.wasfor.com/vi/#pricing)
 
 ## 🔒 Bảo mật và độ tin cậy
 
@@ -180,9 +182,9 @@ Debian 12 và Ubuntu 22.04+, trên amd64 và arm64.
 
 ## 🌐 Thêm ngôn ngữ
 
-Bảng điều khiển hỗ trợ 124 ngôn ngữ. README này được duy trì bằng 20 ngôn ngữ; danh sách đầy đủ có tại [wasfor.com](https://www.wasfor.com/).
+Bảng điều khiển hỗ trợ 124 ngôn ngữ. README này được duy trì bằng 20 ngôn ngữ; danh sách đầy đủ có tại [wasfor.com](https://www.wasfor.com/languages/).
 
-<p align="center"><a href="https://my.wasfor.com/register">Bắt đầu miễn phí</a> · <a href="https://www.wasfor.com/#demo">Bản demo trực tiếp</a> · <a href="https://www.wasfor.com/docs/">Tài liệu</a> · <a href="https://my.wasfor.com/plans">Bảng giá</a></p>
+<p align="center"><a href="https://www.wasfor.com/vi/#install">Bắt đầu miễn phí</a> · <a href="https://www.wasfor.com/#demo">Bản demo trực tiếp</a> · <a href="https://www.wasfor.com/docs/">Tài liệu</a> · <a href="https://www.wasfor.com/vi/#pricing">Bảng giá</a></p>
 
 ---
 

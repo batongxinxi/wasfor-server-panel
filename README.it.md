@@ -13,7 +13,9 @@ Installa l'intero stack con un solo comando. Nessun control plane SaaS. Nessuna 
 <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
-<p align="center"><a href="https://my.wasfor.com/register">Inizia gratis</a> · <a href="https://www.wasfor.com/#demo">Demo dal vivo</a> · <a href="https://www.wasfor.com/docs/">Documentazione</a> · <a href="https://my.wasfor.com/plans">Prezzi</a></p>
+<p align="center"><a href="https://www.wasfor.com/languages/">🌐 Altre lingue</a></p>
+
+<p align="center"><a href="https://www.wasfor.com/it/#install">Inizia gratis</a> · <a href="https://www.wasfor.com/#demo">Demo dal vivo</a> · <a href="https://www.wasfor.com/docs/">Documentazione</a> · <a href="https://www.wasfor.com/it/#pricing">Prezzi</a></p>
 
 ---
 
@@ -41,13 +43,13 @@ Il piano gratuito è gratis per sempre, non una prova.
 
 I piani a pagamento aggiungono container di sistema, app Docker, backup, attività pianificate, rivenditori, multi-nodo e white-label.
 
-[Crea un account gratuito](https://my.wasfor.com/register)
+[Crea un account gratuito](https://www.wasfor.com/it/#install)
 
 ## 🌍 124 lingue in ogni piano
 
 Il pannello e il sito ufficiale sono disponibili in 124 lingue, inclusi i layout RTL. I piani gratuiti e a pagamento hanno la stessa copertura linguistica.
 
-Questo README è mantenuto in 20 lingue. L'elenco completo è su [wasfor.com](https://www.wasfor.com/).
+Questo README è mantenuto in 20 lingue. L'elenco completo è su [wasfor.com](https://www.wasfor.com/languages/).
 
 ---
 
@@ -144,7 +146,7 @@ Due demo in sola lettura funzionano su dati reali: nessuna registrazione, nessun
 
 La fatturazione annuale e a 3 anni fa risparmiare fino al 50%. I prezzi sono di listino in USD; consulta il sito per i prezzi attuali.
 
-[Confronta i piani](https://my.wasfor.com/plans)
+[Confronta i piani](https://www.wasfor.com/it/#pricing)
 
 ## 🔒 Sicurezza e affidabilità
 
@@ -180,9 +182,9 @@ Debian 12 e Ubuntu 22.04+, su amd64 e arm64.
 
 ## 🌐 Altre lingue
 
-Il pannello supporta 124 lingue. Questo README è mantenuto in 20 lingue; l'elenco completo è su [wasfor.com](https://www.wasfor.com/).
+Il pannello supporta 124 lingue. Questo README è mantenuto in 20 lingue; l'elenco completo è su [wasfor.com](https://www.wasfor.com/languages/).
 
-<p align="center"><a href="https://my.wasfor.com/register">Inizia gratis</a> · <a href="https://www.wasfor.com/#demo">Demo dal vivo</a> · <a href="https://www.wasfor.com/docs/">Documentazione</a> · <a href="https://my.wasfor.com/plans">Prezzi</a></p>
+<p align="center"><a href="https://www.wasfor.com/it/#install">Inizia gratis</a> · <a href="https://www.wasfor.com/#demo">Demo dal vivo</a> · <a href="https://www.wasfor.com/docs/">Documentazione</a> · <a href="https://www.wasfor.com/it/#pricing">Prezzi</a></p>
 
 ---
 

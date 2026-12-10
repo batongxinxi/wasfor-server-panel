@@ -13,7 +13,9 @@
 <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
-<p align="center"><a href="https://my.wasfor.com/register">무료로 시작하기</a> · <a href="https://www.wasfor.com/#demo">라이브 데모</a> · <a href="https://www.wasfor.com/docs/">문서</a> · <a href="https://my.wasfor.com/plans">요금</a></p>
+<p align="center"><a href="https://www.wasfor.com/languages/">🌐 더 많은 언어</a></p>
+
+<p align="center"><a href="https://www.wasfor.com/ko/#install">무료로 시작하기</a> · <a href="https://www.wasfor.com/#demo">라이브 데모</a> · <a href="https://www.wasfor.com/docs/">문서</a> · <a href="https://www.wasfor.com/ko/#pricing">요금</a></p>
 
 ---
 
@@ -41,13 +43,13 @@ Debian 12와 Ubuntu 22.04+, amd64와 arm64를 지원합니다.
 
 유료 요금제에서는 시스템 컨테이너, Docker 앱, 백업, 예약 작업, 리셀러, 멀티 노드, 화이트 라벨을 사용할 수 있습니다.
 
-[무료 계정 만들기](https://my.wasfor.com/register)
+[무료 계정 만들기](https://www.wasfor.com/ko/#install)
 
 ## 🌍 모든 요금제에 124개 언어
 
 패널과 공식 사이트는 RTL 레이아웃을 포함해 124개 언어를 지원합니다. 무료와 유료 요금제의 언어 지원 범위는 동일합니다.
 
-이 README는 20개 언어로 유지됩니다. 전체 목록은 [wasfor.com](https://www.wasfor.com/)에서 확인하세요.
+이 README는 20개 언어로 유지됩니다. 전체 목록은 [wasfor.com](https://www.wasfor.com/languages/)에서 확인하세요.
 
 ---
 
@@ -144,7 +146,7 @@ acme.sh로 인증서를 자동 발급·갱신하거나 직접 업로드할 수 �
 
 연간 결제와 3년 결제 시 최대 50% 절약됩니다. 가격은 USD 정가이며, 최신 가격은 사이트에서 확인하세요.
 
-[요금제 비교](https://my.wasfor.com/plans)
+[요금제 비교](https://www.wasfor.com/ko/#pricing)
 
 ## 🔒 보안과 신뢰
 
@@ -180,9 +182,9 @@ Debian 12와 Ubuntu 22.04+, amd64와 arm64입니다.
 
 ## 🌐 더 많은 언어
 
-패널은 124개 언어를 지원합니다. 이 README는 20개 언어로 유지되며, 전체 목록은 [wasfor.com](https://www.wasfor.com/)에서 확인할 수 있습니다.
+패널은 124개 언어를 지원합니다. 이 README는 20개 언어로 유지되며, 전체 목록은 [wasfor.com](https://www.wasfor.com/languages/)에서 확인할 수 있습니다.
 
-<p align="center"><a href="https://my.wasfor.com/register">무료로 시작하기</a> · <a href="https://www.wasfor.com/#demo">라이브 데모</a> · <a href="https://www.wasfor.com/docs/">문서</a> · <a href="https://my.wasfor.com/plans">요금</a></p>
+<p align="center"><a href="https://www.wasfor.com/ko/#install">무료로 시작하기</a> · <a href="https://www.wasfor.com/#demo">라이브 데모</a> · <a href="https://www.wasfor.com/docs/">문서</a> · <a href="https://www.wasfor.com/ko/#pricing">요금</a></p>
 
 ---
 

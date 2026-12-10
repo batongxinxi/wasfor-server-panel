@@ -13,7 +13,9 @@
 <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
-<p align="center"><a href="https://my.wasfor.com/register">免費開始</a> · <a href="https://www.wasfor.com/#demo">線上示範</a> · <a href="https://www.wasfor.com/docs/">文件</a> · <a href="https://my.wasfor.com/plans">價格</a></p>
+<p align="center"><a href="https://www.wasfor.com/languages/">🌐 選擇更多語言</a></p>
+
+<p align="center"><a href="https://www.wasfor.com/zh-tw/#install">免費開始</a> · <a href="https://www.wasfor.com/#demo">線上示範</a> · <a href="https://www.wasfor.com/docs/">文件</a> · <a href="https://www.wasfor.com/zh-tw/#pricing">價格</a></p>
 
 ---
 
@@ -41,13 +43,13 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 
 付費方案提供系統容器、Docker 應用程式、備份、排程工作、經銷商、多節點與白牌。
 
-[建立免費帳號](https://my.wasfor.com/register)
+[建立免費帳號](https://www.wasfor.com/zh-tw/#install)
 
 ## 🌍 每個方案都提供 124 種語言
 
 面板與官方網站皆支援 124 種語言，包含 RTL 版面。免費與付費方案的語言涵蓋範圍完全相同。
 
-本 README 以 20 種語言維護，完整清單請見 [wasfor.com](https://www.wasfor.com/)。
+本 README 以 20 種語言維護，完整清單請見 [wasfor.com](https://www.wasfor.com/languages/)。
 
 ---
 
@@ -144,7 +146,7 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 
 年繳與三年繳最高可省 50%。價格為美元牌價，最新價格請見官網。
 
-[比較方案](https://my.wasfor.com/plans)
+[比較方案](https://www.wasfor.com/zh-tw/#pricing)
 
 ## 🔒 安全與信任
 
@@ -180,9 +182,9 @@ Debian 12 與 Ubuntu 22.04+，涵蓋 amd64 與 arm64。
 
 ## 🌐 更多語言
 
-面板支援 124 種語言。本 README 以 20 種語言維護，完整清單請見 [wasfor.com](https://www.wasfor.com/)。
+面板支援 124 種語言。本 README 以 20 種語言維護，完整清單請見 [wasfor.com](https://www.wasfor.com/languages/)。
 
-<p align="center"><a href="https://my.wasfor.com/register">免費開始</a> · <a href="https://www.wasfor.com/#demo">線上示範</a> · <a href="https://www.wasfor.com/docs/">文件</a> · <a href="https://my.wasfor.com/plans">價格</a></p>
+<p align="center"><a href="https://www.wasfor.com/zh-tw/#install">免費開始</a> · <a href="https://www.wasfor.com/#demo">線上示範</a> · <a href="https://www.wasfor.com/docs/">文件</a> · <a href="https://www.wasfor.com/zh-tw/#pricing">價格</a></p>
 
 ---
 

@@ -13,7 +13,9 @@
 <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
-<p align="center"><a href="https://my.wasfor.com/register">ابدأ مجاناً</a> · <a href="https://www.wasfor.com/#demo">عرض مباشر</a> · <a href="https://www.wasfor.com/docs/">التوثيق</a> · <a href="https://my.wasfor.com/plans">الأسعار</a></p>
+<p align="center"><a href="https://www.wasfor.com/languages/">🌐 المزيد من اللغات</a></p>
+
+<p align="center"><a href="https://www.wasfor.com/ar/#install">ابدأ مجاناً</a> · <a href="https://www.wasfor.com/#demo">عرض مباشر</a> · <a href="https://www.wasfor.com/docs/">التوثيق</a> · <a href="https://www.wasfor.com/ar/#pricing">الأسعار</a></p>
 
 ---
 
@@ -41,13 +43,13 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 
 تضيف الخطط المدفوعة حاويات النظام وتطبيقات Docker والنسخ الاحتياطي والمهام المجدولة والموزّعين وتعدد العُقد والعلامة البيضاء.
 
-[أنشئ حساباً مجانياً](https://my.wasfor.com/register)
+[أنشئ حساباً مجانياً](https://www.wasfor.com/ar/#install)
 
 ## 🌍 124 لغة في كل خطة
 
 تتوفر اللوحة والموقع الرسمي بـ124 لغة، بما في ذلك تخطيطات RTL. وتحصل الخطط المجانية والمدفوعة على التغطية اللغوية نفسها.
 
-يُصان هذا الملف بـ20 لغة. والقائمة الكاملة متاحة على [wasfor.com](https://www.wasfor.com/).
+يُصان هذا الملف بـ20 لغة. والقائمة الكاملة متاحة على [wasfor.com](https://www.wasfor.com/languages/).
 
 ---
 
@@ -144,7 +146,7 @@ REST API موثّق ومفاتيح محدودة النطاق للتجهيز وا
 
 توفّر الفوترة السنوية والفوترة لثلاث سنوات حتى 50%. الأسعار هي أسعار القائمة بالدولار الأمريكي؛ راجع الموقع للأسعار الحالية.
 
-[قارن الخطط](https://my.wasfor.com/plans)
+[قارن الخطط](https://www.wasfor.com/ar/#pricing)
 
 ## 🔒 الأمان والثقة
 
@@ -180,9 +182,9 @@ Debian 12 وUbuntu 22.04+، على amd64 وarm64.
 
 ## 🌐 مزيد من اللغات
 
-تدعم اللوحة 124 لغة. ويُصان هذا الملف بـ20 لغة؛ والقائمة الكاملة متاحة على [wasfor.com](https://www.wasfor.com/).
+تدعم اللوحة 124 لغة. ويُصان هذا الملف بـ20 لغة؛ والقائمة الكاملة متاحة على [wasfor.com](https://www.wasfor.com/languages/).
 
-<p align="center"><a href="https://my.wasfor.com/register">ابدأ مجاناً</a> · <a href="https://www.wasfor.com/#demo">عرض مباشر</a> · <a href="https://www.wasfor.com/docs/">التوثيق</a> · <a href="https://my.wasfor.com/plans">الأسعار</a></p>
+<p align="center"><a href="https://www.wasfor.com/ar/#install">ابدأ مجاناً</a> · <a href="https://www.wasfor.com/#demo">عرض مباشر</a> · <a href="https://www.wasfor.com/docs/">التوثيق</a> · <a href="https://www.wasfor.com/ar/#pricing">الأسعار</a></p>
 
 ---
 

@@ -13,7 +13,9 @@
 <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
-<p align="center"><a href="https://my.wasfor.com/register">Начать бесплатно</a> · <a href="https://www.wasfor.com/#demo">Живая демо-версия</a> · <a href="https://www.wasfor.com/docs/">Документация</a> · <a href="https://my.wasfor.com/plans">Цены</a></p>
+<p align="center"><a href="https://www.wasfor.com/languages/">🌐 Больше языков</a></p>
+
+<p align="center"><a href="https://www.wasfor.com/ru/#install">Начать бесплатно</a> · <a href="https://www.wasfor.com/#demo">Живая демо-версия</a> · <a href="https://www.wasfor.com/docs/">Документация</a> · <a href="https://www.wasfor.com/ru/#pricing">Цены</a></p>
 
 ---
 
@@ -41,13 +43,13 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 
 Платные тарифы добавляют системные контейнеры, приложения Docker, резервные копии, задачи по расписанию, реселлеров, мультиузлы и white-label.
 
-[Создать бесплатный аккаунт](https://my.wasfor.com/register)
+[Создать бесплатный аккаунт](https://www.wasfor.com/ru/#install)
 
 ## 🌍 124 языка в каждом тарифе
 
 Панель и официальный сайт доступны на 124 языках, включая RTL-раскладки. Бесплатный и платные тарифы получают одинаковое покрытие языков.
 
-Этот README поддерживается на 20 языках. Полный список — на [wasfor.com](https://www.wasfor.com/).
+Этот README поддерживается на 20 языках. Полный список — на [wasfor.com](https://www.wasfor.com/languages/).
 
 ---
 
@@ -144,7 +146,7 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 
 Годовая оплата и оплата за 3 года экономят до 50%. Цены — каталожные в USD; актуальные цены смотрите на сайте.
 
-[Сравнить тарифы](https://my.wasfor.com/plans)
+[Сравнить тарифы](https://www.wasfor.com/ru/#pricing)
 
 ## 🔒 Безопасность и доверие
 
@@ -180,9 +182,9 @@ Debian 12 и Ubuntu 22.04+, на amd64 и arm64.
 
 ## 🌐 Другие языки
 
-Панель поддерживает 124 языка. Этот README поддерживается на 20 языках; полный список — на [wasfor.com](https://www.wasfor.com/).
+Панель поддерживает 124 языка. Этот README поддерживается на 20 языках; полный список — на [wasfor.com](https://www.wasfor.com/languages/).
 
-<p align="center"><a href="https://my.wasfor.com/register">Начать бесплатно</a> · <a href="https://www.wasfor.com/#demo">Живая демо-версия</a> · <a href="https://www.wasfor.com/docs/">Документация</a> · <a href="https://my.wasfor.com/plans">Цены</a></p>
+<p align="center"><a href="https://www.wasfor.com/ru/#install">Начать бесплатно</a> · <a href="https://www.wasfor.com/#demo">Живая демо-версия</a> · <a href="https://www.wasfor.com/docs/">Документация</a> · <a href="https://www.wasfor.com/ru/#pricing">Цены</a></p>
 
 ---
 

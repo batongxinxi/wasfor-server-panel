@@ -13,7 +13,9 @@
 <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
-<p align="center"><a href="https://my.wasfor.com/register">無料で始める</a> · <a href="https://www.wasfor.com/#demo">ライブデモ</a> · <a href="https://www.wasfor.com/docs/">ドキュメント</a> · <a href="https://my.wasfor.com/plans">料金</a></p>
+<p align="center"><a href="https://www.wasfor.com/languages/">🌐 さらに多くの言語</a></p>
+
+<p align="center"><a href="https://www.wasfor.com/ja/#install">無料で始める</a> · <a href="https://www.wasfor.com/#demo">ライブデモ</a> · <a href="https://www.wasfor.com/docs/">ドキュメント</a> · <a href="https://www.wasfor.com/ja/#pricing">料金</a></p>
 
 ---
 
@@ -41,13 +43,13 @@ Debian 12 と Ubuntu 22.04+、amd64 と arm64 に対応しています。
 
 有料プランでは、システムコンテナ、Docker アプリ、バックアップ、スケジュールタスク、リセラー、マルチノード、ホワイトラベルが利用できます。
 
-[無料アカウントを作成](https://my.wasfor.com/register)
+[無料アカウントを作成](https://www.wasfor.com/ja/#install)
 
 ## 🌍 すべてのプランで 124 言語
 
 パネルと公式サイトは 124 言語に対応し、RTL レイアウトも含まれます。無料プランと有料プランで言語対応に差はありません。
 
-この README は 20 言語で維持されています。全リストは [wasfor.com](https://www.wasfor.com/) でご確認ください。
+この README は 20 言語で維持されています。全リストは [wasfor.com](https://www.wasfor.com/languages/) でご確認ください。
 
 ---
 
@@ -144,7 +146,7 @@ acme.sh による証明書の自動発行・更新、または独自証明書の
 
 年払い・3 年払いで最大 50% お得です。価格は USD の定価です。最新の価格はサイトをご確認ください。
 
-[プランを比較](https://my.wasfor.com/plans)
+[プランを比較](https://www.wasfor.com/ja/#pricing)
 
 ## 🔒 セキュリティと信頼性
 
@@ -180,9 +182,9 @@ Debian 12 と Ubuntu 22.04+、amd64 と arm64 です。
 
 ## 🌐 その他の言語
 
-パネルは 124 言語に対応しています。この README は 20 言語で維持されており、完全なリストは [wasfor.com](https://www.wasfor.com/) にあります。
+パネルは 124 言語に対応しています。この README は 20 言語で維持されており、完全なリストは [wasfor.com](https://www.wasfor.com/languages/) にあります。
 
-<p align="center"><a href="https://my.wasfor.com/register">無料で始める</a> · <a href="https://www.wasfor.com/#demo">ライブデモ</a> · <a href="https://www.wasfor.com/docs/">ドキュメント</a> · <a href="https://my.wasfor.com/plans">料金</a></p>
+<p align="center"><a href="https://www.wasfor.com/ja/#install">無料で始める</a> · <a href="https://www.wasfor.com/#demo">ライブデモ</a> · <a href="https://www.wasfor.com/docs/">ドキュメント</a> · <a href="https://www.wasfor.com/ja/#pricing">料金</a></p>
 
 ---
 

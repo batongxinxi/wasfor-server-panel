@@ -13,7 +13,9 @@ Install the full stack with one command. No SaaS control plane. No per-account l
 <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
-<p align="center"><a href="https://my.wasfor.com/register">Start free</a> · <a href="https://www.wasfor.com/#demo">Live demo</a> · <a href="https://www.wasfor.com/docs/">Documentation</a> · <a href="https://my.wasfor.com/plans">Pricing</a></p>
+<p align="center"><a href="https://www.wasfor.com/languages/">🌐 More languages</a></p>
+
+<p align="center"><a href="https://www.wasfor.com/#install">Start free</a> · <a href="https://www.wasfor.com/#demo">Live demo</a> · <a href="https://www.wasfor.com/docs/">Documentation</a> · <a href="https://www.wasfor.com/#pricing">Pricing</a></p>
 
 ---
 
@@ -41,13 +43,13 @@ The free plan is free forever — not a trial.
 
 Paid plans add system containers, Docker apps, backups, scheduled tasks, resellers, multi-node and white-label.
 
-[Create a free account](https://my.wasfor.com/register)
+[Create a free account](https://www.wasfor.com/#install)
 
 ## 🌍 124 languages in every plan
 
 The panel and the official site are available in 124 languages, including RTL layouts. Free and paid plans get the same language coverage.
 
-This README is maintained in 20 languages. The full list is available at [wasfor.com](https://www.wasfor.com/).
+This README is maintained in 20 languages. The full list is available at [wasfor.com](https://www.wasfor.com/languages/).
 
 ---
 
@@ -144,7 +146,7 @@ Two read-only demos run on real data — no sign-up, no email, no waiting.
 
 Yearly and 3-year billing save up to 50%. Prices are USD list prices; see the site for current pricing.
 
-[Compare plans](https://my.wasfor.com/plans)
+[Compare plans](https://www.wasfor.com/#pricing)
 
 ## 🔒 Security and trust
 
@@ -180,9 +182,9 @@ Debian 12 and Ubuntu 22.04+, on amd64 and arm64.
 
 ## 🌐 More languages
 
-The panel supports 124 languages. This README is maintained in 20 languages; the complete list is available at [wasfor.com](https://www.wasfor.com/).
+The panel supports 124 languages. This README is maintained in 20 languages; the complete list is available at [wasfor.com](https://www.wasfor.com/languages/).
 
-<p align="center"><a href="https://my.wasfor.com/register">Start free</a> · <a href="https://www.wasfor.com/#demo">Live demo</a> · <a href="https://www.wasfor.com/docs/">Documentation</a> · <a href="https://my.wasfor.com/plans">Pricing</a></p>
+<p align="center"><a href="https://www.wasfor.com/#install">Start free</a> · <a href="https://www.wasfor.com/#demo">Live demo</a> · <a href="https://www.wasfor.com/docs/">Documentation</a> · <a href="https://www.wasfor.com/#pricing">Pricing</a></p>
 
 ---
 

@@ -13,7 +13,9 @@ Pasang keseluruhan stack dengan satu arahan. Tiada control plane SaaS. Tiada les
 <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
-<p align="center"><a href="https://my.wasfor.com/register">Mula secara percuma</a> · <a href="https://www.wasfor.com/#demo">Demo langsung</a> · <a href="https://www.wasfor.com/docs/">Dokumentasi</a> · <a href="https://my.wasfor.com/plans">Harga</a></p>
+<p align="center"><a href="https://www.wasfor.com/languages/">🌐 Lebih banyak bahasa</a></p>
+
+<p align="center"><a href="https://www.wasfor.com/ms/#install">Mula secara percuma</a> · <a href="https://www.wasfor.com/#demo">Demo langsung</a> · <a href="https://www.wasfor.com/docs/">Dokumentasi</a> · <a href="https://www.wasfor.com/ms/#pricing">Harga</a></p>
 
 ---
 
@@ -41,13 +43,13 @@ Pelan percuma adalah percuma selamanya — bukan percubaan.
 
 Pelan berbayar menambah kontena sistem, aplikasi Docker, sandaran, tugas berjadual, pengedar, berbilang nod dan white-label.
 
-[Cipta akaun percuma](https://my.wasfor.com/register)
+[Cipta akaun percuma](https://www.wasfor.com/ms/#install)
 
 ## 🌍 124 bahasa dalam setiap pelan
 
 Panel dan laman rasmi tersedia dalam 124 bahasa, termasuk susun atur RTL. Pelan percuma dan berbayar mendapat liputan bahasa yang sama.
 
-README ini diselenggara dalam 20 bahasa. Senarai penuh tersedia di [wasfor.com](https://www.wasfor.com/).
+README ini diselenggara dalam 20 bahasa. Senarai penuh tersedia di [wasfor.com](https://www.wasfor.com/languages/).
 
 ---
 
@@ -144,7 +146,7 @@ Dua demo baca sahaja berjalan pada data sebenar — tiada pendaftaran, tiada e-m
 
 Pengebilan tahunan dan 3 tahun menjimatkan sehingga 50%. Harga ialah harga senarai USD; lihat laman untuk harga semasa.
 
-[Bandingkan pelan](https://my.wasfor.com/plans)
+[Bandingkan pelan](https://www.wasfor.com/ms/#pricing)
 
 ## 🔒 Keselamatan dan kepercayaan
 
@@ -180,9 +182,9 @@ Debian 12 dan Ubuntu 22.04+, pada amd64 dan arm64.
 
 ## 🌐 Bahasa lain
 
-Panel menyokong 124 bahasa. README ini diselenggara dalam 20 bahasa; senarai lengkap tersedia di [wasfor.com](https://www.wasfor.com/).
+Panel menyokong 124 bahasa. README ini diselenggara dalam 20 bahasa; senarai lengkap tersedia di [wasfor.com](https://www.wasfor.com/languages/).
 
-<p align="center"><a href="https://my.wasfor.com/register">Mula secara percuma</a> · <a href="https://www.wasfor.com/#demo">Demo langsung</a> · <a href="https://www.wasfor.com/docs/">Dokumentasi</a> · <a href="https://my.wasfor.com/plans">Harga</a></p>
+<p align="center"><a href="https://www.wasfor.com/ms/#install">Mula secara percuma</a> · <a href="https://www.wasfor.com/#demo">Demo langsung</a> · <a href="https://www.wasfor.com/docs/">Dokumentasi</a> · <a href="https://www.wasfor.com/ms/#pricing">Harga</a></p>
 
 ---
 

@@ -13,7 +13,9 @@ Instale toda a stack com um único comando. Sem control plane SaaS. Sem licencia
 <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
-<p align="center"><a href="https://my.wasfor.com/register">Começar grátis</a> · <a href="https://www.wasfor.com/#demo">Demo ao vivo</a> · <a href="https://www.wasfor.com/docs/">Documentação</a> · <a href="https://my.wasfor.com/plans">Preços</a></p>
+<p align="center"><a href="https://www.wasfor.com/languages/">🌐 Mais idiomas</a></p>
+
+<p align="center"><a href="https://www.wasfor.com/pt/#install">Começar grátis</a> · <a href="https://www.wasfor.com/#demo">Demo ao vivo</a> · <a href="https://www.wasfor.com/docs/">Documentação</a> · <a href="https://www.wasfor.com/pt/#pricing">Preços</a></p>
 
 ---
 
@@ -41,13 +43,13 @@ O plano gratuito é grátis para sempre — não é um teste.
 
 Planos pagos adicionam contêineres de sistema, apps Docker, backups, tarefas agendadas, revenda, multinó e white-label.
 
-[Criar uma conta gratuita](https://my.wasfor.com/register)
+[Criar uma conta gratuita](https://www.wasfor.com/pt/#install)
 
 ## 🌍 124 idiomas em todos os planos
 
 O painel e o site oficial estão disponíveis em 124 idiomas, incluindo layouts RTL. Planos gratuitos e pagos têm a mesma cobertura de idiomas.
 
-Este README é mantido em 20 idiomas. A lista completa está em [wasfor.com](https://www.wasfor.com/).
+Este README é mantido em 20 idiomas. A lista completa está em [wasfor.com](https://www.wasfor.com/languages/).
 
 ---
 
@@ -144,7 +146,7 @@ Duas demos somente leitura rodam com dados reais — sem cadastro, sem e-mail, s
 
 A cobrança anual e de 3 anos economiza até 50%. Os preços são de tabela em USD; consulte o site para os preços atuais.
 
-[Comparar planos](https://my.wasfor.com/plans)
+[Comparar planos](https://www.wasfor.com/pt/#pricing)
 
 ## 🔒 Segurança e confiança
 
@@ -180,9 +182,9 @@ Debian 12 e Ubuntu 22.04+, em amd64 e arm64.
 
 ## 🌐 Mais idiomas
 
-O painel suporta 124 idiomas. Este README é mantido em 20 idiomas; a lista completa está em [wasfor.com](https://www.wasfor.com/).
+O painel suporta 124 idiomas. Este README é mantido em 20 idiomas; a lista completa está em [wasfor.com](https://www.wasfor.com/languages/).
 
-<p align="center"><a href="https://my.wasfor.com/register">Começar grátis</a> · <a href="https://www.wasfor.com/#demo">Demo ao vivo</a> · <a href="https://www.wasfor.com/docs/">Documentação</a> · <a href="https://my.wasfor.com/plans">Preços</a></p>
+<p align="center"><a href="https://www.wasfor.com/pt/#install">Começar grátis</a> · <a href="https://www.wasfor.com/#demo">Demo ao vivo</a> · <a href="https://www.wasfor.com/docs/">Documentação</a> · <a href="https://www.wasfor.com/pt/#pricing">Preços</a></p>
 
 ---
 

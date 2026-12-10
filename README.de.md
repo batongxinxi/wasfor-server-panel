@@ -13,7 +13,9 @@ Der komplette Stack lässt sich mit einem Befehl installieren. Keine SaaS-Contro
 <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
-<p align="center"><a href="https://my.wasfor.com/register">Kostenlos starten</a> · <a href="https://www.wasfor.com/#demo">Live-Demo</a> · <a href="https://www.wasfor.com/docs/">Dokumentation</a> · <a href="https://my.wasfor.com/plans">Preise</a></p>
+<p align="center"><a href="https://www.wasfor.com/languages/">🌐 Weitere Sprachen</a></p>
+
+<p align="center"><a href="https://www.wasfor.com/de/#install">Kostenlos starten</a> · <a href="https://www.wasfor.com/#demo">Live-Demo</a> · <a href="https://www.wasfor.com/docs/">Dokumentation</a> · <a href="https://www.wasfor.com/de/#pricing">Preise</a></p>
 
 ---
 
@@ -41,13 +43,13 @@ Der kostenlose Tarif ist für immer kostenlos — keine Testphase.
 
 Kostenpflichtige Tarife ergänzen System-Container, Docker-Apps, Backups, geplante Aufgaben, Reseller, Multi-Node und White-Label.
 
-[Kostenloses Konto erstellen](https://my.wasfor.com/register)
+[Kostenloses Konto erstellen](https://www.wasfor.com/de/#install)
 
 ## 🌍 124 Sprachen in jedem Tarif
 
 Panel und offizielle Website sind in 124 Sprachen verfügbar, einschließlich RTL-Layouts. Kostenlose und kostenpflichtige Tarife haben denselben Sprachumfang.
 
-Diese README wird in 20 Sprachen gepflegt. Die vollständige Liste steht auf [wasfor.com](https://www.wasfor.com/).
+Diese README wird in 20 Sprachen gepflegt. Die vollständige Liste steht auf [wasfor.com](https://www.wasfor.com/languages/).
 
 ---
 
@@ -144,7 +146,7 @@ Zwei schreibgeschützte Demos laufen auf echten Daten — ohne Anmeldung, ohne E
 
 Jährliche und 3-jährige Abrechnung spart bis zu 50%. Preise sind USD-Listenpreise; aktuelle Preise finden Sie auf der Website.
 
-[Tarife vergleichen](https://my.wasfor.com/plans)
+[Tarife vergleichen](https://www.wasfor.com/de/#pricing)
 
 ## 🔒 Sicherheit und Vertrauen
 
@@ -180,9 +182,9 @@ Debian 12 und Ubuntu 22.04+, auf amd64 und arm64.
 
 ## 🌐 Weitere Sprachen
 
-Das Panel unterstützt 124 Sprachen. Diese README wird in 20 Sprachen gepflegt; die vollständige Liste steht auf [wasfor.com](https://www.wasfor.com/).
+Das Panel unterstützt 124 Sprachen. Diese README wird in 20 Sprachen gepflegt; die vollständige Liste steht auf [wasfor.com](https://www.wasfor.com/languages/).
 
-<p align="center"><a href="https://my.wasfor.com/register">Kostenlos starten</a> · <a href="https://www.wasfor.com/#demo">Live-Demo</a> · <a href="https://www.wasfor.com/docs/">Dokumentation</a> · <a href="https://my.wasfor.com/plans">Preise</a></p>
+<p align="center"><a href="https://www.wasfor.com/de/#install">Kostenlos starten</a> · <a href="https://www.wasfor.com/#demo">Live-Demo</a> · <a href="https://www.wasfor.com/docs/">Dokumentation</a> · <a href="https://www.wasfor.com/de/#pricing">Preise</a></p>
 
 ---
 

@@ -13,7 +13,9 @@ Pasang seluruh stack dengan satu perintah. Tanpa control plane SaaS. Tanpa lisen
 <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
-<p align="center"><a href="https://my.wasfor.com/register">Mulai gratis</a> · <a href="https://www.wasfor.com/#demo">Demo langsung</a> · <a href="https://www.wasfor.com/docs/">Dokumentasi</a> · <a href="https://my.wasfor.com/plans">Harga</a></p>
+<p align="center"><a href="https://www.wasfor.com/languages/">🌐 Lebih banyak bahasa</a></p>
+
+<p align="center"><a href="https://www.wasfor.com/id/#install">Mulai gratis</a> · <a href="https://www.wasfor.com/#demo">Demo langsung</a> · <a href="https://www.wasfor.com/docs/">Dokumentasi</a> · <a href="https://www.wasfor.com/id/#pricing">Harga</a></p>
 
 ---
 
@@ -41,13 +43,13 @@ Paket gratis itu gratis selamanya — bukan uji coba.
 
 Paket berbayar menambahkan container sistem, aplikasi Docker, backup, tugas terjadwal, reseller, multi-node, dan white-label.
 
-[Buat akun gratis](https://my.wasfor.com/register)
+[Buat akun gratis](https://www.wasfor.com/id/#install)
 
 ## 🌍 124 bahasa di setiap paket
 
 Panel dan situs resmi tersedia dalam 124 bahasa, termasuk tata letak RTL. Paket gratis dan berbayar mendapat cakupan bahasa yang sama.
 
-README ini dipelihara dalam 20 bahasa. Daftar lengkap tersedia di [wasfor.com](https://www.wasfor.com/).
+README ini dipelihara dalam 20 bahasa. Daftar lengkap tersedia di [wasfor.com](https://www.wasfor.com/languages/).
 
 ---
 
@@ -144,7 +146,7 @@ Dua demo hanya-baca berjalan pada data nyata — tanpa pendaftaran, tanpa email,
 
 Penagihan tahunan dan 3 tahun berhemat hingga 50%. Harga adalah harga daftar USD; lihat situs untuk harga terkini.
 
-[Bandingkan paket](https://my.wasfor.com/plans)
+[Bandingkan paket](https://www.wasfor.com/id/#pricing)
 
 ## 🔒 Keamanan dan kepercayaan
 
@@ -180,9 +182,9 @@ Debian 12 dan Ubuntu 22.04+, pada amd64 dan arm64.
 
 ## 🌐 Bahasa lain
 
-Panel mendukung 124 bahasa. README ini dipelihara dalam 20 bahasa; daftar lengkap tersedia di [wasfor.com](https://www.wasfor.com/).
+Panel mendukung 124 bahasa. README ini dipelihara dalam 20 bahasa; daftar lengkap tersedia di [wasfor.com](https://www.wasfor.com/languages/).
 
-<p align="center"><a href="https://my.wasfor.com/register">Mulai gratis</a> · <a href="https://www.wasfor.com/#demo">Demo langsung</a> · <a href="https://www.wasfor.com/docs/">Dokumentasi</a> · <a href="https://my.wasfor.com/plans">Harga</a></p>
+<p align="center"><a href="https://www.wasfor.com/id/#install">Mulai gratis</a> · <a href="https://www.wasfor.com/#demo">Demo langsung</a> · <a href="https://www.wasfor.com/docs/">Dokumentasi</a> · <a href="https://www.wasfor.com/id/#pricing">Harga</a></p>
 
 ---
 

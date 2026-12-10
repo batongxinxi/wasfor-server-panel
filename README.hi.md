@@ -13,7 +13,9 @@
 <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
-<p align="center"><a href="https://my.wasfor.com/register">मुफ़्त शुरू करें</a> · <a href="https://www.wasfor.com/#demo">लाइव डेमो</a> · <a href="https://www.wasfor.com/docs/">दस्तावेज़</a> · <a href="https://my.wasfor.com/plans">मूल्य</a></p>
+<p align="center"><a href="https://www.wasfor.com/languages/">🌐 और भाषाएँ</a></p>
+
+<p align="center"><a href="https://www.wasfor.com/hi/#install">मुफ़्त शुरू करें</a> · <a href="https://www.wasfor.com/#demo">लाइव डेमो</a> · <a href="https://www.wasfor.com/docs/">दस्तावेज़</a> · <a href="https://www.wasfor.com/hi/#pricing">मूल्य</a></p>
 
 ---
 
@@ -41,13 +43,13 @@ Debian 12 और Ubuntu 22.04+ पर, amd64 और arm64 दोनों पर
 
 पेड प्लान में सिस्टम कंटेनर, Docker ऐप्स, बैकअप, शेड्यूल्ड टास्क, रीसेलर, मल्टी-नोड और white-label जुड़ते हैं।
 
-[मुफ़्त अकाउंट बनाएँ](https://my.wasfor.com/register)
+[मुफ़्त अकाउंट बनाएँ](https://www.wasfor.com/hi/#install)
 
 ## 🌍 हर प्लान में 124 भाषाएँ
 
 पैनल और आधिकारिक साइट 124 भाषाओं में उपलब्ध हैं, RTL लेआउट सहित। मुफ़्त और पेड प्लान को समान भाषा कवरेज मिलता है।
 
-यह README 20 भाषाओं में बनाए रखा जाता है। पूरी सूची [wasfor.com](https://www.wasfor.com/) पर उपलब्ध है।
+यह README 20 भाषाओं में बनाए रखा जाता है। पूरी सूची [wasfor.com](https://www.wasfor.com/languages/) पर उपलब्ध है।
 
 ---
 
@@ -144,7 +146,7 @@ acme.sh से सर्टिफ़िकेट अपने आप जार�
 
 सालाना और 3-वर्षीय बिलिंग पर 50% तक बचत। कीमतें USD लिस्ट प्राइस हैं; मौजूदा कीमत साइट पर देखें।
 
-[प्लान की तुलना करें](https://my.wasfor.com/plans)
+[प्लान की तुलना करें](https://www.wasfor.com/hi/#pricing)
 
 ## 🔒 सुरक्षा और भरोसा
 
@@ -180,9 +182,9 @@ Debian 12 और Ubuntu 22.04+, amd64 और arm64 पर।
 
 ## 🌐 और भाषाएँ
 
-पैनल 124 भाषाओं का समर्थन करता है। यह README 20 भाषाओं में बनाए रखा जाता है; पूरी सूची [wasfor.com](https://www.wasfor.com/) पर है।
+पैनल 124 भाषाओं का समर्थन करता है। यह README 20 भाषाओं में बनाए रखा जाता है; पूरी सूची [wasfor.com](https://www.wasfor.com/languages/) पर है।
 
-<p align="center"><a href="https://my.wasfor.com/register">मुफ़्त शुरू करें</a> · <a href="https://www.wasfor.com/#demo">लाइव डेमो</a> · <a href="https://www.wasfor.com/docs/">दस्तावेज़</a> · <a href="https://my.wasfor.com/plans">मूल्य</a></p>
+<p align="center"><a href="https://www.wasfor.com/hi/#install">मुफ़्त शुरू करें</a> · <a href="https://www.wasfor.com/#demo">लाइव डेमो</a> · <a href="https://www.wasfor.com/docs/">दस्तावेज़</a> · <a href="https://www.wasfor.com/hi/#pricing">मूल्य</a></p>
 
 ---
 
