@@ -4,18 +4,50 @@
 
 Установите весь стек одной командой. Без SaaS control plane. Без лицензий на аккаунт. Ваши данные остаются на вашем сервере.
 
-<p align="center"><code>🆓 Бесплатно навсегда</code> · <code>124 languages</code> · <code>AI+ included</code> · <code>Debian 12 / Ubuntu 22.04+</code> · <code>amd64 / arm64</code></p>
+<p align="center">
+  <a href="https://www.wasfor.com"><img alt="WasFor Server Panel" src="https://img.shields.io/badge/WasFor-Server%20Panel-0ea5e9?style=for-the-badge&logo=linux&logoColor=white"></a>
+  <img alt="Free forever" src="https://img.shields.io/badge/Free-forever-16a34a?style=for-the-badge">
+  <img alt="124 languages" src="https://img.shields.io/badge/124-languages-22c55e?style=for-the-badge">
+  <img alt="AI+ included" src="https://img.shields.io/badge/AI%2B-included-8b5cf6?style=for-the-badge">
+  <img alt="KVM VPS" src="https://img.shields.io/badge/KVM-VPS-f97316?style=for-the-badge">
+  <img alt="Debian 12 / Ubuntu 22.04+" src="https://img.shields.io/badge/Debian%2012%20%7C%20Ubuntu%2022.04%2B-334155?style=for-the-badge">
+  <img alt="amd64 / arm64" src="https://img.shields.io/badge/amd64%20%7C%20arm64-64748b?style=for-the-badge">
+</p>
 
 <p align="center">
-<a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a><br>
-<a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a><br>
-<a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a><br>
-<a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
+<a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a><br>
+<a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a> · <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
 <p align="center"><a href="https://www.wasfor.com/languages/">🌐 Больше языков</a></p>
 
 <p align="center"><a href="https://www.wasfor.com/ru/#install">Начать бесплатно</a> · <a href="https://www.wasfor.com/#demo">Живая демо-версия</a> · <a href="https://www.wasfor.com/docs/">Документация</a> · <a href="https://www.wasfor.com/ru/#pricing">Цены</a></p>
+
+---
+
+## 🧭 Архитектура
+
+```mermaid
+flowchart TB
+  subgraph CP["WasFor Server Panel · one self-hosted control plane"]
+    UI["User console"]
+    ADM["Admin console"]
+    AI["AI+ assistant"]
+    API["REST API + scoped keys"]
+  end
+
+  subgraph W["Workloads on your own VPS or bare metal"]
+    VM["KVM Virtual Machines"]
+    SC["System Containers"]
+    DK["Docker App Store"]
+    WEB["Websites + PHP + Mail"]
+  end
+
+  UI --> W
+  ADM --> W
+  AI -.-> W
+  API --> W
+```
 
 ---
 
@@ -43,6 +75,8 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 
 Платные тарифы добавляют системные контейнеры, приложения Docker, резервные копии, задачи по расписанию, реселлеров, мультиузлы и white-label.
 
+> 🖥️ **Виртуальные машины** — Виртуальные машины KVM, созданные на основе минимального образа Debian 12, с входом в систему по паролю, переадресацией портов NAT и изолированной виртуальной сетью — один экземпляр в стандартном плане и неограниченное количество в более высоких планах.
+
 [Создать бесплатный аккаунт](https://www.wasfor.com/ru/#install)
 
 ## 🌍 124 языка в каждом тарифе
@@ -55,7 +89,7 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 
 ## ⚡ Почему WasFor
 
-- 🧩 **Одна панель, четыре типа нагрузки** — обслуживание сервера, сайты, приложения Docker и изолированные Linux-контейнеры.
+- 🧩 **Одна панель — пять типов нагрузки** — виртуальные машины KVM, системные контейнеры, Docker-приложения, сайты и обслуживание сервера.
 - ⚡ **Быстрота заложена в дизайн** — p95 около 38 мс в наших бенчмарках, благодаря OPcache, индексированным запросам и отложенной загрузке переводов.
 - 🛡️ **Безопасность по умолчанию** — 2FA, RBAC, ключи API с ограниченной областью действия, усиление SSH и полный журнал аудита.
 
@@ -68,6 +102,12 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 ### 🐳 Магазин приложений Docker
 
 Более 200 отобранных self-hosted приложений — Nextcloud, Gitea, GitLab, n8n, WordPress, базы данных и инструменты observability — со сгенерированными учётными данными, проброшенными портами и политиками перезапуска.
+
+### 🖥️ Виртуальные машины
+
+Виртуальные машины KVM, созданные на основе минимального образа Debian 12, с входом в систему по паролю, переадресацией портов NAT и изолированной виртуальной сетью — один экземпляр в стандартном плане и неограниченное количество в более высоких планах.
+
+`KVM` · `Debian 12` · `1–96 vCPU` · `256 MB–32 GB RAM` · `5–250 GB disk` · `0–32 GB swap` · `root SSH` · `web serial console` · `NAT port forwarding` · `qemu-guest-agent`
 
 ### 📦 Изолированные системные контейнеры
 
@@ -134,14 +174,17 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 
 ### 💎 Free — $0
 
+- 🖥️ Виртуальные машины: —
 - 1 пользователь, 1 сайт, 1 база данных, 1 почтовый ящик, AI+, 124 языка
 
 ### 💎 Standard — $9.95/mo
 
+- 🖥️ Виртуальные машины: 1
 - Неограниченно сайтов, баз данных и ящиков, 1 приложение Docker, 1 системный контейнер, резервные копии, cron
 
 ### 💎 Premium — $19.95/mo
 
+- 🖥️ Виртуальные машины: ∞
 - Неограниченно пользователей, сайтов, баз данных, ящиков, приложений Docker и системных контейнеров
 
 Годовая оплата и оплата за 3 года экономят до 50%. Цены — каталожные в USD; актуальные цены смотрите на сайте.
@@ -179,6 +222,10 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 **Какие операционные системы поддерживаются?**
 
 Debian 12 и Ubuntu 22.04+, на amd64 и arm64.
+
+**Включены ли виртуальные машины и какие системы поддерживаются?**
+
+Виртуальные машины запускают гостей KVM из минимального образа Debian 12 с паролем для входа и переадресацией портов NAT. Бесплатная версия их не включает; Стандартный включает один экземпляр, а планы Премиум, Корпоративный и Бизнес включают неограниченное количество экземпляров в зависимости от мощности хоста.
 
 ## 🌐 Другие языки
 

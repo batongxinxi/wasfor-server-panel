@@ -4,18 +4,50 @@
 
 Cài đặt toàn bộ hệ thống chỉ với một lệnh. Không cần control plane SaaS, không thu phí bản quyền theo tài khoản. Dữ liệu luôn nằm trên máy chủ của bạn.
 
-<p align="center"><code>🆓 Miễn phí mãi mãi</code> · <code>124 languages</code> · <code>AI+ included</code> · <code>Debian 12 / Ubuntu 22.04+</code> · <code>amd64 / arm64</code></p>
+<p align="center">
+  <a href="https://www.wasfor.com"><img alt="WasFor Server Panel" src="https://img.shields.io/badge/WasFor-Server%20Panel-0ea5e9?style=for-the-badge&logo=linux&logoColor=white"></a>
+  <img alt="Free forever" src="https://img.shields.io/badge/Free-forever-16a34a?style=for-the-badge">
+  <img alt="124 languages" src="https://img.shields.io/badge/124-languages-22c55e?style=for-the-badge">
+  <img alt="AI+ included" src="https://img.shields.io/badge/AI%2B-included-8b5cf6?style=for-the-badge">
+  <img alt="KVM VPS" src="https://img.shields.io/badge/KVM-VPS-f97316?style=for-the-badge">
+  <img alt="Debian 12 / Ubuntu 22.04+" src="https://img.shields.io/badge/Debian%2012%20%7C%20Ubuntu%2022.04%2B-334155?style=for-the-badge">
+  <img alt="amd64 / arm64" src="https://img.shields.io/badge/amd64%20%7C%20arm64-64748b?style=for-the-badge">
+</p>
 
 <p align="center">
-<a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a><br>
-<a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a><br>
-<a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a><br>
-<a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
+<a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a><br>
+<a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a> · <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
 <p align="center"><a href="https://www.wasfor.com/languages/">🌐 Thêm ngôn ngữ</a></p>
 
 <p align="center"><a href="https://www.wasfor.com/vi/#install">Bắt đầu miễn phí</a> · <a href="https://www.wasfor.com/#demo">Bản demo trực tiếp</a> · <a href="https://www.wasfor.com/docs/">Tài liệu</a> · <a href="https://www.wasfor.com/vi/#pricing">Bảng giá</a></p>
+
+---
+
+## 🧭 Kiến trúc
+
+```mermaid
+flowchart TB
+  subgraph CP["WasFor Server Panel · one self-hosted control plane"]
+    UI["User console"]
+    ADM["Admin console"]
+    AI["AI+ assistant"]
+    API["REST API + scoped keys"]
+  end
+
+  subgraph W["Workloads on your own VPS or bare metal"]
+    VM["KVM Virtual Machines"]
+    SC["System Containers"]
+    DK["Docker App Store"]
+    WEB["Websites + PHP + Mail"]
+  end
+
+  UI --> W
+  ADM --> W
+  AI -.-> W
+  API --> W
+```
 
 ---
 
@@ -43,6 +75,8 @@ Gói miễn phí là miễn phí mãi mãi — không phải bản dùng thử.
 
 Gói trả phí bổ sung container hệ thống, ứng dụng Docker, sao lưu, tác vụ theo lịch, đại lý, đa node và white-label.
 
+> 🖥️ **Máy ảo** — Máy ảo KVM được xây dựng từ hình ảnh Debian 12 tối thiểu, có tính năng đăng nhập bằng mật khẩu, chuyển tiếp cổng NAT và mạng ảo biệt lập — một phiên bản trên Tiêu chuẩn và không giới hạn ở các gói cao hơn.
+
 [Tạo tài khoản miễn phí](https://www.wasfor.com/vi/#install)
 
 ## 🌍 124 ngôn ngữ trong mọi gói
@@ -55,7 +89,7 @@ README này được duy trì bằng 20 ngôn ngữ. Danh sách đầy đủ có
 
 ## ⚡ Vì sao chọn WasFor
 
-- 🧩 **Một bảng điều khiển, bốn loại workload** — vận hành máy chủ, website, ứng dụng Docker và container Linux biệt lập.
+- 🧩 **Một bảng điều khiển, năm loại workload** — máy ảo KVM, container hệ thống, ứng dụng Docker, website và vận hành máy chủ.
 - ⚡ **Nhanh ngay từ thiết kế** — p95 khoảng 38 ms trong benchmark của chúng tôi, nhờ OPcache, truy vấn có index và bản dịch tải theo nhu cầu.
 - 🛡️ **An toàn mặc định** — 2FA, RBAC, API key giới hạn phạm vi, tăng cường SSH và nhật ký kiểm toán đầy đủ.
 
@@ -68,6 +102,12 @@ Tạo site chỉ với một cú nhấp, hỗ trợ PHP 7.4–8.5, MySQL hoặc 
 ### 🐳 Cửa hàng ứng dụng Docker
 
 Hơn 200 ứng dụng self-hosted được tuyển chọn — Nextcloud, Gitea, GitLab, n8n, WordPress, cơ sở dữ liệu và các công cụ quan sát — tự động tạo thông tin đăng nhập, ánh xạ cổng và chính sách khởi động lại.
+
+### 🖥️ Máy ảo
+
+Máy ảo KVM được xây dựng từ hình ảnh Debian 12 tối thiểu, có tính năng đăng nhập bằng mật khẩu, chuyển tiếp cổng NAT và mạng ảo biệt lập — một phiên bản trên Tiêu chuẩn và không giới hạn ở các gói cao hơn.
+
+`KVM` · `Debian 12` · `1–96 vCPU` · `256 MB–32 GB RAM` · `5–250 GB disk` · `0–32 GB swap` · `root SSH` · `web serial console` · `NAT port forwarding` · `qemu-guest-agent`
 
 ### 📦 Container hệ thống biệt lập
 
@@ -134,14 +174,17 @@ Hai bản demo chỉ đọc chạy trên dữ liệu thật — không đăng k�
 
 ### 💎 Free — $0
 
+- 🖥️ Máy ảo: —
 - 1 người dùng, 1 site, 1 cơ sở dữ liệu, 1 hộp thư, AI+, 124 ngôn ngữ
 
 ### 💎 Standard — $9.95/mo
 
+- 🖥️ Máy ảo: 1
 - Site, cơ sở dữ liệu và hộp thư không giới hạn, 1 ứng dụng Docker, 1 container hệ thống, sao lưu, cron
 
 ### 💎 Premium — $19.95/mo
 
+- 🖥️ Máy ảo: ∞
 - Người dùng, site, cơ sở dữ liệu, hộp thư, ứng dụng Docker và container hệ thống không giới hạn
 
 Thanh toán theo năm và 3 năm tiết kiệm tới 50%. Giá là giá niêm yết USD; xem giá hiện hành trên trang web.
@@ -179,6 +222,10 @@ Không. WasFor là phần mềm độc quyền. Script cài đặt được côn
 **Hỗ trợ những hệ điều hành nào?**
 
 Debian 12 và Ubuntu 22.04+, trên amd64 và arm64.
+
+**Có bao gồm Máy ảo không và hệ thống nào được hỗ trợ?**
+
+Máy ảo chạy khách KVM từ hình ảnh Debian 12 tối thiểu với thông tin đăng nhập bằng mật khẩu và chuyển tiếp cổng NAT. Phiên bản miễn phí không bao gồm chúng; Gói Tiêu chuẩn bao gồm một phiên bản và các gói Premium, Enterprise và Business bao gồm số lượng phiên bản không giới hạn, tùy thuộc vào dung lượng máy chủ.
 
 ## 🌐 Thêm ngôn ngữ
 

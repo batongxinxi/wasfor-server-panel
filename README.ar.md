@@ -4,18 +4,50 @@
 
 ثبّت الحزمة الكاملة بأمر واحد. لا control plane بنموذج SaaS، ولا رسوم ترخيص لكل حساب. بياناتك تبقى على خادمك.
 
-<p align="center"><code>🆓 مجاني للأبد</code> · <code>124 languages</code> · <code>AI+ included</code> · <code>Debian 12 / Ubuntu 22.04+</code> · <code>amd64 / arm64</code></p>
+<p align="center">
+  <a href="https://www.wasfor.com"><img alt="WasFor Server Panel" src="https://img.shields.io/badge/WasFor-Server%20Panel-0ea5e9?style=for-the-badge&logo=linux&logoColor=white"></a>
+  <img alt="Free forever" src="https://img.shields.io/badge/Free-forever-16a34a?style=for-the-badge">
+  <img alt="124 languages" src="https://img.shields.io/badge/124-languages-22c55e?style=for-the-badge">
+  <img alt="AI+ included" src="https://img.shields.io/badge/AI%2B-included-8b5cf6?style=for-the-badge">
+  <img alt="KVM VPS" src="https://img.shields.io/badge/KVM-VPS-f97316?style=for-the-badge">
+  <img alt="Debian 12 / Ubuntu 22.04+" src="https://img.shields.io/badge/Debian%2012%20%7C%20Ubuntu%2022.04%2B-334155?style=for-the-badge">
+  <img alt="amd64 / arm64" src="https://img.shields.io/badge/amd64%20%7C%20arm64-64748b?style=for-the-badge">
+</p>
 
 <p align="center">
-<a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a><br>
-<a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a><br>
-<a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a><br>
-<a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
+<a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a><br>
+<a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a> · <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
 <p align="center"><a href="https://www.wasfor.com/languages/">🌐 المزيد من اللغات</a></p>
 
 <p align="center"><a href="https://www.wasfor.com/ar/#install">ابدأ مجاناً</a> · <a href="https://www.wasfor.com/#demo">عرض مباشر</a> · <a href="https://www.wasfor.com/docs/">التوثيق</a> · <a href="https://www.wasfor.com/ar/#pricing">الأسعار</a></p>
+
+---
+
+## 🧭 البنية
+
+```mermaid
+flowchart TB
+  subgraph CP["WasFor Server Panel · one self-hosted control plane"]
+    UI["User console"]
+    ADM["Admin console"]
+    AI["AI+ assistant"]
+    API["REST API + scoped keys"]
+  end
+
+  subgraph W["Workloads on your own VPS or bare metal"]
+    VM["KVM Virtual Machines"]
+    SC["System Containers"]
+    DK["Docker App Store"]
+    WEB["Websites + PHP + Mail"]
+  end
+
+  UI --> W
+  ADM --> W
+  AI -.-> W
+  API --> W
+```
 
 ---
 
@@ -43,6 +75,8 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 
 تضيف الخطط المدفوعة حاويات النظام وتطبيقات Docker والنسخ الاحتياطي والمهام المجدولة والموزّعين وتعدد العُقد والعلامة البيضاء.
 
+> 🖥️ **الآلات الافتراضية** — أجهزة KVM الافتراضية التي تم إنشاؤها من صورة Debian 12 البسيطة، مع تسجيل الدخول بكلمة مرور، وإعادة توجيه منفذ NAT، وشبكات افتراضية معزولة - مثيل واحد على Standard وغير محدود في الخطط الأعلى.
+
 [أنشئ حساباً مجانياً](https://www.wasfor.com/ar/#install)
 
 ## 🌍 124 لغة في كل خطة
@@ -55,7 +89,7 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 
 ## ⚡ لماذا WasFor
 
-- 🧩 **لوحة واحدة وأربعة أنواع من الأحمال** — تشغيل الخادم والمواقع وتطبيقات Docker وحاويات Linux المعزولة.
+- 🧩 **لوحة واحدة، خمسة أنواع من الأحمال** — أجهزة افتراضية KVM وحاويات النظام وتطبيقات Docker والمواقع وتشغيل الخوادم.
 - ⚡ **سرعة من الأساس** — p95 نحو 38 ms في اختباراتنا، مع OPcache والاستعلامات المفهرسة والترجمات المحمّلة عند الحاجة.
 - 🛡️ **أمان افتراضي** — 2FA وRBAC ومفاتيح API محدودة النطاق وتقوية SSH وسجل تدقيق كامل.
 
@@ -68,6 +102,12 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 ### 🐳 متجر تطبيقات Docker
 
 أكثر من 200 تطبيقاً مختاراً للاستضافة الذاتية — Nextcloud وGitea وGitLab وn8n وWordPress وقواعد البيانات وأدوات الرصد — مع بيانات اعتماد مولّدة ومنافذ مرتبطة وسياسات إعادة تشغيل.
+
+### 🖥️ الآلات الافتراضية
+
+أجهزة KVM الافتراضية التي تم إنشاؤها من صورة Debian 12 البسيطة، مع تسجيل الدخول بكلمة مرور، وإعادة توجيه منفذ NAT، وشبكات افتراضية معزولة - مثيل واحد على Standard وغير محدود في الخطط الأعلى.
+
+`KVM` · `Debian 12` · `1–96 vCPU` · `256 MB–32 GB RAM` · `5–250 GB disk` · `0–32 GB swap` · `root SSH` · `web serial console` · `NAT port forwarding` · `qemu-guest-agent`
 
 ### 📦 حاويات نظام معزولة
 
@@ -134,14 +174,17 @@ REST API موثّق ومفاتيح محدودة النطاق للتجهيز وا
 
 ### 💎 Free — $0
 
+- 🖥️ الآلات الافتراضية: —
 - مستخدم واحد، موقع واحد، قاعدة بيانات واحدة، صندوق بريد واحد، AI+، 124 لغة
 
 ### 💎 Standard — $9.95/mo
 
+- 🖥️ الآلات الافتراضية: 1
 - مواقع وقواعد بيانات وصناديق بريد بلا حدود، تطبيق Docker واحد، حاوية نظام واحدة، نسخ احتياطي، cron
 
 ### 💎 Premium — $19.95/mo
 
+- 🖥️ الآلات الافتراضية: ∞
 - مستخدمون ومواقع وقواعد بيانات وصناديق بريد وتطبيقات Docker وحاويات نظام بلا حدود
 
 توفّر الفوترة السنوية والفوترة لثلاث سنوات حتى 50%. الأسعار هي أسعار القائمة بالدولار الأمريكي؛ راجع الموقع للأسعار الحالية.
@@ -179,6 +222,10 @@ REST API موثّق ومفاتيح محدودة النطاق للتجهيز وا
 **ما أنظمة التشغيل المدعومة؟**
 
 Debian 12 وUbuntu 22.04+، على amd64 وarm64.
+
+**هل يتم تضمين الأجهزة الافتراضية، وما هي الأنظمة المدعومة؟**
+
+تقوم الأجهزة الافتراضية بتشغيل ضيوف KVM من صورة Debian 12 البسيطة مع تسجيل الدخول بكلمة مرور وإعادة توجيه منفذ NAT. الإصدار المجاني لا يشملهم؛ يتضمن الإصدار القياسي مثيلًا واحدًا، بينما تشتمل خطط Premium وEnterprise وBusiness على عدد غير محدود من المثيلات، وفقًا لسعة المضيف.
 
 ## 🌐 مزيد من اللغات
 

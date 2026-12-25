@@ -4,18 +4,50 @@
 
 명령 하나로 전체 스택을 설치합니다. SaaS 컨트롤 플레인도, 계정별 라이선스 비용도 없습니다. 데이터는 항상 여러분의 서버에 남습니다.
 
-<p align="center"><code>🆓 영구 무료</code> · <code>124 languages</code> · <code>AI+ included</code> · <code>Debian 12 / Ubuntu 22.04+</code> · <code>amd64 / arm64</code></p>
+<p align="center">
+  <a href="https://www.wasfor.com"><img alt="WasFor Server Panel" src="https://img.shields.io/badge/WasFor-Server%20Panel-0ea5e9?style=for-the-badge&logo=linux&logoColor=white"></a>
+  <img alt="Free forever" src="https://img.shields.io/badge/Free-forever-16a34a?style=for-the-badge">
+  <img alt="124 languages" src="https://img.shields.io/badge/124-languages-22c55e?style=for-the-badge">
+  <img alt="AI+ included" src="https://img.shields.io/badge/AI%2B-included-8b5cf6?style=for-the-badge">
+  <img alt="KVM VPS" src="https://img.shields.io/badge/KVM-VPS-f97316?style=for-the-badge">
+  <img alt="Debian 12 / Ubuntu 22.04+" src="https://img.shields.io/badge/Debian%2012%20%7C%20Ubuntu%2022.04%2B-334155?style=for-the-badge">
+  <img alt="amd64 / arm64" src="https://img.shields.io/badge/amd64%20%7C%20arm64-64748b?style=for-the-badge">
+</p>
 
 <p align="center">
-<a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a><br>
-<a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a><br>
-<a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a><br>
-<a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
+<a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a><br>
+<a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a> · <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
 <p align="center"><a href="https://www.wasfor.com/languages/">🌐 더 많은 언어</a></p>
 
 <p align="center"><a href="https://www.wasfor.com/ko/#install">무료로 시작하기</a> · <a href="https://www.wasfor.com/#demo">라이브 데모</a> · <a href="https://www.wasfor.com/docs/">문서</a> · <a href="https://www.wasfor.com/ko/#pricing">요금</a></p>
+
+---
+
+## 🧭 아키텍처
+
+```mermaid
+flowchart TB
+  subgraph CP["WasFor Server Panel · one self-hosted control plane"]
+    UI["User console"]
+    ADM["Admin console"]
+    AI["AI+ assistant"]
+    API["REST API + scoped keys"]
+  end
+
+  subgraph W["Workloads on your own VPS or bare metal"]
+    VM["KVM Virtual Machines"]
+    SC["System Containers"]
+    DK["Docker App Store"]
+    WEB["Websites + PHP + Mail"]
+  end
+
+  UI --> W
+  ADM --> W
+  AI -.-> W
+  API --> W
+```
 
 ---
 
@@ -43,6 +75,8 @@ Debian 12와 Ubuntu 22.04+, amd64와 arm64를 지원합니다.
 
 유료 요금제에서는 시스템 컨테이너, Docker 앱, 백업, 예약 작업, 리셀러, 멀티 노드, 화이트 라벨을 사용할 수 있습니다.
 
+> 🖥️ **가상 머신** — 비밀번호 로그인, NAT 포트 전달 및 격리된 가상 네트워킹을 갖춘 최소 Debian 12 이미지로 구축된 KVM 가상 머신 — Standard에서는 인스턴스 1개, 상위 플랜에서는 무제한.
+
 [무료 계정 만들기](https://www.wasfor.com/ko/#install)
 
 ## 🌍 모든 요금제에 124개 언어
@@ -55,7 +89,7 @@ Debian 12와 Ubuntu 22.04+, amd64와 arm64를 지원합니다.
 
 ## ⚡ WasFor를 선택하는 이유
 
-- 🧩 **패널 하나로 네 가지 워크로드** — 호스트 운영, 웹사이트, Docker 앱, 격리된 Linux 컨테이너.
+- 🧩 **하나의 패널, 다섯 가지 워크로드** — KVM 가상 머신, 시스템 컨테이너, Docker 앱, 웹사이트, 호스트 운영.
 - ⚡ **설계부터 빠르게** — 벤치마크 기준 p95 약 38 ms. OPcache, 인덱스 쿼리, 지연 로딩 번역을 적용했습니다.
 - 🛡️ **기본이 안전** — 2FA, RBAC, 범위가 제한된 API 키, SSH 강화, 전체 감사 로그.
 
@@ -68,6 +102,12 @@ PHP 7.4–8.5, MySQL 또는 MariaDB로 클릭 한 번에 사이트를 만듭니�
 ### 🐳 Docker 앱 스토어
 
 200개 이상의 엄선된 셀프 호스팅 앱 — Nextcloud, Gitea, GitLab, n8n, WordPress, 데이터베이스, 관측 도구 — 자격 증명 생성, 포트 매핑, 재시작 정책까지 자동으로 구성합니다.
+
+### 🖥️ 가상 머신
+
+비밀번호 로그인, NAT 포트 전달 및 격리된 가상 네트워킹을 갖춘 최소 Debian 12 이미지로 구축된 KVM 가상 머신 — Standard에서는 인스턴스 1개, 상위 플랜에서는 무제한.
+
+`KVM` · `Debian 12` · `1–96 vCPU` · `256 MB–32 GB RAM` · `5–250 GB disk` · `0–32 GB swap` · `root SSH` · `web serial console` · `NAT port forwarding` · `qemu-guest-agent`
 
 ### 📦 격리된 시스템 컨테이너
 
@@ -134,14 +174,17 @@ acme.sh로 인증서를 자동 발급·갱신하거나 직접 업로드할 수 �
 
 ### 💎 Free — $0
 
+- 🖥️ 가상 머신: —
 - 사용자 1, 사이트 1, 데이터베이스 1, 메일함 1, AI+, 124개 언어
 
 ### 💎 Standard — $9.95/mo
 
+- 🖥️ 가상 머신: 1
 - 사이트·데이터베이스·메일함 무제한, Docker 앱 1, 시스템 컨테이너 1, 백업, cron
 
 ### 💎 Premium — $19.95/mo
 
+- 🖥️ 가상 머신: ∞
 - 사용자, 사이트, 데이터베이스, 메일함, Docker 앱, 시스템 컨테이너 모두 무제한
 
 연간 결제와 3년 결제 시 최대 50% 절약됩니다. 가격은 USD 정가이며, 최신 가격은 사이트에서 확인하세요.
@@ -179,6 +222,10 @@ acme.sh로 인증서를 자동 발급·갱신하거나 직접 업로드할 수 �
 **지원하는 운영체제는 무엇인가요?**
 
 Debian 12와 Ubuntu 22.04+, amd64와 arm64입니다.
+
+**가상 머신이 포함되어 있으며 어떤 시스템이 지원됩니까?**
+
+가상 머신은 비밀번호 로그인 및 NAT 포트 전달을 통해 최소 Debian 12 이미지에서 KVM 게스트를 실행합니다. 무료 버전에는 이러한 기능이 포함되어 있지 않습니다. Standard에는 인스턴스 1개가 포함되며 Premium, Enterprise 및 Business 플랜에는 호스트 용량에 따라 무제한 인스턴스가 포함됩니다.
 
 ## 🌐 더 많은 언어
 

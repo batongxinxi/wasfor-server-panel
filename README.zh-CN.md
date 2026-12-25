@@ -4,18 +4,50 @@
 
 一条命令即可部署完整环境。没有 SaaS 控制平面，不按账户收取许可费。数据始终留在你自己的服务器上。
 
-<p align="center"><code>🆓 永久免费</code> · <code>124 languages</code> · <code>AI+ included</code> · <code>Debian 12 / Ubuntu 22.04+</code> · <code>amd64 / arm64</code></p>
+<p align="center">
+  <a href="https://www.wasfor.com"><img alt="WasFor Server Panel" src="https://img.shields.io/badge/WasFor-Server%20Panel-0ea5e9?style=for-the-badge&logo=linux&logoColor=white"></a>
+  <img alt="Free forever" src="https://img.shields.io/badge/Free-forever-16a34a?style=for-the-badge">
+  <img alt="124 languages" src="https://img.shields.io/badge/124-languages-22c55e?style=for-the-badge">
+  <img alt="AI+ included" src="https://img.shields.io/badge/AI%2B-included-8b5cf6?style=for-the-badge">
+  <img alt="KVM VPS" src="https://img.shields.io/badge/KVM-VPS-f97316?style=for-the-badge">
+  <img alt="Debian 12 / Ubuntu 22.04+" src="https://img.shields.io/badge/Debian%2012%20%7C%20Ubuntu%2022.04%2B-334155?style=for-the-badge">
+  <img alt="amd64 / arm64" src="https://img.shields.io/badge/amd64%20%7C%20arm64-64748b?style=for-the-badge">
+</p>
 
 <p align="center">
-<a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a><br>
-<a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a><br>
-<a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a><br>
-<a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
+<a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a><br>
+<a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a> · <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
 <p align="center"><a href="https://www.wasfor.com/languages/">🌐 选择更多语言</a></p>
 
 <p align="center"><a href="https://www.wasfor.com/zh-cn/#install">免费开始</a> · <a href="https://www.wasfor.com/#demo">在线演示</a> · <a href="https://www.wasfor.com/docs/">文档</a> · <a href="https://www.wasfor.com/zh-cn/#pricing">价格</a></p>
+
+---
+
+## 🧭 架构
+
+```mermaid
+flowchart TB
+  subgraph CP["WasFor Server Panel · one self-hosted control plane"]
+    UI["User console"]
+    ADM["Admin console"]
+    AI["AI+ assistant"]
+    API["REST API + scoped keys"]
+  end
+
+  subgraph W["Workloads on your own VPS or bare metal"]
+    VM["KVM Virtual Machines"]
+    SC["System Containers"]
+    DK["Docker App Store"]
+    WEB["Websites + PHP + Mail"]
+  end
+
+  UI --> W
+  ADM --> W
+  AI -.-> W
+  API --> W
+```
 
 ---
 
@@ -43,6 +75,8 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 
 付费套餐提供系统容器、Docker 应用、备份、计划任务、代理商、多节点和白标。
 
+> 🖥️ **虚拟机** — 基于 Debian 12 最小镜像的 KVM 虚拟机，支持密码登录、NAT 端口映射与隔离虚拟网络——标准版 1 台，高级版及以上不限数量。
+
 [创建免费账户](https://www.wasfor.com/zh-cn/#install)
 
 ## 🌍 每个套餐都提供 124 种语言
@@ -55,7 +89,7 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 
 ## ⚡ 为什么选择 WasFor
 
-- 🧩 **一个面板，四类负载** —— 主机运维、网站、Docker 应用和隔离 Linux 容器。
+- 🧩 **一个面板，五类负载** —— KVM 虚拟机、系统容器、Docker 应用、网站和主机运维。
 - ⚡ **生来就快** —— 在我们的基准测试中 p95 约 38 ms，配合 OPcache、索引查询与按需加载的翻译。
 - 🛡️ **默认安全** —— 2FA、RBAC、限定范围的 API 密钥、SSH 加固和完整审计日志。
 
@@ -68,6 +102,12 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 ### 🐳 Docker 应用商店
 
 200 多款精选自托管应用 —— Nextcloud、Gitea、GitLab、n8n、WordPress、数据库和可观测性工具 —— 自动生成凭据、映射端口并设置重启策略。
+
+### 🖥️ 虚拟机
+
+基于 Debian 12 最小镜像的 KVM 虚拟机，支持密码登录、NAT 端口映射与隔离虚拟网络——标准版 1 台，高级版及以上不限数量。
+
+`KVM` · `Debian 12` · `1–96 vCPU` · `256 MB–32 GB RAM` · `5–250 GB disk` · `0–32 GB swap` · `root SSH` · `web serial console` · `NAT port forwarding` · `qemu-guest-agent`
 
 ### 📦 隔离系统容器
 
@@ -134,14 +174,17 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 
 ### 💎 Free — $0
 
+- 🖥️ 虚拟机: —
 - 1 个用户、1 个站点、1 个数据库、1 个邮箱、AI+、124 种语言
 
 ### 💎 Standard — $9.95/mo
 
+- 🖥️ 虚拟机: 1
 - 站点、数据库与邮箱不限，1 个 Docker 应用、1 个系统容器、备份、计划任务
 
 ### 💎 Premium — $19.95/mo
 
+- 🖥️ 虚拟机: ∞
 - 用户、站点、数据库、邮箱、Docker 应用与系统容器均不限
 
 按年或三年付费最高可省 50%。价格均为美元标价，最新价格请查看官网。
@@ -179,6 +222,10 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 **支持哪些操作系统？**
 
 Debian 12 与 Ubuntu 22.04+，涵盖 amd64 与 arm64。
+
+**是否包含虚拟机，支持哪些系统？**
+
+虚拟机运行基于 Debian 12 最小镜像的 KVM 客户机，支持密码登录与 NAT 端口转发。免费版不包含；标准版包含 1 台，高级版、企业版与商务版不限数量，受宿主机资源限制。
 
 ## 🌐 更多语言
 

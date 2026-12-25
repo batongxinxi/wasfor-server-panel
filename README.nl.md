@@ -4,18 +4,50 @@
 
 Installeer de volledige stack met één commando. Geen SaaS-control plane. Geen licenties per account. Je data blijft op je eigen server.
 
-<p align="center"><code>🆓 Voor altijd gratis</code> · <code>124 languages</code> · <code>AI+ included</code> · <code>Debian 12 / Ubuntu 22.04+</code> · <code>amd64 / arm64</code></p>
+<p align="center">
+  <a href="https://www.wasfor.com"><img alt="WasFor Server Panel" src="https://img.shields.io/badge/WasFor-Server%20Panel-0ea5e9?style=for-the-badge&logo=linux&logoColor=white"></a>
+  <img alt="Free forever" src="https://img.shields.io/badge/Free-forever-16a34a?style=for-the-badge">
+  <img alt="124 languages" src="https://img.shields.io/badge/124-languages-22c55e?style=for-the-badge">
+  <img alt="AI+ included" src="https://img.shields.io/badge/AI%2B-included-8b5cf6?style=for-the-badge">
+  <img alt="KVM VPS" src="https://img.shields.io/badge/KVM-VPS-f97316?style=for-the-badge">
+  <img alt="Debian 12 / Ubuntu 22.04+" src="https://img.shields.io/badge/Debian%2012%20%7C%20Ubuntu%2022.04%2B-334155?style=for-the-badge">
+  <img alt="amd64 / arm64" src="https://img.shields.io/badge/amd64%20%7C%20arm64-64748b?style=for-the-badge">
+</p>
 
 <p align="center">
-<a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a><br>
-<a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a><br>
-<a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a><br>
-<a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
+<a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a><br>
+<a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a> · <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
 <p align="center"><a href="https://www.wasfor.com/languages/">🌐 Meer talen</a></p>
 
 <p align="center"><a href="https://www.wasfor.com/nl/#install">Gratis starten</a> · <a href="https://www.wasfor.com/#demo">Live demo</a> · <a href="https://www.wasfor.com/docs/">Documentatie</a> · <a href="https://www.wasfor.com/nl/#pricing">Prijzen</a></p>
+
+---
+
+## 🧭 Architectuur
+
+```mermaid
+flowchart TB
+  subgraph CP["WasFor Server Panel · one self-hosted control plane"]
+    UI["User console"]
+    ADM["Admin console"]
+    AI["AI+ assistant"]
+    API["REST API + scoped keys"]
+  end
+
+  subgraph W["Workloads on your own VPS or bare metal"]
+    VM["KVM Virtual Machines"]
+    SC["System Containers"]
+    DK["Docker App Store"]
+    WEB["Websites + PHP + Mail"]
+  end
+
+  UI --> W
+  ADM --> W
+  AI -.-> W
+  API --> W
+```
 
 ---
 
@@ -43,6 +75,8 @@ Het gratis plan is voor altijd gratis — geen proefperiode.
 
 Betaalde abonnementen voegen systeemcontainers, Docker-apps, back-ups, geplande taken, resellers, multi-node en white-label toe.
 
+> 🖥️ **Virtuele machines** — Virtuele KVM-machines gebouwd op basis van het minimale Debian 12-image, met wachtwoordaanmelding, NAT-poortdoorschakeling en geïsoleerde virtuele netwerken – één exemplaar op Standard en onbeperkt op hogere abonnementen.
+
 [Gratis account aanmaken](https://www.wasfor.com/nl/#install)
 
 ## 🌍 124 talen in elk abonnement
@@ -55,7 +89,7 @@ Deze README wordt in 20 talen bijgehouden. De volledige lijst staat op [wasfor.c
 
 ## ⚡ Waarom WasFor
 
-- 🧩 **Eén paneel, vier workloads** — serverbeheer, websites, Docker-apps en geïsoleerde Linux-containers.
+- 🧩 **Eén paneel, vijf workloads** — KVM-VM's, systeemcontainers, Docker-apps, websites en hostbeheer.
 - ⚡ **Snel door ontwerp** — p95 rond 38 ms in onze benchmarks, met OPcache, geïndexeerde queries en lui geladen vertalingen.
 - 🛡️ **Standaard veilig** — 2FA, RBAC, API-sleutels met beperkte reikwijdte, SSH-hardening en een volledig auditlog.
 
@@ -68,6 +102,12 @@ Sites met één klik, met PHP 7.4–8.5, MySQL of MariaDB. vhosts en rewrite-reg
 ### 🐳 Docker-appstore
 
 Meer dan 200 geselecteerde self-hosted apps — Nextcloud, Gitea, GitLab, n8n, WordPress, databases en observability — met gegenereerde inloggegevens, gemapte poorten en herstartbeleid.
+
+### 🖥️ Virtuele machines
+
+Virtuele KVM-machines gebouwd op basis van het minimale Debian 12-image, met wachtwoordaanmelding, NAT-poortdoorschakeling en geïsoleerde virtuele netwerken – één exemplaar op Standard en onbeperkt op hogere abonnementen.
+
+`KVM` · `Debian 12` · `1–96 vCPU` · `256 MB–32 GB RAM` · `5–250 GB disk` · `0–32 GB swap` · `root SSH` · `web serial console` · `NAT port forwarding` · `qemu-guest-agent`
 
 ### 📦 Geïsoleerde systeemcontainers
 
@@ -134,14 +174,17 @@ Twee read-only demo's draaien op echte data — geen registratie, geen e-mail, g
 
 ### 💎 Free — $0
 
+- 🖥️ Virtuele machines: —
 - 1 gebruiker, 1 site, 1 database, 1 mailbox, AI+, 124 talen
 
 ### 💎 Standard — $9.95/mo
 
+- 🖥️ Virtuele machines: 1
 - Onbeperkt sites, databases en mailboxen, 1 Docker-app, 1 systeemcontainer, back-ups, cron
 
 ### 💎 Premium — $19.95/mo
 
+- 🖥️ Virtuele machines: ∞
 - Onbeperkt gebruikers, sites, databases, mailboxen, Docker-apps en systeemcontainers
 
 Jaarlijkse en 3-jarige facturatie bespaart tot 50%. Prijzen zijn USD-lijstprijzen; zie de site voor actuele prijzen.
@@ -179,6 +222,10 @@ Nee. WasFor is propriëtaire software. Het installatiescript is openbaar zodat j
 **Welke besturingssystemen worden ondersteund?**
 
 Debian 12 en Ubuntu 22.04+, op amd64 en arm64.
+
+**Zijn virtuele machines inbegrepen en welke systemen worden ondersteund?**
+
+Virtuele machines voeren KVM-gasten uit vanaf de minimale Debian 12-image met wachtwoordaanmelding en NAT-poortdoorschakeling. De gratis editie bevat ze niet; Standaard omvat één exemplaar en Premium-, Enterprise- en Business-abonnementen omvatten een onbeperkt aantal exemplaren, afhankelijk van de hostcapaciteit.
 
 ## 🌐 Meer talen
 

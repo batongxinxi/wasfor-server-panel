@@ -4,18 +4,50 @@
 
 एक ही कमांड से पूरा स्टैक इंस्टॉल करें। न कोई SaaS control plane, न प्रति-अकाउंट लाइसेंस शुल्क। आपका डेटा आपके ही सर्वर पर रहता है।
 
-<p align="center"><code>🆓 हमेशा मुफ़्त</code> · <code>124 languages</code> · <code>AI+ included</code> · <code>Debian 12 / Ubuntu 22.04+</code> · <code>amd64 / arm64</code></p>
+<p align="center">
+  <a href="https://www.wasfor.com"><img alt="WasFor Server Panel" src="https://img.shields.io/badge/WasFor-Server%20Panel-0ea5e9?style=for-the-badge&logo=linux&logoColor=white"></a>
+  <img alt="Free forever" src="https://img.shields.io/badge/Free-forever-16a34a?style=for-the-badge">
+  <img alt="124 languages" src="https://img.shields.io/badge/124-languages-22c55e?style=for-the-badge">
+  <img alt="AI+ included" src="https://img.shields.io/badge/AI%2B-included-8b5cf6?style=for-the-badge">
+  <img alt="KVM VPS" src="https://img.shields.io/badge/KVM-VPS-f97316?style=for-the-badge">
+  <img alt="Debian 12 / Ubuntu 22.04+" src="https://img.shields.io/badge/Debian%2012%20%7C%20Ubuntu%2022.04%2B-334155?style=for-the-badge">
+  <img alt="amd64 / arm64" src="https://img.shields.io/badge/amd64%20%7C%20arm64-64748b?style=for-the-badge">
+</p>
 
 <p align="center">
-<a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a><br>
-<a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a><br>
-<a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a><br>
-<a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
+<a href="README.ar.md">العربية</a> · <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a><br>
+<a href="README.ms.md">Bahasa Melayu</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru.md">Русский</a> · <a href="README.th.md">ไทย</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 
 <p align="center"><a href="https://www.wasfor.com/languages/">🌐 और भाषाएँ</a></p>
 
 <p align="center"><a href="https://www.wasfor.com/hi/#install">मुफ़्त शुरू करें</a> · <a href="https://www.wasfor.com/#demo">लाइव डेमो</a> · <a href="https://www.wasfor.com/docs/">दस्तावेज़</a> · <a href="https://www.wasfor.com/hi/#pricing">मूल्य</a></p>
+
+---
+
+## 🧭 आर्किटेक्चर
+
+```mermaid
+flowchart TB
+  subgraph CP["WasFor Server Panel · one self-hosted control plane"]
+    UI["User console"]
+    ADM["Admin console"]
+    AI["AI+ assistant"]
+    API["REST API + scoped keys"]
+  end
+
+  subgraph W["Workloads on your own VPS or bare metal"]
+    VM["KVM Virtual Machines"]
+    SC["System Containers"]
+    DK["Docker App Store"]
+    WEB["Websites + PHP + Mail"]
+  end
+
+  UI --> W
+  ADM --> W
+  AI -.-> W
+  API --> W
+```
 
 ---
 
@@ -43,6 +75,8 @@ Debian 12 और Ubuntu 22.04+ पर, amd64 और arm64 दोनों पर
 
 पेड प्लान में सिस्टम कंटेनर, Docker ऐप्स, बैकअप, शेड्यूल्ड टास्क, रीसेलर, मल्टी-नोड और white-label जुड़ते हैं।
 
+> 🖥️ **वर्चुअल मशीनें (KVM VPS)** — न्यूनतम Debian 12 इमेज से बनी KVM वर्चुअल मशीनें, पासवर्ड लॉगिन, NAT पोर्ट फ़ॉरवर्डिंग और पृथक वर्चुअल नेटवर्किंग के साथ — Standard में 1 इंस्टेंस और उच्च प्लान पर असीमित।
+
 [मुफ़्त अकाउंट बनाएँ](https://www.wasfor.com/hi/#install)
 
 ## 🌍 हर प्लान में 124 भाषाएँ
@@ -55,7 +89,7 @@ Debian 12 और Ubuntu 22.04+ पर, amd64 और arm64 दोनों पर
 
 ## ⚡ WasFor क्यों चुनें
 
-- 🧩 **एक पैनल, चार तरह के वर्कलोड** — होस्ट ऑपरेशन, वेबसाइट, Docker ऐप्स और अलग-थलग Linux कंटेनर।
+- 🧩 **एक पैनल, पाँच वर्कलोड** — KVM वर्चुअल मशीनें, सिस्टम कंटेनर, Docker ऐप्स, वेबसाइट और होस्ट संचालन।
 - ⚡ **डिज़ाइन से ही तेज़** — हमारे बेंचमार्क में p95 लगभग 38 ms, OPcache, इंडेक्स्ड क्वेरी और ज़रूरत पर लोड होने वाले अनुवादों के साथ।
 - 🛡️ **डिफ़ॉल्ट रूप से सुरक्षित** — 2FA, RBAC, सीमित दायरे वाली API कुंजियाँ, SSH हार्डनिंग और पूरा ऑडिट लॉग।
 
@@ -68,6 +102,12 @@ PHP 7.4–8.5, MySQL या MariaDB के साथ एक क्लिक म�
 ### 🐳 Docker ऐप स्टोर
 
 200 से ज़्यादा चुने हुए self-hosted ऐप्स — Nextcloud, Gitea, GitLab, n8n, WordPress, डेटाबेस और ऑब्ज़र्वेबिलिटी टूल — क्रेडेंशियल, पोर्ट मैपिंग और रीस्टार्ट पॉलिसी के साथ अपने आप तैयार।
+
+### 🖥️ वर्चुअल मशीनें (KVM VPS)
+
+न्यूनतम Debian 12 इमेज से बनी KVM वर्चुअल मशीनें, पासवर्ड लॉगिन, NAT पोर्ट फ़ॉरवर्डिंग और पृथक वर्चुअल नेटवर्किंग के साथ — Standard में 1 इंस्टेंस और उच्च प्लान पर असीमित।
+
+`KVM` · `Debian 12` · `1–96 vCPU` · `256 MB–32 GB RAM` · `5–250 GB disk` · `0–32 GB swap` · `root SSH` · `web serial console` · `NAT port forwarding` · `qemu-guest-agent`
 
 ### 📦 अलग-थलग सिस्टम कंटेनर
 
@@ -134,14 +174,17 @@ acme.sh से सर्टिफ़िकेट अपने आप जार�
 
 ### 💎 Free — $0
 
+- 🖥️ वर्चुअल मशीनें: —
 - 1 उपयोगकर्ता, 1 साइट, 1 डेटाबेस, 1 मेलबॉक्स, AI+, 124 भाषाएँ
 
 ### 💎 Standard — $9.95/mo
 
+- 🖥️ वर्चुअल मशीनें: 1
 - साइट, डेटाबेस और मेलबॉक्स असीमित, 1 Docker ऐप, 1 सिस्टम कंटेनर, बैकअप, cron
 
 ### 💎 Premium — $19.95/mo
 
+- 🖥️ वर्चुअल मशीनें: ∞
 - उपयोगकर्ता, साइट, डेटाबेस, मेलबॉक्स, Docker ऐप्स और सिस्टम कंटेनर असीमित
 
 सालाना और 3-वर्षीय बिलिंग पर 50% तक बचत। कीमतें USD लिस्ट प्राइस हैं; मौजूदा कीमत साइट पर देखें।
@@ -179,6 +222,10 @@ acme.sh से सर्टिफ़िकेट अपने आप जार�
 **कौन-से ऑपरेटिंग सिस्टम समर्थित हैं?**
 
 Debian 12 और Ubuntu 22.04+, amd64 और arm64 पर।
+
+**क्या वर्चुअल मशीनें शामिल हैं, और कौन से सिस्टम समर्थित हैं?**
+
+वर्चुअल मशीनें पासवर्ड लॉगिन और NAT पोर्ट फ़ॉरवर्डिंग के साथ न्यूनतम Debian 12 इमेज से KVM गेस्ट चलाती हैं। फ़्री प्लान में ये शामिल नहीं हैं; Standard में एक इंस्टेंस शामिल है और Premium, Enterprise व Business प्लान में होस्ट क्षमता के अधीन असीमित इंस्टेंस शामिल हैं।
 
 ## 🌐 और भाषाएँ
 
