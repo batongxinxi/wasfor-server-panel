@@ -1,6 +1,6 @@
 <h1 align="center">WasFor Server Panel</h1>
 
-<p align="center"><strong>Samodzielnie hostowany panel hostingowy dla stron WWW, Dockera i izolowanych kontenerów Linux — 124 języki, AI+ w zestawie, start bezpłatnie.</strong></p>
+<p align="center"><strong>Panel all-in-one napędzany AI dla VPS, kontenerów systemowych, Dockera i hostingu — 124 języki, AI+ w zestawie, start bezpłatnie.</strong></p>
 
 Zainstaluj cały stos jedną komendą. Bez SaaS-owego control plane. Bez licencji na konto. Twoje dane zostają na Twoim serwerze.
 

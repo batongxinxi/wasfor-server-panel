@@ -1,6 +1,6 @@
 <h1 align="center">WasFor Server Panel</h1>
 
-<p align="center"><strong>웹사이트, Docker, 격리된 Linux 컨테이너를 위한 셀프 호스팅 패널 — 124개 언어, AI+ 기본 포함, 무료로 시작.</strong></p>
+<p align="center"><strong>VPS, 시스템 컨테이너, Docker, 호스팅을 위한 AI 기반 올인원 패널 — 124개 언어, AI+ 기본 포함, 무료로 시작.</strong></p>
 
 명령 하나로 전체 스택을 설치합니다. SaaS 컨트롤 플레인도, 계정별 라이선스 비용도 없습니다. 데이터는 항상 여러분의 서버에 남습니다.
 

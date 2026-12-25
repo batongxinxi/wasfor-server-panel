@@ -1,6 +1,6 @@
 <h1 align="center">WasFor Server Panel</h1>
 
-<p align="center"><strong>Zelf-gehost hostingpaneel voor websites, Docker en geïsoleerde Linux-containers — 124 talen, AI+ inbegrepen, gratis beginnen.</strong></p>
+<p align="center"><strong>AI-aangedreven alles-in-één-paneel voor VPS, systeemcontainers, Docker en hosting — 124 talen, AI+ inbegrepen, gratis beginnen.</strong></p>
 
 Installeer de volledige stack met één commando. Geen SaaS-control plane. Geen licenties per account. Je data blijft op je eigen server.
 

@@ -1,6 +1,6 @@
 <h1 align="center">WasFor Server Panel</h1>
 
-<p align="center"><strong>Panel hosting self-hosted untuk laman web, Docker dan kontena Linux terasing — 124 bahasa, AI+ disertakan, percuma untuk bermula.</strong></p>
+<p align="center"><strong>Panel semua-dalam-satu dikuasakan AI untuk VPS, kontena sistem, Docker dan hosting — 124 bahasa, AI+ disertakan, percuma untuk bermula.</strong></p>
 
 Pasang keseluruhan stack dengan satu arahan. Tiada control plane SaaS. Tiada lesen mengikut akaun. Data anda kekal pada pelayan anda sendiri.
 

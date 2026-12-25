@@ -1,6 +1,6 @@
 <h1 align="center">WasFor Server Panel</h1>
 
-<p align="center"><strong>Panneau d'hébergement auto-hébergé pour sites web, Docker et conteneurs Linux isolés — 124 langues, AI+ inclus, gratuit pour commencer.</strong></p>
+<p align="center"><strong>Panneau tout-en-un propulsé par l’IA pour VPS, conteneurs système, Docker et hébergement — 124 langues, AI+ inclus, gratuit pour commencer.</strong></p>
 
 Installez toute la stack en une seule commande. Pas de control plane SaaS. Pas de licence par compte. Vos données restent sur votre serveur.
 

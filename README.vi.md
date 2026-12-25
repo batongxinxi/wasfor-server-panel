@@ -1,6 +1,6 @@
 <h1 align="center">WasFor Server Panel</h1>
 
-<p align="center"><strong>Bảng điều khiển hosting tự vận hành (self-hosted) cho website, Docker và các container Linux biệt lập — 124 ngôn ngữ, tích hợp sẵn AI+, dùng miễn phí để bắt đầu.</strong></p>
+<p align="center"><strong>Bảng điều khiển tất cả trong một ứng dụng AI cho VPS, container hệ thống, Docker và hosting — 124 ngôn ngữ, tích hợp sẵn AI+, dùng miễn phí để bắt đầu.</strong></p>
 
 Cài đặt toàn bộ hệ thống chỉ với một lệnh. Không cần control plane SaaS, không thu phí bản quyền theo tài khoản. Dữ liệu luôn nằm trên máy chủ của bạn.
 

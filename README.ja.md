@@ -1,6 +1,6 @@
 <h1 align="center">WasFor Server Panel</h1>
 
-<p align="center"><strong>ウェブサイト、Docker、分離された Linux コンテナのためのセルフホスト型ホスティングパネル — 124 言語対応、AI+ 標準搭載、無料で開始。</strong></p>
+<p align="center"><strong>VPS、システムコンテナ、Docker、ホスティングのための AI 搭載オールインワンパネル — 124 言語対応、AI+ 標準搭載、無料で開始。</strong></p>
 
 コマンド 1 つでフルスタックを導入できます。SaaS のコントロールプレーンも、アカウント単位のライセンス料も不要。データはすべてあなたのサーバーに残ります。
 

@@ -1,6 +1,6 @@
 <h1 align="center">WasFor Server Panel</h1>
 
-<p align="center"><strong>自架式主機面板，統一管理網站、Docker 與隔離 Linux 容器 —— 124 種語言，內建 AI+，免費起步。</strong></p>
+<p align="center"><strong>AI 驅動一體化面板，支援 VPS、系統容器、Docker 與主機託管 —— 124 種語言，內建 AI+，免費起步。</strong></p>
 
 用一行指令就能部署完整環境。沒有 SaaS 控制平面，不按帳號收取授權費。資料始終留在你自己的伺服器上。
 

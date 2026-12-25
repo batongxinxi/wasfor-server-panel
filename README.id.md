@@ -1,6 +1,6 @@
 <h1 align="center">WasFor Server Panel</h1>
 
-<p align="center"><strong>Panel hosting self-hosted untuk website, Docker, dan container Linux terisolasi — 124 bahasa, AI+ sudah termasuk, gratis untuk memulai.</strong></p>
+<p align="center"><strong>Panel all-in-one bertenaga AI untuk VPS, container sistem, Docker, dan hosting — 124 bahasa, AI+ sudah termasuk, gratis untuk memulai.</strong></p>
 
 Pasang seluruh stack dengan satu perintah. Tanpa control plane SaaS. Tanpa lisensi per akun. Data Anda tetap di server Anda sendiri.
 

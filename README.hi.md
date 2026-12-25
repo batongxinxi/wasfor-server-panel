@@ -1,6 +1,6 @@
 <h1 align="center">WasFor Server Panel</h1>
 
-<p align="center"><strong>वेबसाइट, Docker और अलग-थलग Linux कंटेनर के लिए self-hosted होस्टिंग पैनल — 124 भाषाएँ, AI+ शामिल, शुरुआत मुफ़्त।</strong></p>
+<p align="center"><strong>VPS, सिस्टम कंटेनर, Docker और होस्टिंग के लिए AI-संचालित ऑल-इन-वन पैनल — 124 भाषाएँ, AI+ शामिल, शुरुआत मुफ़्त।</strong></p>
 
 एक ही कमांड से पूरा स्टैक इंस्टॉल करें। न कोई SaaS control plane, न प्रति-अकाउंट लाइसेंस शुल्क। आपका डेटा आपके ही सर्वर पर रहता है।
 

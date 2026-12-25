@@ -1,6 +1,6 @@
 <h1 align="center">WasFor Server Panel</h1>
 
-<p align="center"><strong>Web siteleri, Docker ve izole Linux konteynerleri için kendi sunucunuzda çalışan hosting paneli — 124 dil, AI+ dahil, ücretsiz başlayın.</strong></p>
+<p align="center"><strong>VPS, sistem konteynerleri, Docker ve hosting için yapay zekâ destekli hepsi bir arada panel — 124 dil, AI+ dahil, ücretsiz başlayın.</strong></p>
 
 Tüm yığını tek komutla kurun. SaaS control plane yok. Hesap başına lisans yok. Verileriniz kendi sunucunuzda kalır.
 
