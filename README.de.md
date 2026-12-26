@@ -53,8 +53,22 @@ flowchart TB
 
 ## 🚀 Installation mit einem Befehl
 
+**Run as root on your VPS or bare-metal server**
+
 ```bash
-curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/main/install.sh | bash
+curl -fsSL https://install.wasfor.com/install.sh | bash
+```
+
+**Non-root with sudo**
+
+```bash
+curl -fsSL https://install.wasfor.com/install.sh | sudo bash
+```
+
+**If curl missing**
+
+```bash
+wget -qO- https://install.wasfor.com/install.sh | bash
 ```
 
 Sie möchten vorher hineinschauen? Laden Sie das Skript herunter, prüfen Sie `SHA256SUMS` und starten Sie es mit `--dry-run`.
@@ -145,7 +159,7 @@ Tarife, Quotas und Reseller-Werkzeuge gibt es in den kostenpflichtigen Tarifen.
 
 ---
 
-## 🖥️ Installation in 8–12 Minuten
+## 🖥️ Installation in 10–30 Minuten
 
 Voraussetzungen:
 
@@ -155,6 +169,11 @@ Voraussetzungen:
 - 🌐 Ausgehendes HTTPS für Pakete und Lizenzprüfungen
 
 Der Befehl installiert OpenLiteSpeed mit PHP 8.3, MariaDB, phpMyAdmin 5.2 mit allen 42 Sprachpaketen, den Mail-Stack, SSL-Automatisierung und geplante Backups und startet anschließend das Panel auf einem zufälligen hohen Port mit einem First-Run-Assistenten.
+
+1. **Einfügen und ausführen** — Ein Befehl, Root-Shell, keine Eingaben außer der Tarifwahl.
+2. **Stack wird aufgebaut** — OpenLiteSpeed, PHP 8.3, MariaDB, phpMyAdmin und Mail werden konfiguriert.
+3. **Panel startet** — Der Dienst läuft auf einem zufälligen hohen Port; der First-Run-Assistent legt den Admin an.
+4. **Live gehen** — Website hinzufügen, SSL ausstellen und das erste Kundenkonto anlegen.
 
 Der Installer ist idempotent: Führen Sie denselben Befehl erneut aus, um zu aktualisieren. Websites, Datenbanken und Mail bleiben erhalten. Ein separates Upgrade-Kommando gibt es nicht.
 

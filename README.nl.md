@@ -53,8 +53,22 @@ flowchart TB
 
 ## 🚀 Installatie met één commando
 
+**Run as root on your VPS or bare-metal server**
+
 ```bash
-curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/main/install.sh | bash
+curl -fsSL https://install.wasfor.com/install.sh | bash
+```
+
+**Non-root with sudo**
+
+```bash
+curl -fsSL https://install.wasfor.com/install.sh | sudo bash
+```
+
+**If curl missing**
+
+```bash
+wget -qO- https://install.wasfor.com/install.sh | bash
 ```
 
 Wil je eerst meekijken? Download het script, controleer `SHA256SUMS` en voer het uit met `--dry-run`.
@@ -145,7 +159,7 @@ Abonnementen, quota en reseller-tools zijn beschikbaar in de betaalde abonnement
 
 ---
 
-## 🖥️ Installatie in 8–12 minuten
+## 🖥️ Installatie in 10–30 minuten
 
 Vereisten:
 
@@ -155,6 +169,11 @@ Vereisten:
 - 🌐 Uitgaand HTTPS voor pakketten en licentiecontrole
 
 Het commando installeert OpenLiteSpeed met PHP 8.3, MariaDB, phpMyAdmin 5.2 met alle 42 taalpakketten, de mailstack, SSL-automatisering en geplande back-ups, en start daarna het paneel op een willekeurige hoge poort met een eerste-start-wizard.
+
+1. **Plakken en uitvoeren** — Eén commando, root-shell, geen prompts behalve de abonnementskeuze.
+2. **Stack wordt opgebouwd** — OpenLiteSpeed, PHP 8.3, MariaDB, phpMyAdmin en mail worden geconfigureerd.
+3. **Paneel start** — De dienst start op een willekeurige hoge poort; de eerste-start-wizard maakt de admin aan.
+4. **Live gaan** — Voeg een site toe, geef SSL uit en maak het eerste klantaccount aan.
 
 De installer is idempotent: voer hetzelfde commando opnieuw uit om bij te werken. Websites, databases en mail blijven behouden. Er is geen apart upgrade-commando.
 

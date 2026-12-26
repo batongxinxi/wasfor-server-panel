@@ -53,8 +53,22 @@ flowchart TB
 
 ## 🚀 명령 하나로 설치
 
+**Run as root on your VPS or bare-metal server**
+
 ```bash
-curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/main/install.sh | bash
+curl -fsSL https://install.wasfor.com/install.sh | bash
+```
+
+**Non-root with sudo**
+
+```bash
+curl -fsSL https://install.wasfor.com/install.sh | sudo bash
+```
+
+**If curl missing**
+
+```bash
+wget -qO- https://install.wasfor.com/install.sh | bash
 ```
 
 먼저 스크립트를 확인하고 싶다면 내려받아 `SHA256SUMS`를 검증한 뒤 `--dry-run`으로 실행하세요.
@@ -145,7 +159,7 @@ acme.sh로 인증서를 자동 발급·갱신하거나 직접 업로드할 수 �
 
 ---
 
-## 🖥️ 8–12분 만에 설치
+## 🖥️ 10–30분 만에 설치
 
 요구 사항:
 
@@ -155,6 +169,11 @@ acme.sh로 인증서를 자동 발급·갱신하거나 직접 업로드할 수 �
 - 🌐 패키지와 라이선스 확인을 위한 아웃바운드 HTTPS
 
 이 명령은 PHP 8.3이 포함된 OpenLiteSpeed, MariaDB, 42개 언어 팩을 모두 포함한 phpMyAdmin 5.2, 메일 스택, SSL 자동화, 예약 백업을 설치한 뒤 임의의 높은 포트에서 패널을 시작하고 최초 실행 마법사를 띄웁니다.
+
+1. **붙여넣고 실행** — 명령 한 줄, root 셸에서 실행, 요금제 선택 외 입력 없음.
+2. **스택 자동 구성** — OpenLiteSpeed, PHP 8.3, MariaDB, phpMyAdmin, 메일 자동 설정.
+3. **패널 시작** — 임의의 높은 포트에서 서비스 시작, 최초 실행 마법사로 관리자 생성.
+4. **서비스 개시** — 사이트 추가, SSL 발급, 첫 고객 계정 생성까지 완료.
 
 설치 프로그램은 멱등성을 갖습니다. 같은 명령을 다시 실행하면 업데이트됩니다. 웹사이트, 데이터베이스, 메일은 그대로 유지되며 별도의 업그레이드 명령은 없습니다.
 

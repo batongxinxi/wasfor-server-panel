@@ -53,8 +53,22 @@ flowchart TB
 
 ## 🚀 Pasang dengan satu arahan
 
+**Run as root on your VPS or bare-metal server**
+
 ```bash
-curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/main/install.sh | bash
+curl -fsSL https://install.wasfor.com/install.sh | bash
+```
+
+**Non-root with sudo**
+
+```bash
+curl -fsSL https://install.wasfor.com/install.sh | sudo bash
+```
+
+**If curl missing**
+
+```bash
+wget -qO- https://install.wasfor.com/install.sh | bash
 ```
 
 Mahu semak dahulu? Muat turun skrip, sahkan `SHA256SUMS`, kemudian jalankan dengan `--dry-run`.
@@ -145,7 +159,7 @@ Pelan, kuota dan alat pengedar tersedia pada pelan berbayar.
 
 ---
 
-## 🖥️ Pasang dalam 8–12 minit
+## 🖥️ Pasang dalam 10–30 minit
 
 Keperluan:
 
@@ -155,6 +169,11 @@ Keperluan:
 - 🌐 HTTPS keluar untuk pakej dan pemeriksaan lesen
 
 Arahan ini memasang OpenLiteSpeed dengan PHP 8.3, MariaDB, phpMyAdmin 5.2 dengan kesemua 42 pek bahasa, stack mel, automasi SSL dan sandaran berjadual, kemudian memulakan panel pada port tinggi rawak dengan wizard kali pertama.
+
+1. **Tampal dan jalankan** — Satu arahan, shell root, tiada gesaan selain pilihan pelan.
+2. **Stack dibina** — OpenLiteSpeed, PHP 8.3, MariaDB, phpMyAdmin dan mel dikonfigurasi.
+3. **Panel bermula** — Perkhidmatan aktif pada port tinggi rawak; wizard kali pertama mencipta admin.
+4. **Mula beroperasi** — Tambah laman, keluarkan SSL dan cipta akaun pelanggan pertama.
 
 Pemasang bersifat idempoten: jalankan arahan yang sama sekali lagi untuk mengemas kini. Laman web, pangkalan data dan mel dikekalkan. Tiada arahan naik taraf berasingan.
 

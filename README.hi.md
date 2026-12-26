@@ -53,8 +53,22 @@ flowchart TB
 
 ## 🚀 एक कमांड में इंस्टॉल
 
+**Run as root on your VPS or bare-metal server**
+
 ```bash
-curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/main/install.sh | bash
+curl -fsSL https://install.wasfor.com/install.sh | bash
+```
+
+**Non-root with sudo**
+
+```bash
+curl -fsSL https://install.wasfor.com/install.sh | sudo bash
+```
+
+**If curl missing**
+
+```bash
+wget -qO- https://install.wasfor.com/install.sh | bash
 ```
 
 पहले जाँच करना चाहते हैं? स्क्रिप्ट डाउनलोड करें, `SHA256SUMS` सत्यापित करें, फिर `--dry-run` के साथ चलाएँ।
@@ -145,7 +159,7 @@ acme.sh से सर्टिफ़िकेट अपने आप जार�
 
 ---
 
-## 🖥️ 8–12 मिनट में इंस्टॉल
+## 🖥️ 10–30 मिनट में इंस्टॉल
 
 ज़रूरतें:
 
@@ -155,6 +169,11 @@ acme.sh से सर्टिफ़िकेट अपने आप जार�
 - 🌐 पैकेज और लाइसेंस जाँच के लिए बाहर जाने वाला HTTPS
 
 यह कमांड OpenLiteSpeed (PHP 8.3 के साथ), MariaDB, सभी 42 भाषा पैक के साथ phpMyAdmin 5.2, मेल स्टैक, SSL ऑटोमेशन और शेड्यूल्ड बैकअप इंस्टॉल करता है, फिर पैनल को एक रैंडम हाई पोर्ट पर फ़र्स्ट-रन विज़ार्ड के साथ शुरू करता है।
+
+1. **पेस्ट करें और चलाएँ** — एक कमांड, root शेल, प्लान चुनने के अलावा कोई इनपुट नहीं।
+2. **स्टैक तैयार होता है** — OpenLiteSpeed, PHP 8.3, MariaDB, phpMyAdmin और मेल अपने आप कॉन्फ़िगर होते हैं।
+3. **पैनल शुरू होता है** — सेवा रैंडम हाई पोर्ट पर चलती है; फ़र्स्ट-रन विज़ार्ड एडमिन बनाता है।
+4. **लाइव जाएँ** — साइट जोड़ें, SSL जारी करें और पहला ग्राहक खाता बनाएँ।
 
 इंस्टॉलर idempotent है: अपडेट के लिए वही कमांड दोबारा चलाएँ। वेबसाइट, डेटाबेस और मेल सुरक्षित रहते हैं। अलग अपग्रेड कमांड की ज़रूरत नहीं।
 

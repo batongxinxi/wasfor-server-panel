@@ -53,8 +53,22 @@ flowchart TB
 
 ## 🚀 一行指令完成安裝
 
+**Run as root on your VPS or bare-metal server**
+
 ```bash
-curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/main/install.sh | bash
+curl -fsSL https://install.wasfor.com/install.sh | bash
+```
+
+**Non-root with sudo**
+
+```bash
+curl -fsSL https://install.wasfor.com/install.sh | sudo bash
+```
+
+**If curl missing**
+
+```bash
+wget -qO- https://install.wasfor.com/install.sh | bash
 ```
 
 想先檢查腳本？下載腳本、驗證 `SHA256SUMS`，再用 `--dry-run` 試跑。
@@ -145,7 +159,7 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 
 ---
 
-## 🖥️ 8–12 分鐘完成安裝
+## 🖥️ 10–30 分鐘完成安裝
 
 環境需求：
 
@@ -155,6 +169,11 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 - 🌐 可對外連線 HTTPS，用於下載套件與驗證授權
 
 此指令會安裝 OpenLiteSpeed 與 PHP 8.3、MariaDB、含全部 42 個語言套件的 phpMyAdmin 5.2、郵件服務堆疊、SSL 自動化與排程備份，接著在隨機高位連接埠啟動面板，並進入首次啟動精靈。
+
+1. **貼上並執行** — 一行指令，root 終端執行，除方案選擇外無需互動。
+2. **環境自動建置** — 自動設定 OpenLiteSpeed、PHP 8.3、MariaDB、phpMyAdmin 與郵件服務。
+3. **面板啟動** — 服務在隨機高位連接埠啟動，首次啟動精靈建立管理員帳號。
+4. **正式上線** — 新增網站、簽發 SSL，並建立第一個客戶帳號。
 
 安裝程式是幂等的：再執行同一行指令即可升級。網站、資料庫與郵件都會保留，不需要另外的升級指令。
 

@@ -53,8 +53,22 @@ flowchart TB
 
 ## 🚀 Cài đặt bằng một lệnh
 
+**Run as root on your VPS or bare-metal server**
+
 ```bash
-curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/main/install.sh | bash
+curl -fsSL https://install.wasfor.com/install.sh | bash
+```
+
+**Non-root with sudo**
+
+```bash
+curl -fsSL https://install.wasfor.com/install.sh | sudo bash
+```
+
+**If curl missing**
+
+```bash
+wget -qO- https://install.wasfor.com/install.sh | bash
 ```
 
 Muốn xem trước mã nguồn? Hãy tải script, xác minh `SHA256SUMS` rồi chạy với `--dry-run`.
@@ -145,7 +159,7 @@ Gói, hạn mức và công cụ cho đại lý có trong các gói trả phí.
 
 ---
 
-## 🖥️ Cài đặt trong 8–12 phút
+## 🖥️ Cài đặt trong 10–30 phút
 
 Yêu cầu:
 
@@ -155,6 +169,11 @@ Yêu cầu:
 - 🌐 Kết nối HTTPS ra ngoài để tải gói và kiểm tra bản quyền
 
 Lệnh này cài OpenLiteSpeed với PHP 8.3, MariaDB, phpMyAdmin 5.2 cùng đủ 42 gói ngôn ngữ, bộ mail, tự động hóa SSL và sao lưu theo lịch, sau đó khởi động bảng điều khiển trên một cổng cao ngẫu nhiên kèm trình hướng dẫn lần chạy đầu.
+
+1. **Dán và chạy** — Một lệnh duy nhất, chạy bằng root, không cần nhập gì ngoài chọn gói.
+2. **Tự động dựng stack** — Tự cấu hình OpenLiteSpeed, PHP 8.3, MariaDB, phpMyAdmin và mail.
+3. **Khởi động panel** — Dịch vụ chạy trên cổng cao ngẫu nhiên; trình hướng dẫn lần đầu tạo admin.
+4. **Đưa vào hoạt động** — Thêm site, cấp SSL và tạo tài khoản khách hàng đầu tiên.
 
 Trình cài đặt có tính idempotent: chạy lại cùng lệnh để cập nhật. Website, cơ sở dữ liệu và mail được giữ nguyên. Không có lệnh nâng cấp riêng.
 

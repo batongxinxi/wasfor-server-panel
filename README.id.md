@@ -53,8 +53,22 @@ flowchart TB
 
 ## 🚀 Pasang dengan satu perintah
 
+**Run as root on your VPS or bare-metal server**
+
 ```bash
-curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/main/install.sh | bash
+curl -fsSL https://install.wasfor.com/install.sh | bash
+```
+
+**Non-root with sudo**
+
+```bash
+curl -fsSL https://install.wasfor.com/install.sh | sudo bash
+```
+
+**If curl missing**
+
+```bash
+wget -qO- https://install.wasfor.com/install.sh | bash
 ```
 
 Ingin memeriksa dulu? Unduh skripnya, verifikasi `SHA256SUMS`, lalu jalankan dengan `--dry-run`.
@@ -145,7 +159,7 @@ Paket, kuota, dan perkakas reseller tersedia di paket berbayar.
 
 ---
 
-## 🖥️ Pasang dalam 8–12 menit
+## 🖥️ Pasang dalam 10–30 menit
 
 Kebutuhan:
 
@@ -155,6 +169,11 @@ Kebutuhan:
 - 🌐 HTTPS keluar untuk paket dan pemeriksaan lisensi
 
 Perintah ini memasang OpenLiteSpeed dengan PHP 8.3, MariaDB, phpMyAdmin 5.2 dengan seluruh 42 paket bahasa, stack mail, otomasi SSL, dan backup terjadwal, lalu menjalankan panel di port tinggi acak dengan wizard pertama.
+
+1. **Tempel dan jalankan** — Satu perintah, shell root, tanpa prompt selain pilihan paket.
+2. **Stack dibangun** — OpenLiteSpeed, PHP 8.3, MariaDB, phpMyAdmin, dan mail dikonfigurasi.
+3. **Panel berjalan** — Layanan aktif di port tinggi acak; wizard pertama membuat admin.
+4. **Siap online** — Tambah situs, terbitkan SSL, dan buat akun pelanggan pertama.
 
 Installer bersifat idempoten: jalankan perintah yang sama lagi untuk memperbarui. Website, database, dan mail tetap terjaga. Tidak ada perintah upgrade terpisah.
 

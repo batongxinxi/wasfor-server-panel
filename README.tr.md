@@ -53,8 +53,22 @@ flowchart TB
 
 ## 🚀 Tek komutla kurulum
 
+**Run as root on your VPS or bare-metal server**
+
 ```bash
-curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/main/install.sh | bash
+curl -fsSL https://install.wasfor.com/install.sh | bash
+```
+
+**Non-root with sudo**
+
+```bash
+curl -fsSL https://install.wasfor.com/install.sh | sudo bash
+```
+
+**If curl missing**
+
+```bash
+wget -qO- https://install.wasfor.com/install.sh | bash
 ```
 
 Önce incelemek mi istiyorsunuz? Betiği indirin, `SHA256SUMS` dosyasını doğrulayın, ardından `--dry-run` ile çalıştırın.
@@ -145,7 +159,7 @@ Planlar, kotalar ve bayi araçları ücretli planlarda sunulur.
 
 ---
 
-## 🖥️ 8–12 dakikada kurulum
+## 🖥️ 10–30 dakikada kurulum
 
 Gereksinimler:
 
@@ -155,6 +169,11 @@ Gereksinimler:
 - 🌐 Paketler ve lisans denetimi için dışa giden HTTPS
 
 Komut, PHP 8.3 ile OpenLiteSpeed, MariaDB, 42 dil paketinin tamamıyla phpMyAdmin 5.2, posta yığını, SSL otomasyonu ve zamanlanmış yedeklemeleri kurar; ardından paneli rastgele yüksek bir portta ilk çalıştırma sihirbazıyla başlatır.
+
+1. **Yapıştır ve çalıştır** — Tek komut, root kabuğu, plan seçimi dışında soru yok.
+2. **Yığın kurulur** — OpenLiteSpeed, PHP 8.3, MariaDB, phpMyAdmin ve posta yapılandırılır.
+3. **Panel başlar** — Hizmet rastgele yüksek bir portta açılır; ilk çalıştırma sihirbazı admini oluşturur.
+4. **Canlıya geç** — Site ekle, SSL yayınla ve ilk müşteri hesabını oluştur.
 
 Kurulum programı idempotenttir: güncellemek için aynı komutu yeniden çalıştırın. Web siteleri, veritabanları ve posta korunur. Ayrı bir yükseltme komutu yoktur.
 

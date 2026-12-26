@@ -53,8 +53,22 @@ flowchart TB
 
 ## 🚀 Instalacja jedną komendą
 
+**Run as root on your VPS or bare-metal server**
+
 ```bash
-curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/main/install.sh | bash
+curl -fsSL https://install.wasfor.com/install.sh | bash
+```
+
+**Non-root with sudo**
+
+```bash
+curl -fsSL https://install.wasfor.com/install.sh | sudo bash
+```
+
+**If curl missing**
+
+```bash
+wget -qO- https://install.wasfor.com/install.sh | bash
 ```
 
 Wolisz najpierw sprawdzić? Pobierz skrypt, zweryfikuj `SHA256SUMS`, a następnie uruchom go z `--dry-run`.
@@ -145,7 +159,7 @@ Plany, limity i narzędzia dla resellerów są dostępne w płatnych planach.
 
 ---
 
-## 🖥️ Instalacja w 8–12 minut
+## 🖥️ Instalacja w 10–30 minut
 
 Wymagania:
 
@@ -155,6 +169,11 @@ Wymagania:
 - 🌐 Wychodzące HTTPS do pakietów i weryfikacji licencji
 
 Komenda instaluje OpenLiteSpeed z PHP 8.3, MariaDB, phpMyAdmin 5.2 ze wszystkimi 42 pakietami językowymi, stos pocztowy, automatyzację SSL i zaplanowane kopie zapasowe, a następnie uruchamia panel na losowym wysokim porcie z kreatorem pierwszego uruchomienia.
+
+1. **Wklej i uruchom** — Jedna komenda, powłoka root, bez pytań poza wyborem planu.
+2. **Stos jest budowany** — OpenLiteSpeed, PHP 8.3, MariaDB, phpMyAdmin i poczta są konfigurowane.
+3. **Panel startuje** — Usługa działa na losowym wysokim porcie; kreator pierwszego uruchomienia tworzy admina.
+4. **Przechodzisz do produkcji** — Dodaj stronę, wystaw SSL i utwórz pierwsze konto klienta.
 
 Instalator jest idempotentny: uruchom tę samą komendę ponownie, aby zaktualizować. Strony, bazy danych i poczta pozostają nietknięte. Nie ma osobnej komendy aktualizacji.
 

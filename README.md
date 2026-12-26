@@ -144,20 +144,36 @@ Plans, quotas and reseller tooling are available on paid plans.
 
 ## 🚀 Install in one command
 
+**Run as root on your VPS or bare-metal server**
+
 ```bash
-curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/main/install.sh | bash
+curl -fsSL https://install.wasfor.com/install.sh | bash
+```
+
+**Non-root with sudo**
+
+```bash
+curl -fsSL https://install.wasfor.com/install.sh | sudo bash
+```
+
+**If curl missing**
+
+```bash
+wget -qO- https://install.wasfor.com/install.sh | bash
 ```
 
 Prefer to inspect first? Download the script, verify `SHA256SUMS`, then run it with `--dry-run`:
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/main/install.sh
+curl -fsSLO https://install.wasfor.com/install.sh
 bash install.sh --dry-run   # dry run first, then run without --dry-run
 ```
 
 Supports Debian 12 and Ubuntu 22.04+, on amd64 and arm64.
 
-## 🖥️ Requirements and install time
+## 🖥️ Requirements and install time (10–30 minutes)
+
+Typical install takes **10–30 minutes** on a clean server.
 
 Requirements:
 
@@ -168,6 +184,11 @@ Requirements:
 - 🧩 KVM virtual machines require hardware virtualization (`/dev/kvm`) on the node
 
 The command installs OpenLiteSpeed with PHP 8.3, MariaDB, phpMyAdmin 5.2 with all 42 language packs, the mail stack, SSL automation and scheduled backups, then starts the panel on a random high port with a first-run wizard.
+
+1. **Paste and run** — One command, root shell, no prompts beyond the plan choice.
+2. **Stack is built** — OpenLiteSpeed, PHP 8.3, MariaDB, phpMyAdmin and mail are configured.
+3. **Panel starts** — The service comes up on a random high port; the first-run wizard creates your admin.
+4. **Go live** — Add a site, issue SSL and create the first customer account.
 
 The installer is idempotent: run the same command again to update. Websites, databases and mail are preserved. There is no separate upgrade command.
 

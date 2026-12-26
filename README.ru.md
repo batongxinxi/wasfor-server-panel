@@ -53,8 +53,22 @@ flowchart TB
 
 ## 🚀 Установка одной командой
 
+**Run as root on your VPS or bare-metal server**
+
 ```bash
-curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/main/install.sh | bash
+curl -fsSL https://install.wasfor.com/install.sh | bash
+```
+
+**Non-root with sudo**
+
+```bash
+curl -fsSL https://install.wasfor.com/install.sh | sudo bash
+```
+
+**If curl missing**
+
+```bash
+wget -qO- https://install.wasfor.com/install.sh | bash
 ```
 
 Хотите сначала проверить? Скачайте скрипт, сверьте `SHA256SUMS`, затем запустите его с `--dry-run`.
@@ -145,7 +159,7 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 
 ---
 
-## 🖥️ Установка за 8–12 минут
+## 🖥️ Установка за 10–30 минут
 
 Требования:
 
@@ -155,6 +169,11 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 - 🌐 Исходящий HTTPS для пакетов и проверки лицензии
 
 Команда устанавливает OpenLiteSpeed с PHP 8.3, MariaDB, phpMyAdmin 5.2 со всеми 42 языковыми пакетами, почтовый стек, автоматизацию SSL и резервное копирование по расписанию, а затем запускает панель на случайном высоком порту с мастером первого запуска.
+
+1. **Вставить и запустить** — Одна команда, root-оболочка, никаких вопросов кроме выбора тарифа.
+2. **Стек собирается** — OpenLiteSpeed, PHP 8.3, MariaDB, phpMyAdmin и почта настраиваются автоматически.
+3. **Панель запускается** — Сервис поднимается на случайном высоком порту; мастер первого запуска создаёт администратора.
+4. **Выход в работу** — Добавьте сайт, выпустите SSL и создайте первый клиентский аккаунт.
 
 Установщик идемпотентен: повторный запуск той же команды выполняет обновление. Сайты, базы данных и почта сохраняются. Отдельной команды обновления нет.
 

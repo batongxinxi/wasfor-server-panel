@@ -53,8 +53,22 @@ flowchart TB
 
 ## 🚀 التثبيت بأمر واحد
 
+**Run as root on your VPS or bare-metal server**
+
 ```bash
-curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/main/install.sh | bash
+curl -fsSL https://install.wasfor.com/install.sh | bash
+```
+
+**Non-root with sudo**
+
+```bash
+curl -fsSL https://install.wasfor.com/install.sh | sudo bash
+```
+
+**If curl missing**
+
+```bash
+wget -qO- https://install.wasfor.com/install.sh | bash
 ```
 
 تفضّل المراجعة أولاً؟ نزّل السكربت، وتحقق من `SHA256SUMS`، ثم شغّله مع `--dry-run`.
@@ -145,7 +159,7 @@ REST API موثّق ومفاتيح محدودة النطاق للتجهيز وا
 
 ---
 
-## 🖥️ التثبيت في 8–12 دقيقة
+## 🖥️ التثبيت في 10–30 دقيقة
 
 المتطلبات:
 
@@ -155,6 +169,11 @@ REST API موثّق ومفاتيح محدودة النطاق للتجهيز وا
 - 🌐 اتصال HTTPS صادر لتنزيل الحزم والتحقق من الترخيص
 
 يثبّت الأمر OpenLiteSpeed مع PHP 8.3، وMariaDB، وphpMyAdmin 5.2 مع حزم اللغات الـ42 كاملة، وحزمة البريد، وأتمتة SSL، والنسخ الاحتياطي المجدول، ثم يشغّل اللوحة على منفذ عالٍ عشوائي مع معالج التشغيل الأول.
+
+1. **الصق وشغّل** — أمر واحد، صدفة root، بلا أي مدخلات سوى اختيار الخطة.
+2. **يُبنى الـstack** — يتم إعداد OpenLiteSpeed وPHP 8.3 وMariaDB وphpMyAdmin والبريد تلقائياً.
+3. **تبدأ اللوحة** — تعمل الخدمة على منفذ عالٍ عشوائي، ومعالج التشغيل الأول ينشئ حساب المدير.
+4. **انطلق للعمل** — أضف موقعاً، أصدر شهادة SSL، وأنشئ أول حساب عميل.
 
 المثبّت idempotent: أعِد تشغيل الأمر نفسه للتحديث. وتبقى المواقع وقواعد البيانات والبريد كما هي. ولا يوجد أمر ترقية منفصل.
 

@@ -53,8 +53,22 @@ flowchart TB
 
 ## 🚀 ติดตั้งด้วยคำสั่งเดียว
 
+**Run as root on your VPS or bare-metal server**
+
 ```bash
-curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/main/install.sh | bash
+curl -fsSL https://install.wasfor.com/install.sh | bash
+```
+
+**Non-root with sudo**
+
+```bash
+curl -fsSL https://install.wasfor.com/install.sh | sudo bash
+```
+
+**If curl missing**
+
+```bash
+wget -qO- https://install.wasfor.com/install.sh | bash
 ```
 
 อยากตรวจสอบสคริปต์ก่อน? ดาวน์โหลดสคริปต์ ตรวจสอบ `SHA256SUMS` แล้วรันด้วย `--dry-run`
@@ -145,7 +159,7 @@ REST API ที่มีเอกสารครบและคีย์แบ�
 
 ---
 
-## 🖥️ ติดตั้งใน 8–12 นาที
+## 🖥️ ติดตั้งใน 10–30 นาที
 
 ความต้องการของระบบ:
 
@@ -155,6 +169,11 @@ REST API ที่มีเอกสารครบและคีย์แบ�
 - 🌐 การเชื่อมต่อ HTTPS ขาออกสำหรับดาวน์โหลดแพ็กเกจและตรวจสอบไลเซนส์
 
 คำสั่งนี้จะติดตั้ง OpenLiteSpeed พร้อม PHP 8.3, MariaDB, phpMyAdmin 5.2 พร้อมชุดภาษาครบ 42 ชุด, ชุดอีเมล, ระบบ SSL อัตโนมัติ และการสำรองข้อมูลตามกำหนดการ จากนั้นเริ่มแผงควบคุมบนพอร์ตสูงแบบสุ่มพร้อมตัวช่วยตั้งค่าครั้งแรก
+
+1. **วางแล้วรัน** — คำสั่งเดียว รันใน root shell ไม่มีการถามนอกจากเลือกแพ็กเกจ
+2. **สร้างสแตกอัตโนมัติ** — ตั้งค่า OpenLiteSpeed, PHP 8.3, MariaDB, phpMyAdmin และอีเมลให้อัตโนมัติ
+3. **แผงควบคุมเริ่มทำงาน** — บริการขึ้นบนพอร์ตสูงแบบสุ่ม ตัวช่วยครั้งแรกสร้างผู้ดูแลระบบ
+4. **เริ่มให้บริการ** — เพิ่มเว็บไซต์ ออก SSL และสร้างบัญชีลูกค้าแรก
 
 ตัวติดตั้งทำงานซ้ำได้อย่างปลอดภัย (idempotent) รันคำสั่งเดิมอีกครั้งเพื่ออัปเดต เว็บไซต์ ฐานข้อมูล และอีเมลยังคงอยู่ ไม่มีคำสั่งอัปเกรดแยกต่างหาก
 

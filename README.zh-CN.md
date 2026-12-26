@@ -53,8 +53,22 @@ flowchart TB
 
 ## 🚀 一条命令完成安装
 
+**Run as root on your VPS or bare-metal server**
+
 ```bash
-curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/main/install.sh | bash
+curl -fsSL https://install.wasfor.com/install.sh | bash
+```
+
+**Non-root with sudo**
+
+```bash
+curl -fsSL https://install.wasfor.com/install.sh | sudo bash
+```
+
+**If curl missing**
+
+```bash
+wget -qO- https://install.wasfor.com/install.sh | bash
 ```
 
 想先审查脚本？下载脚本、校验 `SHA256SUMS`，再用 `--dry-run` 试运行。
@@ -145,7 +159,7 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 
 ---
 
-## 🖥️ 8–12 分钟完成安装
+## 🖥️ 10–30 分钟完成安装
 
 环境要求：
 
@@ -155,6 +169,11 @@ curl -fsSL https://raw.githubusercontent.com/batongxinxi/wasfor-server-panel/mai
 - 🌐 可出站访问 HTTPS，用于下载软件包与校验许可
 
 该命令会安装 OpenLiteSpeed 与 PHP 8.3、MariaDB、含全部 42 个语言包的 phpMyAdmin 5.2、邮件服务栈、SSL 自动化和计划备份，随后在随机高位端口启动面板，并进入首次运行向导。
+
+1. **粘贴并运行** — 一条命令，root 终端执行，除套餐选择外无需交互。
+2. **环境自动构建** — 自动配置 OpenLiteSpeed、PHP 8.3、MariaDB、phpMyAdmin 与邮件服务。
+3. **面板启动** — 服务在随机高位端口启动，首次运行向导创建管理员账号。
+4. **正式上线** — 添加站点、签发 SSL，并创建第一个客户账号。
 
 安装程序是幂等的：再次执行同一条命令即可升级。网站、数据库与邮件都会保留，不需要单独的升级命令。
 
