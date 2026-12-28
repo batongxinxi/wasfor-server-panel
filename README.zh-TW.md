@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" alt="WasFor" width="240"></p>
+
 <h1 align="center">WasFor Server Panel</h1>
 
 <p align="center"><strong>AI 驅動一體化面板，支援 VPS、系統容器、Docker 與主機託管 —— 124 種語言，內建 AI+，免費起步。</strong></p>
@@ -5,7 +7,7 @@
 用一行指令就能部署完整環境。沒有 SaaS 控制平面，不按帳號收取授權費。資料始終留在你自己的伺服器上。
 
 <p align="center">
-  <a href="https://www.wasfor.com"><img alt="WasFor Server Panel" src="https://img.shields.io/badge/WasFor-Server%20Panel-0ea5e9?style=for-the-badge&logo=linux&logoColor=white"></a>
+  <a href="https://www.wasfor.com"><img alt="WasFor Server Panel" src="https://img.shields.io/badge/WasFor-Server%20Panel-0ea5e9?style=for-the-badge"></a>
   <img alt="Free forever" src="https://img.shields.io/badge/Free-forever-16a34a?style=for-the-badge">
   <img alt="124 languages" src="https://img.shields.io/badge/124-languages-22c55e?style=for-the-badge">
   <img alt="AI+ included" src="https://img.shields.io/badge/AI%2B-included-8b5cf6?style=for-the-badge">

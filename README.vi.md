@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" alt="WasFor" width="240"></p>
+
 <h1 align="center">WasFor Server Panel</h1>
 
 <p align="center"><strong>Bảng điều khiển tất cả trong một ứng dụng AI cho VPS, container hệ thống, Docker và hosting — 124 ngôn ngữ, tích hợp sẵn AI+, dùng miễn phí để bắt đầu.</strong></p>
@@ -5,7 +7,7 @@
 Cài đặt toàn bộ hệ thống chỉ với một lệnh. Không cần control plane SaaS, không thu phí bản quyền theo tài khoản. Dữ liệu luôn nằm trên máy chủ của bạn.
 
 <p align="center">
-  <a href="https://www.wasfor.com"><img alt="WasFor Server Panel" src="https://img.shields.io/badge/WasFor-Server%20Panel-0ea5e9?style=for-the-badge&logo=linux&logoColor=white"></a>
+  <a href="https://www.wasfor.com"><img alt="WasFor Server Panel" src="https://img.shields.io/badge/WasFor-Server%20Panel-0ea5e9?style=for-the-badge"></a>
   <img alt="Free forever" src="https://img.shields.io/badge/Free-forever-16a34a?style=for-the-badge">
   <img alt="124 languages" src="https://img.shields.io/badge/124-languages-22c55e?style=for-the-badge">
   <img alt="AI+ included" src="https://img.shields.io/badge/AI%2B-included-8b5cf6?style=for-the-badge">

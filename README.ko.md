@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" alt="WasFor" width="240"></p>
+
 <h1 align="center">WasFor Server Panel</h1>
 
 <p align="center"><strong>VPS, 시스템 컨테이너, Docker, 호스팅을 위한 AI 기반 올인원 패널 — 124개 언어, AI+ 기본 포함, 무료로 시작.</strong></p>
@@ -5,7 +7,7 @@
 명령 하나로 전체 스택을 설치합니다. SaaS 컨트롤 플레인도, 계정별 라이선스 비용도 없습니다. 데이터는 항상 여러분의 서버에 남습니다.
 
 <p align="center">
-  <a href="https://www.wasfor.com"><img alt="WasFor Server Panel" src="https://img.shields.io/badge/WasFor-Server%20Panel-0ea5e9?style=for-the-badge&logo=linux&logoColor=white"></a>
+  <a href="https://www.wasfor.com"><img alt="WasFor Server Panel" src="https://img.shields.io/badge/WasFor-Server%20Panel-0ea5e9?style=for-the-badge"></a>
   <img alt="Free forever" src="https://img.shields.io/badge/Free-forever-16a34a?style=for-the-badge">
   <img alt="124 languages" src="https://img.shields.io/badge/124-languages-22c55e?style=for-the-badge">
   <img alt="AI+ included" src="https://img.shields.io/badge/AI%2B-included-8b5cf6?style=for-the-badge">

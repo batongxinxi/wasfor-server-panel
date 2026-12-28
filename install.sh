@@ -69,8 +69,8 @@ trap 'rm -rf "$TMP"' EXIT
 
 BASE_URL="${BASE_URL%/}"
 
-# 安装包默认单文件；因 Cloudflare Pages 单文件 25 MiB 限制，
-# 超过限制的包会切成 install.tar.gz.part1 / install.tar.gz.part2 两个分卷。
+# The installation package defaults to a single file; due to the Cloudflare Pages single file limit of 25 MiB,
+# Packages that exceed the limit will be divided into two volumes: install.tar.gz.part1 / install.tar.gz.part2.
 PKG_FILE="${TMP}/install.tar.gz"
 PART_MODE=0
 if curl -fsSL --retry 3 --connect-timeout 15 --max-time 900 \
@@ -91,7 +91,7 @@ curl -fsSL --retry 3 --connect-timeout 15 --max-time 60 \
   -o "${TMP}/SHA256SUMS" "${BASE_URL}/SHA256SUMS" \
   || die "Failed to download the checksum file; installation aborted"
 
-# 服务器返回 HTML 错误页时 curl 仍可能成功，这里先确认校验文件格式
+# Curl may still succeed when the server returns an HTML error page. Here, first confirm the verification file format.
 if (( PART_MODE )); then
   grep -Eq '^[0-9a-f]{64}  install\.tar\.gz\.part1$' "${TMP}/SHA256SUMS" \
     || die "Unexpected checksum file format; installation aborted"
@@ -118,5 +118,5 @@ PKG_DIR="$(find "${TMP}/src" -mindepth 1 -maxdepth 2 -type f -name install.sh -p
 
 [[ -n "${REF}" ]] && ARGS+=("--ref=${REF}")
 printf '==> Starting the installer\n'
-# 不用 exec：让 EXIT trap 生效，安装结束后回收临时目录（含约 22MB 安装包）
+# No need for exec: Let EXIT trap take effect, and recycle the temporary directory (containing about 22MB installation package) after the installation is completed.
 bash "${PKG_DIR}/install.sh" ${ARGS[@]+"${ARGS[@]}"}
